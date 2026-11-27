@@ -227,7 +227,10 @@ export function arrange(data, today = todayVN()) {
       categoryMap.get(id).push(t);
     }
   }
-  const categories = [...categoryMap.entries()]
+  // Chưa có chuyên mục thật nào (chưa cấu hình Playlist/API): ẩn cả khu Chuyên mục,
+  // tránh "Chưa phân loại" lặp lại toàn bộ danh sách Truyện lẻ.
+  const hasRealCategory = [...categoryMap.keys()].some((id) => id !== UNCLASSIFIED_CATEGORY.id);
+  const categories = !hasRealCategory ? [] : [...categoryMap.entries()]
     .map(([id, items]) => ({ id, label: categoryLabel(id), items: items.sort((a, b) => b.so - a.so) }))
     .sort((a, b) => {
       const ai = a.id === UNCLASSIFIED_CATEGORY.id ? 999 : CATEGORY_DEFS.findIndex((c) => c.id === a.id);
