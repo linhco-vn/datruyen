@@ -1,0 +1,301 @@
+// Dựng trang Dạ Truyện (datruyen.linhco.vn) thành HTML tĩnh trong datruyen/dist.
+// Dùng: node datruyen/build.mjs   (không cần cài thư viện nào)
+//
+// Video là Shorts trên kênh YouTube: trang chỉ hiện ảnh bìa (lấy thẳng từ i.ytimg.com), bấm vào mới
+// tải trình phát YouTube. Danh sách tập tự cập nhật từ kênh bằng datruyen/sync.mjs (xem workflow).
+// Dữ liệu từ datruyen/tap.json. Trang dựng sẵn theo ngày build (giờ Việt Nam), rồi trình duyệt
+// tính lại theo ngày của người xem: tập có "ngay" sau hôm nay chưa hiện, tập kế tiếp hiện ô khóa.
+import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { todayVN, videoId, validate, plan, arrange, shortDate, nextLabel, SITE, CATEGORY_DEFS, UNCLASSIFIED_CATEGORY, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel } from "./lib.mjs";
+import { esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml } from "./render.mjs";
+
+const ROOT = dirname(fileURLToPath(import.meta.url));
+const OUT = join(ROOT, "dist");
+// Có thể truyền file dữ liệu khác để thử: node datruyen/build.mjs duong/dan/tap.json
+const data = JSON.parse(readFileSync(process.argv[2] || join(ROOT, "tap.json"), "utf8"));
+
+const { errors, warnings } = validate(data);
+warnings.forEach((w) => console.warn("Cảnh báo: " + w));
+if (errors.length) {
+  errors.forEach((e) => console.error("Lỗi: " + e));
+  process.exit(1);
+}
+
+const today = todayVN();
+
+// Dọn thư mục dist trước để còn tải ảnh bìa vào đó.
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(OUT, { recursive: true });
+if (existsSync(join(ROOT, "public"))) cpSync(join(ROOT, "public"), OUT, { recursive: true });
+
+// Ảnh bìa một tập, theo thứ tự ưu tiên:
+//  1) ảnh tự đặt: datruyen/public/anh/<số tập>.jpg|.png|.webp
+//  2) ảnh bìa video YouTube (khung dọc của Shorts nằm giữa ảnh, thẻ cắt vừa 9:16)
+//  3) không có video: trang vẽ khung tối có số tập và tên.
+function coverFor(t) {
+  const manual = ["jpg", "png", "webp"].find((e) => existsSync(join(ROOT, "public", "anh", `${t.so}.${e}`)));
+  if (manual) return `/anh/${t.so}.${manual}`;
+  const id = videoId(t.youtube);
+  return id ? `https://i.ytimg.com/vi/${id}/hqdefault.jpg` : "";
+}
+
+const tap = [];
+for (const t of data.tap) {
+  const row = { so: t.so, ten: t.ten, ngay: t.ngay, tomtat: t.tomtat || "", youtube: videoId(t.youtube) || "", anh: coverFor(t) };
+  if (t.bo) row.bo = t.bo;
+  if (t.phan) row.phan = t.phan;
+  if (Array.isArray(t.theloai)) row.theloai = t.theloai;
+  if (Array.isArray(t.theloaiThuCong)) row.theloaiThuCong = t.theloaiThuCong;
+  if (Array.isArray(t.theloaiTuDong)) row.theloaiTuDong = t.theloaiTuDong;
+  if (t.youtubeHiddenAuto) row.youtubeHiddenAuto = true;
+  tap.push(row);
+}
+const a = arrange({ tap, tong: data.tong }, today);
+const kenh = data.kenh || "";
+
+const title = "Dạ Truyện – Truyện ma Việt Nam kể mỗi đêm";
+const desc = "Đêm xuống, nghe một chuyện lạ. Truyện ma Việt Nam hư cấu, mỗi đêm một truyện, xem ngay trên trang.";
+const logo = existsSync(join(ROOT, "public", "logo.png"))
+  ? '<img src="/logo.png" alt="" width="36" height="36" />'
+  : '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3c2 3 3 4.5 3 6.5A3 3 0 0 1 12 12.5 3 3 0 0 1 9 9.5C9 8 10 7 10.5 5.5 11.2 6.8 11.6 7.4 12 3zM10 14h4v7h-4z" fill="currentColor"/></svg>';
+
+const css = `
+:root{color-scheme:dark;--bg:#0f0d0c;--panel:#181412;--line:#2e2620;--gold:#e0a54a;--gold-dim:#6b5530;--ink:#efe4cc;--soft:#b5a588;--muted:#7e7058;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--gold)}
+.wrap{max-width:780px;margin:0 auto;padding:0 16px}
+header{border-bottom:1px solid var(--line);background:#120f0e}
+header .wrap{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:12px}
+.logo{width:40px;height:40px;border-radius:50%;background:#1e1915;border:1px solid var(--gold-dim);display:flex;align-items:center;justify-content:center;color:var(--gold);overflow:hidden;flex:none}
+.logo img{width:100%;height:100%;object-fit:cover}
+.brand{min-width:0}
+.brand b{display:block;font:700 1.2rem/1.2 var(--serif);color:#f2e6cc}
+.brand small{color:#9c8c72;font-size:.85rem}
+.follows{margin-left:auto;display:flex;gap:8px;flex:none}
+.follow{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--gold-dim);color:var(--gold);text-decoration:none;padding:6px 12px;border-radius:999px;font-size:.88rem;white-space:nowrap}
+@media (max-width:420px){.follow span{display:none}.follow{padding:8px}}
+main.wrap{padding-top:16px;padding-bottom:8px}
+.cap{border-left:3px solid var(--gold);padding:2px 0 2px 12px;margin:4px 0 2px}
+.cap-l{color:var(--gold);font-size:.8rem;letter-spacing:.3px}
+.cap-t{display:block;font:700 1.5rem/1.25 var(--serif);color:#f2e6cc;text-decoration:none;margin:2px 0}
+.cap-t:hover{color:var(--gold)}
+.cap-s{color:var(--soft);margin:0;max-width:60ch}
+.cap-empty{color:var(--soft);text-align:center;padding:24px 0}
+.cap.has-v{display:flex;gap:16px;align-items:center;border-left:0;padding:0;margin:8px 0 6px}
+.cap-v{position:relative;flex:0 0 46%;max-width:340px;aspect-ratio:16/10;border-radius:14px;overflow:hidden;border:1px solid var(--line);display:block;background:#000}
+.cap-v img{width:100%;height:100%;object-fit:cover;display:block;opacity:.85;transition:opacity .2s,transform .3s}
+.cap-v:hover img{opacity:1;transform:scale(1.03)}
+.cap-pl{position:absolute;inset:0;margin:auto;width:66px;height:66px;border-radius:50%;background:rgba(179,38,30,.92);color:#fff4e0;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 18px rgba(0,0,0,.5)}
+.cap-pl svg{margin-left:4px}
+.cap-btn{display:inline-block;margin-top:10px;padding:9px 18px;border-radius:999px;background:#b3261e;color:#fff4e0;text-decoration:none;font-weight:600}
+.cap-btn:hover{background:#c9352c}
+.cov.has-img img{opacity:.8}
+@media (max-width:560px){.cap.has-v{flex-direction:column;align-items:stretch}.cap-v{flex-basis:auto;max-width:none}}
+.prog-head{display:flex;align-items:baseline;justify-content:space-between;margin:22px 0 6px}
+.prog-head h2{font:700 1.05rem var(--serif);color:var(--gold);margin:0}
+.prog-head span{color:#9c8c72;font-size:.85rem}
+.bar{height:4px;background:var(--line);border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--gold)}
+.sec{font:700 1.15rem var(--serif);color:var(--gold);margin:30px 0 4px}
+.category-list{display:grid;gap:18px}
+.category{border-top:1px solid var(--line);padding-top:10px}
+.cat-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
+.cat-h h3{font:700 1.02rem var(--serif);color:#f2e6cc;margin:0}
+.cat-h span{color:var(--muted);font-size:.82rem}
+.bo{margin-top:16px}
+.bo-h{display:flex;align-items:baseline;gap:10px;border-left:3px solid var(--gold-dim);padding-left:10px}
+.bo-h h3{font:700 1.05rem var(--serif);color:#f2e6cc;margin:0}
+.bo-h span{color:var(--muted);font-size:.82rem}
+.grid{display:flex;flex-wrap:wrap;gap:16px;margin:12px 0 0}
+.card{width:165px;display:block;text-decoration:none;color:var(--ink)}
+.cov{position:relative;display:flex;flex-direction:column;justify-content:flex-end;width:100%;aspect-ratio:9/16;background:#050404;border:1px solid var(--line);border-radius:10px;overflow:hidden;padding:10px;color:#cdbe9f;transition:transform .12s,border-color .12s}
+.card:hover .cov{transform:translateY(-3px);border-color:var(--gold-dim)}
+.cov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.cov.has-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.5))}
+.c-no{position:absolute;top:8px;left:10px;font:700 .9rem var(--serif);color:var(--gold);z-index:1;text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.c-badge{position:absolute;top:7px;right:7px;z-index:1;font-size:.7rem;background:#b3261e;color:#fff4e0;padding:1px 7px;border-radius:5px}
+.c-ttl{font:700 .95rem/1.3 var(--serif);color:#e9dcc0;z-index:1}
+.c-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;border:1px solid rgba(240,220,180,.55);background:rgba(10,8,6,.3);display:flex;align-items:center;justify-content:center;color:#f2e6cc;z-index:1}
+.c-name{display:block;font-size:.88rem;line-height:1.35;margin-top:7px}
+.card.locked{color:var(--muted)}
+.cov.lock{align-items:center;justify-content:center;gap:6px;background:#141110;border:1px dashed #3a3028;color:#6e6250;font-size:.85rem}
+footer{border-top:1px solid var(--line);margin-top:30px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-between;padding-top:14px;padding-bottom:22px;color:var(--muted);font-size:.85rem}
+#modal{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+#modal.on{display:flex}
+.m-box{position:relative;width:min(92vw,360px);max-height:94vh;overflow:auto;background:#14110f;border:1px solid var(--line);border-radius:14px}
+.m-p{width:100%;aspect-ratio:9/16;max-height:72vh;background:#000}
+.m-p iframe{width:100%;height:100%;border:0;display:block}
+.m-x{position:absolute;top:8px;right:10px;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.m-cap{padding:12px 14px}
+.m-cap b{font:700 1.1rem var(--serif);color:#f2e6cc}
+.m-cap p{color:var(--soft);font-size:.9rem;margin:6px 0 0}
+@media (max-width:560px){.card{width:calc(50% - 8px)}.cap-t{font-size:1.3rem}}
+`;
+
+// Mã chạy trong trình duyệt: chép nguyên các hàm dùng chung rồi tính lại theo ngày của người xem.
+const shared = [todayVN, videoId, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel, plan, arrange, shortDate, nextLabel, esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml]
+  .map((f) => f.toString()).join("\n");
+const client = `
+var CATEGORY_DEFS=${JSON.stringify(CATEGORY_DEFS)};
+var UNCLASSIFIED_CATEGORY=${JSON.stringify(UNCLASSIFIED_CATEGORY)};
+${shared}
+var DATA=${JSON.stringify({ tap, tong: data.tong }).replace(/</g, "\\u003c")};
+var KENH=${JSON.stringify(kenh)};
+(function(){
+  var a=arrange(DATA);
+  var $=function(id){return document.getElementById(id)};
+  function find(so){for(var i=0;i<a.released.length;i++)if(a.released[i].so===so)return a.released[i];return null}
+  function render(){
+    $("cap").innerHTML=featuredCaption(a.featured);
+    $("prog").innerHTML=progressHtml(a.releasedCount,a.total);
+    $("categories").innerHTML=categoriesHtml(a.categories);
+    $("bo").innerHTML=seriesHtml(a.series);
+    $("le").innerHTML=standaloneHtml(a.standalone,a.nextLe,a.nextLe?nextLabel(a.nextLe.ngay):"",a.featured?a.featured.so:null);
+  }
+  function openModal(t){
+    var m=$("modal"), id=videoId(t.youtube);
+    var player=id?'<div class="m-p"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title="'+esc(t.ten)+'"></iframe></div>':"";
+    var cap='<div class="m-cap"><b>'+esc(t.ten)+"</b>"+(t.tomtat?"<p>"+esc(t.tomtat)+"</p>":"")+(id?"":"<p>Video đang được cập nhật, bạn quay lại sau nhé.</p>")+"</div>";
+    m.innerHTML='<div class="m-box"><button class="m-x" aria-label="Đóng">×</button>'+player+cap+"</div>";
+    m.classList.add("on");document.body.style.overflow="hidden";
+    history.replaceState(null,"","#tap-"+t.so);
+  }
+  function closeModal(){var m=$("modal");m.classList.remove("on");m.innerHTML="";document.body.style.overflow="";if(location.hash)history.replaceState(null,"",location.pathname)}
+  // Bộ đếm Linh Cơ (xem linhco.vn/thong-ke/): chỉ cộng số lượt, không cookie, không lưu ai xem.
+  // Chủ dự án mở datruyen.linhco.vn/#chu một lần trên mỗi máy để máy đó không bị đếm.
+  try{if(location.hash==="#chu"){localStorage.setItem("lc.chu","1");history.replaceState(null,"",location.pathname)}}catch(e){}
+  function dem(ev){try{if(!/(^|\.)linhco\.(id\.)?vn$/.test(location.hostname)||localStorage.getItem("lc.chu")==="1"||navigator.webdriver)return;navigator.sendBeacon("https://linhco.vn/api/dem",JSON.stringify({ev:ev,src:"datruyen"}))}catch(e){}}
+  try{
+    dem("xem:/datruyen");
+    var dn=new Date(Date.now()+252e5).toISOString().slice(0,10);
+    if(localStorage.getItem("lc.ngay")!==dn){localStorage.setItem("lc.ngay",dn);dem("khach");dem("tb:"+(/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?"dt":"pc"))}
+    if(!sessionStorage.getItem("lc.phien")){sessionStorage.setItem("lc.phien","1");var rh="";try{rh=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
+      dem("nguon:"+(!rh?"truc-tiep":/google\./.test(rh)?"google":/facebook|fb\./.test(rh)?"facebook":/tiktok/.test(rh)?"tiktok":/youtube|youtu\.be/.test(rh)?"youtube":/zalo/.test(rh)?"zalo":/linhco\.(id\.)?vn/.test(rh)?"linh-co":"trang-khac"))}
+  }catch(e){}
+  render();
+  var h=/^#tap-(\\d+)$/.exec(location.hash), start=h&&find(Number(h[1]));
+  if(start)openModal(start);
+  document.addEventListener("click",function(e){
+    var el=e.target.closest&&e.target.closest("[data-play]");
+    if(el){e.preventDefault();var t=find(Number(el.getAttribute("data-play")));if(t){dem("dt:xem-tap-"+t.so);openModal(t)}return}
+    var f=e.target.closest&&e.target.closest(".follow");
+    if(f)dem(/tiktok/.test(f.href)?"dt:theo-doi-tiktok":"dt:theo-doi-youtube");
+    if(e.target.id==="modal"||(e.target.closest&&e.target.closest(".m-x")))closeModal();
+  });
+  document.addEventListener("keydown",function(e){if(e.key==="Escape")closeModal()});
+})();
+`;
+
+const ytIcon = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.4 3.1z" fill="currentColor"/></svg>';
+const ttIcon = '<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.2a6.3 6.3 0 1 0 5.4 6.2V8.6a8 8 0 0 0 4.7 1.5V6.7a4.7 4.7 0 0 1-4.7-4.7z" fill="currentColor"/></svg>';
+const follow = (kenh || data.tiktok) ? '<span class="follows">' +
+  (kenh ? `<a class="follow" href="${esc(kenh)}" rel="noopener" target="_blank" aria-label="Theo dõi trên YouTube">${ytIcon}<span>YouTube</span></a>` : "") +
+  (data.tiktok ? `<a class="follow" href="${esc(data.tiktok)}" rel="noopener" target="_blank" aria-label="Theo dõi trên TikTok">${ttIcon}<span>TikTok</span></a>` : "") +
+  "</span>" : "";
+const html = `<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0f0d0c" />
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(desc)}" />
+<link rel="canonical" href="${SITE}/" />
+<meta property="og:title" content="${esc(title)}" />
+<meta property="og:description" content="${esc(desc)}" />
+<meta property="og:url" content="${SITE}/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="vi_VN" />
+<meta property="og:site_name" content="Dạ Truyện" />
+<link rel="icon" href="${existsSync(join(ROOT, "public", "logo.png")) ? "/logo.png" : "/favicon.svg"}" />
+<style>${css.trim()}</style>
+<script>if(/(^|\.)linhco\.(id\.)?vn$/.test(location.hostname)){var cfb=document.createElement("script");cfb.defer=true;cfb.src="https://static.cloudflareinsights.com/beacon.min.js";cfb.setAttribute("data-cf-beacon",'{"token": "cbf7eac6f2a74013865be21854aeed94"}');document.head.appendChild(cfb)}</script>
+</head>
+<body>
+<header><div class="wrap">
+<span class="logo">${logo}</span>
+<span class="brand"><b>Dạ Truyện</b><small>Đêm xuống, nghe một chuyện lạ.</small></span>
+${follow}
+</div></header>
+<main class="wrap">
+<div id="cap">${featuredCaption(a.featured)}</div>
+<div id="prog">${progressHtml(a.releasedCount, a.total)}</div>
+<div id="categories">${categoriesHtml(a.categories)}</div>
+<div id="bo">${seriesHtml(a.series)}</div>
+<div id="le">${standaloneHtml(a.standalone, a.nextLe, a.nextLe ? nextLabel(a.nextLe.ngay, today) : "", a.featured ? a.featured.so : null)}</div>
+</main>
+<footer><div class="wrap">
+<span>Truyện hư cấu · Không dành cho trẻ em</span>
+<span class="legal"><a href="/dieu-khoan/">Điều khoản sử dụng</a> · <a href="/chinh-sach-bao-mat/">Chính sách quyền riêng tư</a></span>
+<a href="https://linhco.vn/">Về Linh Cơ – lịch âm, văn khấn →</a>
+</div></footer>
+<div id="modal"></div>
+<script>${client.trim()}</script>
+</body>
+</html>
+`;
+
+writeFileSync(join(OUT, "index.html"), html);
+writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n`);
+// Luồng dữ liệu công khai: linhco.vn (mục "Chuyện đêm") đọc https://datruyen.linhco.vn/tap.json
+writeFileSync(join(OUT, "tap.json"), JSON.stringify(data));
+
+// Hai trang pháp lý (dùng khai báo cho TikTok for Developers và Google OAuth): nội dung ở datruyen/phap-ly/*.html.
+const LEGAL_CSS = `
+.doc{max-width:760px;padding-top:18px;padding-bottom:10px}
+.doc h1{font:700 1.6rem/1.3 var(--serif);color:var(--gold);margin:6px 0 4px}
+.doc h1 small{display:block;font:400 .95rem system-ui,sans-serif;color:var(--soft);margin-top:2px}
+.doc h2{font:700 1.12rem var(--serif);color:var(--gold);margin:26px 0 8px;scroll-margin-top:16px}
+.doc p,.doc li{color:var(--ink)}
+.doc ul{padding-left:1.2em}
+.doc li{margin:5px 0}
+.doc b{color:#fff3da}
+.doc .upd{color:var(--muted);font-size:.9rem;margin:0 0 14px}
+.legal-nav{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
+.legal-nav a{border:1px solid var(--gold-dim);border-radius:999px;padding:5px 12px;text-decoration:none;font-size:.9rem}
+.legal-nav a.on{background:var(--gold);color:#1a120a;border-color:var(--gold)}
+footer .legal a{color:var(--soft)}
+`;
+for (const [slug, label] of [["dieu-khoan", "Điều khoản sử dụng"], ["chinh-sach-bao-mat", "Chính sách quyền riêng tư"]]) {
+  const body = readFileSync(join(ROOT, "phap-ly", `${slug}.html`), "utf8");
+  const meta = (k) => (new RegExp(`<!-- ${k}: (.*?) -->`).exec(body) || [])[1] || label;
+  const title = `${meta("title")} | Da Truyen Video Studio – Dạ Truyện`;
+  const url = `${SITE}/${slug}/`;
+  const page = `<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(meta("description"))}" />
+<link rel="canonical" href="${url}" />
+<meta property="og:title" content="${esc(title)}" />
+<meta property="og:url" content="${url}" />
+<meta name="theme-color" content="#0f0d0c" />
+<link rel="icon" href="${existsSync(join(ROOT, "public", "logo.png")) ? "/logo.png" : "/favicon.svg"}" />
+<style>${css.trim()}${LEGAL_CSS.trim()}</style>
+</head>
+<body>
+<header><div class="wrap">
+<a href="/" style="display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit"><span class="logo">${logo}</span><span class="brand"><b>Dạ Truyện</b><small>Da Truyen Video Studio</small></span></a>
+</div></header>
+<main class="wrap doc">
+<nav class="legal-nav"><a href="/dieu-khoan/"${slug === "dieu-khoan" ? ' class="on"' : ""}>Điều khoản sử dụng</a><a href="/chinh-sach-bao-mat/"${slug === "chinh-sach-bao-mat" ? ' class="on"' : ""}>Chính sách quyền riêng tư</a><a href="/">← Về trang Dạ Truyện</a></nav>
+${body.replace(/<!--.*?-->\n?/g, "")}
+</main>
+<footer><div class="wrap">
+<span>Da Truyen Video Studio · Dạ Truyện</span>
+<span class="legal"><a href="/dieu-khoan/">Điều khoản sử dụng</a> · <a href="/chinh-sach-bao-mat/">Chính sách quyền riêng tư</a></span>
+<a href="mailto:applinhco@gmail.com">applinhco@gmail.com</a>
+</div></footer>
+</body>
+</html>
+`;
+  mkdirSync(join(OUT, slug), { recursive: true });
+  writeFileSync(join(OUT, slug, "index.html"), page);
+}
+console.log(`Đã dựng ${OUT}/index.html — ${a.releasedCount} tập đã ra (${a.series.length} bộ, ${a.standalone.length} truyện lẻ), ngày build ${today}.`);

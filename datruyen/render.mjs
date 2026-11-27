@@ -1,0 +1,102 @@
+// Các hàm dựng HTML cho trang Dạ Truyện. Dùng cả lúc build (Node) lẫn trong trình duyệt:
+// build.mjs chép nguyên mã các hàm này vào trang bằng Function.toString(), nên mỗi hàm
+// chỉ được dùng tham số của nó và các hàm khác trong file này (không import, không biến ngoài).
+
+export function esc(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+}
+
+export function pad2(n) {
+  return String(n).padStart(2, "0");
+}
+
+export function ddmm(iso) {
+  const p = iso.split("-");
+  return Number(p[2]) + "/" + Number(p[1]);
+}
+
+/** Ảnh bìa một thẻ: ảnh thật nếu có, không thì khung tối có số tập và tên; kèm nút play và huy hiệu. */
+/** Ảnh bìa: ảnh riêng (anh) hoặc ảnh đại diện video YouTube của tập. */
+export function thumbOf(t) {
+  if (t.anh) return t.anh;
+  const v = String(t.youtube || "").trim();
+  const m = /^[\w-]{11}$/.test(v) ? [v, v] : /(?:v=|shorts\/|youtu\.be\/|embed\/)([\w-]{11})/.exec(v);
+  return m ? "https://i.ytimg.com/vi/" + m[1] + "/hqdefault.jpg" : "";
+}
+
+export function coverHtml(t, badge) {
+  const src = thumbOf(t);
+  const img = src ? '<img src="' + esc(src) + '" alt="" loading="lazy" onerror="this.remove()" />' : "";
+  return '<span class="cov' + (src ? " has-img" : "") + '">' + img +
+    '<span class="c-no">' + pad2(t.so) + "</span>" +
+    (badge ? '<span class="c-badge">' + esc(badge) + "</span>" : "") +
+    (src ? "" : '<span class="c-ttl">' + esc(t.ten) + "</span>") +
+    '<span class="c-play" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span>' +
+    "</span>";
+}
+
+/** Một thẻ truyện trong lưới. */
+export function cardHtml(t, name, badge) {
+  const href = "#tap-" + t.so;
+  return '<a class="card" href="' + esc(href) + '" data-play="' + t.so + '">' + coverHtml(t, badge) + '<span class="c-name">' + esc(name) + "</span></a>";
+}
+
+/** Thẻ khóa cho tập/phần sắp ra. */
+export function lockCardHtml(big, small) {
+  return '<div class="card locked"><span class="cov lock"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M7 11V8a5 5 0 0 1 10 0v3M6 11h12v9H6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>' + esc(big) + '</span></span><span class="c-name">' + esc(small) + "</span></div>";
+}
+
+/** Dòng giới thiệu truyện mới nhất (không chiếm chỗ như khung lớn). */
+export function featuredCaption(t) {
+  if (!t) return '<p class="cap-empty">Truyện đầu tiên sắp ra mắt. Hẹn bạn vào một đêm rất gần.</p>';
+  const src = thumbOf(t), href = "#tap-" + t.so;
+  return '<div class="cap' + (src ? " has-v" : "") + '">' +
+    (src ? '<a class="cap-v" href="' + href + '" data-play="' + t.so + '" aria-label="Xem truyện: ' + esc(t.ten) + '"><img src="' + esc(src) + '" alt="" onerror="this.remove()" /><span class="cap-pl" aria-hidden="true"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></span></a>' : "") +
+    '<div class="cap-tx"><span class="cap-l">Truyện đêm nay</span>' +
+    '<a class="cap-t" href="' + href + '" data-play="' + t.so + '">' + esc(t.ten) + "</a>" +
+    (t.tomtat ? '<p class="cap-s">' + esc(t.tomtat) + "</p>" : "") +
+    '<a class="cap-btn" href="' + href + '" data-play="' + t.so + '">▶ Xem ngay</a></div></div>';
+}
+
+/** Khu "Truyện bộ": mỗi bộ một khối (tên bộ + các phần), cuối cùng là thẻ khóa phần sau. */
+export function seriesHtml(series) {
+  if (!series.length) return "";
+  let h = '<h2 class="sec">Truyện bộ</h2>';
+  for (const s of series) {
+    h += '<div class="bo"><div class="bo-h"><h3>' + esc(s.bo) + "</h3><span>" + s.parts.length + ' phần</span></div><div class="grid">';
+    for (const t of s.parts) h += cardHtml(t, "Phần " + (t.phan ?? t.so), t.so === s.newest.so ? "Mới" : "");
+    if (s.next) h += lockCardHtml("Phần sau", s.next.phan ? "Phần " + s.next.phan : "Sắp ra");
+    h += "</div></div>";
+  }
+  return h;
+}
+
+/** Khu "Truyện lẻ": lưới các truyện lẻ đã ra (mới nhất trước) và thẻ khóa truyện lẻ sắp ra. */
+export function standaloneHtml(standalone, nextLe, nextText, newestSo) {
+  if (!standalone.length && !nextLe) return "";
+  let h = '<h2 class="sec">Truyện lẻ</h2><div class="grid">';
+  if (nextLe) h += lockCardHtml(nextText, "Truyện lẻ");
+  for (const t of standalone) h += cardHtml(t, t.ten, t.so === newestSo ? "Mới" : "");
+  h += "</div>";
+  return h;
+}
+
+/** Thanh tiến độ "x / 100 đêm". */
+export function progressHtml(count, total) {
+  const pct = Math.max(1, Math.min(100, Math.round((count / total) * 100)));
+  return '<div class="prog-head"><h2>Tất cả truyện</h2><span>' + count + " / " + total + ' đêm</span></div><div class="bar"><i style="width:' + (count ? pct : 0) + '%"></i></div>';
+}
+
+/** Các chuyên mục có video công khai đủ điều kiện; một video có thể nằm ở nhiều mục. */
+export function categoriesHtml(categories) {
+  if (!categories.length) return "";
+  let h = '<h2 class="sec">Chuyên mục</h2><div class="category-list">';
+  for (const c of categories) {
+    h += '<section class="category" id="category-' + esc(c.id) + '"><div class="cat-h"><h3>' + esc(c.label) + '</h3><span>' + c.items.length + ' video</span></div><div class="grid">';
+    for (const t of c.items) h += cardHtml(t, t.bo ? (t.phan ? "Phần " + t.phan : t.ten) : t.ten, "");
+    h += '</div></section>';
+  }
+  return h + '</div>';
+}
+
+

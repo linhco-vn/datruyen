@@ -1,0 +1,114 @@
+# Trang Dạ Truyện (datruyen.linhco.vn): kiểm tra datruyen/tap.json, dựng HTML tĩnh, đăng lên Cloudflare Pages.
+#
+# Quy tắc an toàn (giống site.yml):
+# - Chỉ ĐĂNG khi commit nằm trên nhánh chính main và vẫn là đầu nhánh.
+#   Nhánh khác và Pull Request: chỉ kiểm tra + dựng thử, không đăng.
+# - Đăng vào project riêng "datruyen" (không đụng project "linhco" của linhco.vn).
+# - Không tạo project, không đụng tên miền: project "datruyen" và tên miền datruyen.linhco.vn
+#   tạo một lần bằng tay trong Cloudflare. Chưa có project thì chỉ dựng, báo cách làm, không lỗi.
+name: Dạ Truyện
+
+on:
+  workflow_dispatch:
+  # Dựng lại mỗi đêm (00:07 giờ Việt Nam) để tập mới tới ngày tự hiện, kể cả với máy tìm kiếm.
+  # Mỗi giờ (phút 37) xem kênh YouTube có video mới không; có thì thêm vào tap.json và đăng ngay.
+  schedule:
+    - cron: "7 17 * * *"
+    - cron: "37 * * * *"
+  push:
+    paths:
+      - "datruyen/**"
+      - ".github/workflows/datruyen.yml"
+  pull_request:
+    paths:
+      - "datruyen/**"
+      - ".github/workflows/datruyen.yml"
+
+permissions:
+  contents: write   # commit tap.json khi có video mới từ kênh
+  actions: read
+
+concurrency:
+  group: datruyen-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Lấy video mới từ kênh YouTube
+        id: sync
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          # Secret chỉ tồn tại trong runner; sync.mjs không ghi khóa vào log, file hay HTML.
+          YOUTUBE_DATA_API_KEY: ${{ secrets.YOUTUBE_DATA_API_KEY }}
+          YOUTUBE_PLAYLIST_CONFIG: datruyen/youtube-playlists.json
+          YOUTUBE_MAX_PLAYLIST_PAGES: 20
+          YOUTUBE_API_RETRIES: 2
+        run: |
+          node datruyen/sync.mjs
+          if git diff --quiet -- datruyen/tap.json; then
+            echo "Không có video mới."
+            echo "sha=$GITHUB_SHA" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datruyen/tap.json
+          git commit -m "Dạ Truyện: thêm tập mới từ kênh YouTube"
+          if git push origin HEAD:main; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::Không đẩy được commit (nhánh vừa có commit mới). Lần chạy sau sẽ lấy lại."
+            exit 0
+          fi
+
+      - name: Kiểm tra dữ liệu và dựng trang
+        run: |
+          node --test datruyen/test.mjs
+          node datruyen/build.mjs
+          test -s datruyen/dist/index.html
+
+      - name: Check Cloudflare secrets
+        id: cf
+        # Lần xem kênh mỗi giờ: chỉ đăng khi có video mới (lần 00:07 luôn dựng lại và đăng).
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && (github.event.schedule != '37 * * * *' || steps.sync.outputs.changed == 'true')
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then echo "ready=true" >> "$GITHUB_OUTPUT"; else echo "Chưa đặt CLOUDFLARE_API_TOKEN: chỉ dựng trang, chưa đăng."; fi
+
+      - name: Guard - chỉ đăng commit mới nhất của nhánh chính
+        if: steps.cf.outputs.ready == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          HEAD_SHA="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')"
+          WANT="${{ steps.sync.outputs.sha || github.sha }}"
+          if [ "$HEAD_SHA" != "$WANT" ]; then
+            echo "Từ chối: commit $WANT không còn là đầu nhánh chính ($HEAD_SHA). Không đăng bản cũ."
+            exit 1
+          fi
+
+      - name: Deploy datruyen.linhco.vn
+        if: steps.cf.outputs.ready == 'true'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: ${{ vars.DATRUYEN_PROJECT || 'datruyen' }}
+        run: |
+          if ! npx --yes wrangler@3.114.17 pages project list 2>/dev/null | grep -qw "$PROJECT"; then
+            echo "::warning::Chưa có project Cloudflare Pages \"$PROJECT\". Tạo một lần trong Cloudflare: Workers & Pages → Create → Pages → Upload assets, đặt tên \"$PROJECT\", rồi gắn tên miền datruyen.linhco.vn. Sau đó chạy lại workflow này."
+            exit 0
+          fi
+          # Chạy trong thư mục datruyen/ để wrangler lấy kèm datruyen/functions (chuyển datruyen.linhco.id.vn → datruyen.linhco.vn)
+          (cd datruyen && npx --yes wrangler@3.114.17 pages deploy dist --project-name "$PROJECT" --branch main)
+          echo "Đã đăng: https://datruyen.linhco.vn"

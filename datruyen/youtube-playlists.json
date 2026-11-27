@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "playlists": [
+    { "category": "ma-ngan", "playlistId": "", "label": "Ma ngắn" },
+    { "category": "kinh-di-ngan", "playlistId": "", "label": "Kinh dị ngắn" },
+    { "category": "ma-dai", "playlistId": "", "label": "Ma dài" },
+    { "category": "kinh-di-dai", "playlistId": "", "label": "Kinh dị dài" },
+    { "category": "kinh-di-tam-ly", "playlistId": "", "label": "Kinh dị tâm lý" },
+    { "category": "ma-dan-gian", "playlistId": "", "label": "Ma dân gian" },
+    { "category": "trinh-tham", "playlistId": "", "label": "Trinh thám" },
+    { "category": "truyen-thuyet-do-thi", "playlistId": "", "label": "Truyền thuyết đô thị" },
+    { "category": "ho-so-bi-an", "playlistId": "", "label": "Hồ sơ bí ẩn" },
+    { "category": "truyen-bo", "playlistId": "", "label": "Truyện bộ" },
+    { "category": "tuyen-tap", "playlistId": "", "label": "Tuyển tập" },
+    { "category": "radio-dem", "playlistId": "", "label": "Radio đêm" }
+  ]
+}
+
