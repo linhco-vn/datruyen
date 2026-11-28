@@ -33,12 +33,12 @@ jobs:
           GIONG_KEY: ${{ secrets.GIONG_KEY }}
         run: |
           if [ -z "$GIONG_KEY" ]; then echo "::error::Chưa có secret GIONG_KEY"; exit 1; fi
-          openssl enc -d -aes-256-cbc -pbkdf2 -in tts-thu/giong/mau-ke.enc -out tts-thu/giong/mau-ke.wav -pass env:GIONG_KEY
+          for f in tts-thu/giong/*.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "${f%.enc}.wav" -pass env:GIONG_KEY; done
       - name: Sinh đoạn thử
-        run: python tts-thu/giong_chu.py
+        run: python tts-thu/giong_vai.py
       - name: Xóa bản giải mã
         if: always()
-        run: rm -f tts-thu/giong/mau-ke.wav
+        run: rm -f tts-thu/giong/*.wav
       - name: Lưu kết quả vào nhánh tts-thu
         run: |
           git config user.name "github-actions[bot]"
