@@ -1,13 +1,130 @@
 {
   "ghi_chu": "Tiếng động tải từ YouTube, tiêu đề video ghi 'no copyright'. Lưu dạng mã hóa (khóa GIONG_KEY) để không phát tán lại trên repo công khai. Tiêu đề 'no copyright' không phải giấy phép: trước khi đăng công khai video đầu tiên có dùng các tiếng này, đăng thử ở chế độ riêng tư để xem YouTube có báo vi phạm bản quyền không.",
   "danh_sach": {
-    "tim-dap-that":   {"file": "hieu-ung-ngoai/tim-dap-that.enc",   "giay": 4.9,  "nguon": "YouTube – 'Heartbeat Sound Effect' (soundclip)"},
-    "buoc-chan-that": {"file": "hieu-ung-ngoai/buoc-chan-that.enc", "giay": 4.7,  "nguon": "YouTube – 'Footsteps Sound Effect'"},
-    "go-cua-that":    {"file": "hieu-ung-ngoai/go-cua-that.enc",    "giay": 3.9,  "nguon": "YouTube – 'Door Knock Sound Effect'"},
-    "de-keu-that":    {"file": "hieu-ung-ngoai/de-keu-that.enc",    "giay": 16.6, "nguon": "YouTube – 'tiếng dế kêu giải bản…'"},
-    "meo-keu-that":   {"file": "hieu-ung-ngoai/meo-keu-that.enc",   "giay": 23.9, "nguon": "YouTube – 'Tiếng mèo kêu giải bản / âm thanh gọi mèo…'"},
-    "cho-sua-that":   {"file": "hieu-ung-ngoai/cho-sua-that.enc",   "giay": 20.4, "nguon": "YouTube – 'tiếng chó sủa, kêu'"},
-    "no-lon":         {"file": "hieu-ung-ngoai/no-lon.enc",         "giay": 2.6,  "nguon": "YouTube – 'Explosion Sound Effect' (gamingsoundfx)"},
-    "xi-hoi":         {"file": "hieu-ung-ngoai/xi-hoi.enc",         "giay": 11.8, "nguon": "YouTube – 'dramatic fart sound effect'", "ghi_chu": "tiếng hài, không dùng cho truyện ma"}
+    "tim-dap-that": {
+      "file": "hieu-ung-ngoai/tim-dap-that.enc",
+      "giay": 4.9,
+      "nguon": "YouTube – 'Heartbeat Sound Effect' (soundclip)"
+    },
+    "buoc-chan-that": {
+      "file": "hieu-ung-ngoai/buoc-chan-that.enc",
+      "giay": 4.7,
+      "nguon": "YouTube – 'Footsteps Sound Effect'"
+    },
+    "go-cua-that": {
+      "file": "hieu-ung-ngoai/go-cua-that.enc",
+      "giay": 3.9,
+      "nguon": "YouTube – 'Door Knock Sound Effect'"
+    },
+    "de-keu-that": {
+      "file": "hieu-ung-ngoai/de-keu-that.enc",
+      "giay": 16.6,
+      "nguon": "YouTube – 'tiếng dế kêu giải bản…'"
+    },
+    "meo-keu-that": {
+      "file": "hieu-ung-ngoai/meo-keu-that.enc",
+      "giay": 23.9,
+      "nguon": "YouTube – 'Tiếng mèo kêu giải bản / âm thanh gọi mèo…'"
+    },
+    "cho-sua-that": {
+      "file": "hieu-ung-ngoai/cho-sua-that.enc",
+      "giay": 20.4,
+      "nguon": "YouTube – 'tiếng chó sủa, kêu'"
+    },
+    "no-lon": {
+      "file": "hieu-ung-ngoai/no-lon.enc",
+      "giay": 2.6,
+      "nguon": "YouTube – 'Explosion Sound Effect' (gamingsoundfx)"
+    },
+    "xi-hoi": {
+      "file": "hieu-ung-ngoai/xi-hoi.enc",
+      "giay": 11.8,
+      "nguon": "YouTube – 'dramatic fart sound effect'",
+      "ghi_chu": "tiếng hài, không dùng cho truyện ma"
+    },
+    "het-nu-tre-1": {
+      "file": "hieu-ung-ngoai/het-nu-tre-1.enc",
+      "giay": 0.7,
+      "mo_ta": "nữ trẻ hét",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nu-tre-2": {
+      "file": "hieu-ung-ngoai/het-nu-tre-2.enc",
+      "giay": 0.9,
+      "mo_ta": "nữ trẻ hét (2)",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nu-giat-minh-1": {
+      "file": "hieu-ung-ngoai/het-nu-giat-minh-1.enc",
+      "giay": 1.5,
+      "mo_ta": "nữ trẻ hét giật mình",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nu-giat-minh-2": {
+      "file": "hieu-ung-ngoai/het-nu-giat-minh-2.enc",
+      "giay": 1.0,
+      "mo_ta": "nữ trẻ hét giật mình (2)",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nu-tre-vong": {
+      "file": "hieu-ung-ngoai/het-nu-tre-vong.enc",
+      "giay": 4.3,
+      "mo_ta": "nữ trẻ hét có tiếng vọng",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nu-vong": {
+      "file": "hieu-ung-ngoai/het-nu-vong.enc",
+      "giay": 2.6,
+      "mo_ta": "nữ hét và vọng",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nu-dai": {
+      "file": "hieu-ung-ngoai/het-nu-dai.enc",
+      "giay": 3.9,
+      "mo_ta": "nữ hét dài",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nam-30": {
+      "file": "hieu-ung-ngoai/het-nam-30.enc",
+      "giay": 1.0,
+      "mo_ta": "đàn ông ~30 tuổi hét",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nam-25-dau-don": {
+      "file": "hieu-ung-ngoai/het-nam-25-dau-don.enc",
+      "giay": 4.8,
+      "mo_ta": "đàn ông ~25 tuổi hét dài, đau đớn",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-nam-dai": {
+      "file": "hieu-ung-ngoai/het-nam-dai.enc",
+      "giay": 1.8,
+      "mo_ta": "nam hét dài",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-con-trai": {
+      "file": "hieu-ung-ngoai/het-con-trai.enc",
+      "giay": 1.9,
+      "mo_ta": "con trai trẻ hét",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "het-ma-mi": {
+      "file": "hieu-ung-ngoai/het-ma-mi.enc",
+      "giay": 23.0,
+      "mo_ta": "tiếng hét ma mị, kinh dị",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "ma-mi": {
+      "file": "hieu-ung-ngoai/ma-mi.enc",
+      "giay": 23.5,
+      "mo_ta": "không khí ma mị (nền)",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    },
+    "dao-dau-kinh-di": {
+      "file": "hieu-ung-ngoai/dao-dau-kinh-di.enc",
+      "giay": 22.7,
+      "mo_ta": "nhạc dạo trước đoạn kinh dị",
+      "nguon": "Chủ dự án tải về (Pixabay/Mixkit – chưa ghi rõ từng file)"
+    }
   }
 }

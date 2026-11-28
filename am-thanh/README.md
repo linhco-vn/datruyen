@@ -46,7 +46,9 @@ Mỗi truyện có bảng phân vai riêng (nhân vật → giọng trong `giong
 
 ## Tiếng động thật (nguồn ngoài, đã mã hóa)
 Danh sách và nguồn ở `hieu-ung-ngoai.json`, file ở `hieu-ung-ngoai/*.enc` (cùng khóa `GIONG_KEY`):
-tim-dap-that, buoc-chan-that, go-cua-that, de-keu-that, meo-keu-that, cho-sua-that, no-lon, xi-hoi (hài – không dùng cho truyện ma).
+tim-dap-that, buoc-chan-that, go-cua-that, de-keu-that, meo-keu-that, cho-sua-that, no-lon, xi-hoi (hài – không dùng cho truyện ma);
+hét: het-nu-tre-1/2, het-nu-giat-minh-1/2, het-nu-tre-vong, het-nu-vong, het-nu-dai, het-nam-30, het-nam-25-dau-don, het-nam-dai, het-con-trai, het-ma-mi;
+nền/nhạc: ma-mi, dao-dau-kinh-di.
 Lưu ý: tiêu đề "no copyright" không phải giấy phép. Video đầu tiên dùng các tiếng này nên đăng riêng tư trước để kiểm tra YouTube có báo bản quyền không.
 
-Chưa có: quạ kêu, trẻ con khóc, tiếng cười, tiếng hét.
+Chưa có: quạ kêu, trẻ con khóc, tiếng cười.
