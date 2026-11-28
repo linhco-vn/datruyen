@@ -1,0 +1,564 @@
+1
+00:00:06,000 --> 00:00:07,023
+Ngôi mộ hướng Bắc.
+
+2
+00:00:07,403 --> 00:00:07,933
+Tập một:
+
+3
+00:00:08,313 --> 00:00:09,185
+Ngày bốc mộ.
+
+4
+00:00:10,385 --> 00:00:14,755
+Hồi nhỏ, sáng nào ông nội cũng gõ ba tiếng vào cánh cửa buồng tôi.
+
+5
+00:00:17,055 --> 00:00:17,940
+Rồi ông gọi:
+
+6
+00:00:17,940 --> 00:00:20,055
+Hưng ơi, dậy đi đồng với ông.
+
+7
+00:00:20,055 --> 00:00:21,666
+Ông mất đã bốn năm.
+
+8
+00:00:22,046 --> 00:00:25,357
+Từ ngày ấy, không ai gõ cửa buồng tôi như thế nữa.
+
+9
+00:00:26,857 --> 00:00:32,210
+Tôi tên Hưng, hai mươi tám tuổi, làm kế toán cho một công ty nhỏ trên Hà Nội.
+
+10
+00:00:32,590 --> 00:00:37,054
+Quê tôi ở một làng ven sông Đáy, đi xe máy chừng hai tiếng.
+
+11
+00:00:37,434 --> 00:00:43,692
+Ông có hai người con trai là bố tôi và chú Ba, ở giữa là cô Hai đi lấy chồng xa.
+
+12
+00:00:44,072 --> 00:00:45,399
+Tôi là cháu đích tôn.
+
+13
+00:00:45,779 --> 00:00:48,157
+Ở quê, cái danh ấy nặng lắm.
+
+14
+00:00:48,537 --> 00:00:53,355
+Giỗ chạp, hương khói, mồ mả, rồi sẽ đổ cả lên vai tôi.
+
+15
+00:00:53,855 --> 00:00:57,840
+Ông hiền, cả đời làm ruộng, chưa từng to tiếng với ai.
+
+16
+00:00:58,220 --> 00:01:04,062
+Mùa đông, ông hay ủ hai bàn chân tôi vào vạt áo bông, kể chuyện ma cho tôi nghe.
+
+17
+00:01:04,442 --> 00:01:06,574
+Kể xong, bao giờ ông cũng dặn:
+
+18
+00:01:06,574 --> 00:01:09,430
+Ma không đáng sợ bằng lòng người, cháu ạ.
+
+19
+00:01:09,430 --> 00:01:14,539
+Hồi ấy tôi chỉ nhớ hơi ấm trong vạt áo, chứ không hiểu câu ông nói.
+
+20
+00:01:15,039 --> 00:01:18,625
+Lúc ông đi, nhà tôi chôn ông tạm ở nghĩa địa làng.
+
+21
+00:01:19,005 --> 00:01:26,612
+Nhà định để đủ năm năm, sang năm mới cải táng, tức là bốc mộ, rửa cốt, rồi đưa sang nơi an táng lâu dài.
+
+22
+00:01:26,992 --> 00:01:30,644
+Nhưng đầu mùa đông, bố gọi điện bảo tôi xin nghỉ về gấp.
+
+23
+00:01:31,024 --> 00:01:34,019
+Chú Ba đã mời một thầy địa lý trên tỉnh về xem.
+
+24
+00:01:34,399 --> 00:01:38,318
+Thầy nói mộ ông bị mạch nước ngầm, phải bốc sớm.
+
+25
+00:01:38,698 --> 00:01:39,706
+Thầy tên là Lực.
+
+26
+00:01:40,086 --> 00:01:45,921
+Người ta đồn thầy xem đất giỏi, nhà nào được thầy đặt mộ cho thì làm ăn khấm khá.
+
+27
+00:01:46,421 --> 00:01:48,229
+Tôi về đến nhà vào buổi chiều.
+
+28
+00:01:48,609 --> 00:01:51,819
+Trời xám, gió từ phía sông thổi lên buốt.
+
+29
+00:01:52,199 --> 00:01:56,853
+Mẹ ngồi bóc tỏi ngoài hiên, thấy tôi thì cười, nhưng mắt thâm quầng.
+
+30
+00:01:56,853 --> 00:02:00,250
+Mấy đêm nay mẹ cứ mơ thấy ông.
+
+31
+00:02:00,250 --> 00:02:02,094
+Tôi hỏi ông có nói gì không.
+
+32
+00:02:02,474 --> 00:02:07,200
+Mẹ lắc đầu, bảo ông chỉ đứng ở cuối giường, hai ống quần ướt sũng.
+
+33
+00:02:07,580 --> 00:02:09,195
+Tôi hỏi mơ từ bao giờ.
+
+34
+00:02:09,575 --> 00:02:14,863
+Mẹ nghĩ một lúc, bảo từ hơn một tuần trước, sau hôm thầy Lực về xem mộ.
+
+35
+00:02:15,243 --> 00:02:18,544
+Tôi bảo mẹ nghe chuyện bốc mộ nên nghĩ nhiều.
+
+36
+00:02:18,924 --> 00:02:21,223
+Mẹ gật đầu, nhưng không cười.
+
+37
+00:02:22,723 --> 00:02:28,952
+Ở quê tôi, bốc mộ phải làm lúc nửa đêm, vì người ta kiêng để hài cốt thấy ánh mặt trời.
+
+38
+00:02:29,332 --> 00:02:32,965
+Thợ đã đào sẵn từ chiều, chừa lại lớp đất cuối.
+
+39
+00:02:33,345 --> 00:02:36,167
+Mười một giờ đêm, cả nhà ra nghĩa địa.
+
+40
+00:02:36,547 --> 00:02:39,336
+Đèn pin, đèn dầu, hương, vàng mã.
+
+41
+00:02:39,716 --> 00:02:41,504
+Và một cái tiểu sành mới.
+
+42
+00:02:42,004 --> 00:02:44,752
+Cụ Tạo, ông trùm làng, cũng có mặt.
+
+43
+00:02:45,132 --> 00:02:48,151
+Việc hiếu hỉ trong làng, nhà nào cũng mời cụ.
+
+44
+00:02:48,531 --> 00:02:50,776
+Thầy Lực thì đã đứng đợi sẵn.
+
+45
+00:02:51,156 --> 00:02:59,768
+Ông ta chừng năm mươi, người gầy, áo khoác đen dài, tay cầm cái la bàn gỗ cũ, mặt gỗ bóng lên vì cầm tay nhiều năm.
+
+46
+00:03:00,148 --> 00:03:02,508
+Phải nói là ông ta làm việc rất kỹ.
+
+47
+00:03:02,888 --> 00:03:10,484
+Ông ta dặn thợ nhẹ tay, tự cúi xuống gạt từng lớp đất, giọng trầm và chắc, khiến cả nhà yên tâm.
+
+48
+00:03:10,864 --> 00:03:13,359
+Chỉ có đôi mắt là tôi không ưa.
+
+49
+00:03:13,739 --> 00:03:18,404
+Đôi mắt ấy không dừng ở mặt ai, cứ lướt qua người ta như đang đếm.
+
+50
+00:03:18,904 --> 00:03:20,712
+Chú Ba đứng sát bên thầy.
+
+51
+00:03:21,092 --> 00:03:27,564
+Chú tôi tính ngang, ở làng chẳng chịu nhịn ai, vậy mà đứng trước thầy Lực lại khom lưng dạ vâng.
+
+52
+00:03:27,944 --> 00:03:30,258
+Tôi nghe loáng thoáng thầy nói với chú:
+
+53
+00:03:30,258 --> 00:03:31,650
+Việc của anh, tôi lo.
+
+54
+00:03:32,030 --> 00:03:33,625
+Việc của tôi, anh nhớ.
+
+55
+00:03:33,625 --> 00:03:35,547
+Tôi đoán là chuyện tiền công.
+
+56
+00:03:36,047 --> 00:03:39,035
+Tiếng cuốc bổ xuống lớp đất cuối nghe rất rõ.
+
+57
+00:03:45,035 --> 00:03:49,090
+Xung quanh là hàng trăm ngôi mộ, im lìm, như đang nghiêng tai nghe.
+
+58
+00:03:49,590 --> 00:03:51,545
+Rồi lưỡi cuốc chạm nắp ván.
+
+59
+00:03:51,925 --> 00:03:53,384
+Một người thợ kêu lên:
+
+60
+00:03:53,384 --> 00:03:56,375
+Ơ, đất khô thế này mà ván lại ướt?
+
+61
+00:03:56,375 --> 00:04:00,042
+Nghĩa địa nằm trên gò cao, xưa nay chưa từng ngập.
+
+62
+00:04:00,422 --> 00:04:04,592
+Thế mà cạy nắp ra, lòng quan tài đọng một lớp nước đen.
+
+63
+00:04:04,972 --> 00:04:10,596
+Bố tôi thò tay xuống rồi rụt lại ngay, như chạm phải nước giếng tháng chạp.
+
+64
+00:04:10,976 --> 00:04:12,598
+Một người thợ già lẩm bẩm:
+
+65
+00:04:12,598 --> 00:04:16,534
+Làm nghề ba mươi năm, chưa thấy mộ trên gò nào đọng nước thế này.
+
+66
+00:04:16,534 --> 00:04:18,509
+Thầy Lực liếc ông ta một cái.
+
+67
+00:04:18,889 --> 00:04:19,751
+Ông ta im.
+
+68
+00:04:20,131 --> 00:04:26,247
+Một ngọn đèn dầu đặt trên miệng huyệt bỗng tắt phụt, dù lúc ấy chẳng có cơn gió nào.
+
+69
+00:04:29,147 --> 00:04:31,627
+Tôi soi đèn dọc vách huyệt.
+
+70
+00:04:32,007 --> 00:04:35,346
+Đất hai bên khô cong, không có lấy một vệt thấm.
+
+71
+00:04:35,726 --> 00:04:37,461
+Nước chỉ nằm trong quan tài.
+
+72
+00:04:37,841 --> 00:04:41,043
+Tôi vừa mở miệng định hỏi thì chú Ba gạt đi:
+
+73
+00:04:41,043 --> 00:04:41,980
+Để thầy làm.
+
+74
+00:04:42,360 --> 00:04:43,929
+Cháu soi đèn cho chuẩn vào.
+
+75
+00:04:43,929 --> 00:04:46,944
+Thầy Lực nhìn xuống rất lâu, rồi bảo:
+
+76
+00:04:46,944 --> 00:04:49,276
+Mạch nước nó chạy lên theo chân quan tài.
+
+77
+00:04:49,656 --> 00:04:50,931
+Dời đi là ông ấm.
+
+78
+00:04:50,931 --> 00:04:52,113
+Nghe cũng có lý.
+
+79
+00:04:52,493 --> 00:04:54,692
+Mà tôi cũng không chắc mình đúng.
+
+80
+00:04:55,192 --> 00:04:56,663
+Mẹ bám chặt tay tôi.
+
+81
+00:04:57,043 --> 00:04:59,862
+Tôi nghe bà thì thầm, giọng như của người khác:
+
+82
+00:04:59,862 --> 00:05:00,634
+Ông bảo...
+
+83
+00:05:01,014 --> 00:05:02,003
+lạnh lắm...
+
+84
+00:05:02,603 --> 00:05:05,264
+Mẹ bảo trong mơ ông không nói gì cơ mà?
+
+85
+00:05:05,264 --> 00:05:06,098
+Mẹ cúi mặt.
+
+86
+00:05:06,098 --> 00:05:08,537
+Mẹ không dám kể.
+
+87
+00:05:08,917 --> 00:05:10,795
+Nói ra sợ thành thật.
+
+88
+00:05:12,295 --> 00:05:15,815
+Người ta nhặt cốt, rửa bằng rượu gừng, xếp vào tiểu.
+
+89
+00:05:16,195 --> 00:05:20,199
+Bố quỳ bên cạnh, khấn từng câu, lưng thẳng như cây cột.
+
+90
+00:05:20,579 --> 00:05:21,634
+Bố là con trưởng.
+
+91
+00:05:22,014 --> 00:05:25,302
+Những việc như thế này, bố không để ai làm thay.
+
+92
+00:05:25,802 --> 00:05:28,498
+Lúc đậy nắp tiểu, tôi nghe có tiếng gõ.
+
+93
+00:05:28,878 --> 00:05:29,608
+Rất khẽ.
+
+94
+00:05:33,530 --> 00:05:35,714
+Như từ bên trong cái tiểu sành.
+
+95
+00:05:36,094 --> 00:05:36,938
+Tôi nhìn quanh.
+
+96
+00:05:37,318 --> 00:05:38,950
+Không ai có vẻ nghe thấy.
+
+97
+00:05:39,330 --> 00:05:46,698
+Riêng thầy Lực, tôi thấy ông ta khựng tay lại một nhịp, liếc sang tôi, rồi lại cúi xuống làm tiếp.
+
+98
+00:05:47,078 --> 00:05:50,528
+Cũng có thể ông ta chỉ đang nhìn cái đèn trong tay tôi.
+
+99
+00:05:51,028 --> 00:05:55,198
+Mộ mới đặt trên mảnh gò của nhà tôi ngoài đồng, do chú Ba chọn.
+
+100
+00:05:55,578 --> 00:06:00,727
+Khi tiểu đã xuống huyệt, thầy Lực đặt la bàn lên, xoay một lúc rồi nói:
+
+101
+00:06:00,727 --> 00:06:02,806
+Gối đầu về Nam, mặt nhìn về Bắc.
+
+102
+00:06:02,806 --> 00:06:07,694
+Cụ Tạo đứng ở rìa gò, khẽ nhíu mày, mấp máy môi như muốn nói.
+
+103
+00:06:08,074 --> 00:06:10,947
+Rồi cụ thôi, chống gậy ra về trước.
+
+104
+00:06:11,447 --> 00:06:13,515
+Đắp đất xong thì hơn hai giờ.
+
+105
+00:06:13,895 --> 00:06:19,747
+Nhà tôi có lệ, xong việc mồ mả là thanh toán ngay tại chỗ, không mang nợ về nhà.
+
+106
+00:06:20,127 --> 00:06:21,030
+Bố đưa tiền.
+
+107
+00:06:21,410 --> 00:06:24,146
+Tôi xin thầy tờ biên nhận, theo thói quen.
+
+108
+00:06:24,526 --> 00:06:29,526
+Thầy Lực cười, kê giấy lên đầu gối, viết dưới ánh đèn pin rồi ký.
+
+109
+00:06:29,906 --> 00:06:33,567
+Chữ ký có nét cuối hất ngược lên, cong như lưỡi câu.
+
+110
+00:06:33,947 --> 00:06:37,098
+Dưới chữ ký, ông ta viết thêm một chữ:
+
+111
+00:06:37,478 --> 00:06:37,737
+Lực.
+
+112
+00:06:38,117 --> 00:06:39,343
+Rồi ông ta dặn:
+
+113
+00:06:39,343 --> 00:06:40,511
+Mộ mới chưa yên.
+
+114
+00:06:40,891 --> 00:06:43,849
+Kể cả đêm nay, bảy đêm liền tôi sẽ ra trấn.
+
+115
+00:06:44,229 --> 00:06:46,548
+Đêm đến, nhà mình đừng ai ra đây.
+
+116
+00:06:48,048 --> 00:06:50,002
+Trên đường về, tôi đi cuối.
+
+117
+00:06:50,382 --> 00:06:53,203
+Ra khỏi gò được một quãng, tôi ngoái lại.
+
+118
+00:06:53,583 --> 00:06:55,489
+Đốm hương trên mộ ông vẫn đỏ.
+
+119
+00:06:55,869 --> 00:07:01,782
+Cạnh đó có một bóng người gầy, lưng hơi còng, đứng im, mặt quay về phía tôi.
+
+120
+00:07:06,640 --> 00:07:08,015
+Tôi biết cái dáng ấy.
+
+121
+00:07:08,395 --> 00:07:12,246
+Cái dáng chắp tay sau lưng đứng nhìn ruộng mỗi chiều.
+
+122
+00:07:12,746 --> 00:07:13,520
+Tôi định gọi.
+
+123
+00:07:13,900 --> 00:07:15,425
+Chữ "ông" đã lên đến cổ.
+
+124
+00:07:15,805 --> 00:07:17,847
+Chân tôi bước ngược lại một bước.
+
+125
+00:07:18,227 --> 00:07:21,231
+Bố quay lại, nắm chặt cổ tay tôi.
+
+126
+00:07:21,231 --> 00:07:22,744
+Đi đám về thì không được ngoảnh lại.
+
+127
+00:07:22,744 --> 00:07:23,596
+Tay bố lạnh.
+
+128
+00:07:23,976 --> 00:07:27,271
+Bố không nói gì, cũng không ngoảnh lại lần nào nữa.
+
+129
+00:07:27,651 --> 00:07:29,284
+Tôi đoán bố cũng đã thấy.
+
+130
+00:07:29,784 --> 00:07:36,937
+Tôi tự nhủ đó chỉ là cái bóng của khói hương, của bia mộ, của đôi mắt đã thức đến hai giờ sáng.
+
+131
+00:07:37,317 --> 00:07:39,746
+Nhưng có một điều tôi không giải thích được.
+
+132
+00:07:40,126 --> 00:07:42,145
+Cái bóng ấy không làm tôi sợ.
+
+133
+00:07:42,525 --> 00:07:43,577
+Nó chỉ buồn.
+
+134
+00:07:43,957 --> 00:07:46,811
+Như một người đứng ngoài cửa, chờ ai đó mở.
+
+135
+00:07:47,311 --> 00:07:48,290
+Chúng tôi đi tiếp.
+
+136
+00:07:48,670 --> 00:07:54,600
+Ngọn đèn dầu trong tay tôi cứ ngả về phía sau, như có ai đi sát lưng thở vào.
+
+137
+00:07:54,980 --> 00:07:57,908
+Tôi quay lại, soi đèn pin về phía sau.
+
+138
+00:07:58,288 --> 00:08:01,078
+Con đường đất trắng xóa, không có ai.
+
+139
+00:08:01,458 --> 00:08:04,834
+Vừa quay lên, ngọn lửa lại ngả về phía sau.
+
+140
+00:08:06,334 --> 00:08:08,309
+Về đến nhà thì gần ba giờ.
+
+141
+00:08:08,689 --> 00:08:12,736
+Tôi vừa nằm xuống, chưa kịp nhắm mắt, thì có người gõ cửa.
+
