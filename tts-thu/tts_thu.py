@@ -91,56 +91,57 @@ def _fx_cu(path, kind):
             "atempo=0.9,lowpass=f=1500,aecho=0.8:0.6:140|300:0.35|0.2,volume=0.55", "-ar", str(SR), "-ac", "1", tmp], check=True)
         os.replace(tmp, path)
 
-PAUSE_SCALE = 0.6          # ngắt nghỉ ngắn lại so với bản đầu
-TEMPOS = {"cham-10": 0.9, "cham-15": 0.85}
+import re
+PAUSE_SCALE = 0.6
+TEMPO = 0.87
+GAP_CAU = 0.38            # nghỉ lấy hơi giữa hai câu
+GIONG_KE = ["Thiện Minh", "Thiền Tâm Đức", "Thanh Bình"]
 
-def trim(a, thr=0.01, pad=0.05):
+def trim(a, thr=0.01, pad=0.04):
     idx = np.where(np.abs(a) > thr * (np.abs(a).max() + 1e-9))[0]
     if len(idx) == 0: return a
-    s = max(0, idx[0] - int(pad * SR)); e = min(len(a), idx[-1] + int(pad * SR))
-    return a[s:e]
+    return a[max(0, idx[0] - int(pad * SR)): min(len(a), idx[-1] + int(pad * SR))]
 
-def render(path, tempo, kind):
+def slow(a, tempo, kind=None):
+    i = f"{OUT}/_in.wav"; o = f"{OUT}/_out.wav"; sf.write(i, a, SR)
     af = f"atempo={tempo}"
     if kind == "duoi-nuoc":
         af += ",atempo=0.92,lowpass=f=1500,aecho=0.8:0.6:140|300:0.35|0.2,volume=0.55"
-    out = path + f".{tempo}.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", path, "-af", af, "-ar", str(SR), "-ac", "1", out], check=True)
-    a, _ = sf.read(out, dtype="float32"); return a
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af", af, "-ar", str(SR), "-ac", "1", o], check=True)
+    b, _ = sf.read(o, dtype="float32"); return b
+
+def cau(text):
+    return [s for s in re.split(r"(?<=[.!?…:])\s+", text.strip()) if s]
+
+def say(voice, text, kind=None):
+    out = []
+    for s in cau(text):
+        a = trim(np.asarray(tts.infer(s, voice=voice), dtype=np.float32))
+        out += [slow(a, TEMPO, kind), np.zeros(int(GAP_CAU * SR), dtype=np.float32)]
+    return np.concatenate(out[:-1])
 
 tts = Vieneu()
-for f in os.listdir(OUT):
-    if f.endswith(".mp3") or f.endswith(".json"): os.remove(os.path.join(OUT, f))
-raw = {}
-for name, items in DOAN.items():
-    for k, it in enumerate(items):
-        if it[0] != "say": continue
-        _, voice, text, *rest = it
-        a = trim(np.asarray(tts.infer(text, voice=voice), dtype=np.float32))
-        p = f"{OUT}/{name}-{k:02d}.wav"; sf.write(p, a, SR); raw[(name, k)] = p
-        print(f"{name} #{k} [{voice}] {len(a)/SR:.1f}s: {text[:40]}", flush=True)
-
+for f in os.listdir(OUT): os.remove(os.path.join(OUT, f))
+name = "doan-1-tap2-dem-thu-ba"
 log = {}
-for vname, tempo in TEMPOS.items():
-    for name, items in DOAN.items():
-        parts, words, speech_sec = [], 0, 0.0
-        for k, it in enumerate(items):
-            if it[0] == "pause":
-                parts.append(np.zeros(int(it[1] * PAUSE_SCALE * SR), dtype=np.float32)); continue
-            if it[0] == "sfx":
-                parts.append(go3().astype(np.float32)); continue
-            _, voice, text, *rest = it
-            a = render(raw[(name, k)], tempo, rest[0] if rest else None)
-            if voice == HUNG:
-                words += len(text.split()); speech_sec += len(a) / SR
-            parts.append(a)
-        vt = np.concatenate(parts); n = len(vt)
-        bed = (gio if BED[name] == "gio" else nuoc)(n).astype(np.float32)
-        rawmix = f"{OUT}/{name}-{vname}-mix.wav"; sf.write(rawmix, vt + bed, SR)
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", rawmix, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
-                        "-ar", "48000", "-ac", "1", "-b:a", "160k", f"{OUT}/{name}-{vname}.mp3"], check=True)
-        log[f"{name}-{vname}"] = {"thoi_luong_giay": round(n / SR, 1), "so_chu_Hung": words,
-            "chu_moi_phut_Hung": round(words / speech_sec * 60, 1)}
+for gk in GIONG_KE:
+    parts, words, sec = [], 0, 0.0
+    for it in DOAN[name]:
+        if it[0] == "pause": parts.append(np.zeros(int(it[1] * PAUSE_SCALE * SR), dtype=np.float32)); continue
+        if it[0] == "sfx": parts.append(go3().astype(np.float32)); continue
+        _, voice, text, *rest = it
+        v = gk if voice == HUNG else voice
+        a = say(v, text, rest[0] if rest else None)
+        if voice == HUNG: words += len(text.split()); sec += len(a) / SR
+        parts.append(a)
+        print(gk, f"{len(a)/SR:.1f}s", text[:30], flush=True)
+    vt = np.concatenate(parts); n = len(vt)
+    mix = f"{OUT}/_mix.wav"; sf.write(mix, vt + gio(n).astype(np.float32), SR)
+    slug = gk.lower().replace(" ", "-")
+    for a_, b_ in (("ệ","e"),("ề","e"),("â","a"),("ứ","u"),("ì","i"),("Đ","d"),("đ","d")): slug = slug.replace(a_, b_)
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", mix, "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-ar", "48000", "-ac", "1", "-b:a", "160k", f"{OUT}/thu3-{slug}.mp3"], check=True)
+    log[gk] = {"thoi_luong_giay": round(n / SR, 1), "chu_moi_phut_ke": round(words / sec * 60, 1)}
 for f in os.listdir(OUT):
     if f.endswith(".wav"): os.remove(os.path.join(OUT, f))
 json.dump(log, open(f"{OUT}/ket-qua.json", "w"), ensure_ascii=False, indent=1)
