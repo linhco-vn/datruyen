@@ -1,29 +1,29 @@
 {
- "vai": "chu-ba",
+ "vai": "luc",
  "cau": [
-  "Để thầy làm. Cháu soi đèn cho chuẩn vào.",
-  "Anh choáng thôi. Ông về thì về phù hộ, ai lại đi hại con.",
-  "Mày thì biết cái gì! Tao trở mặt với nó là mất nhà. Vợ con tao ra đường.",
-  "Em sai rồi anh ơi.",
-  "Nhà tôi, ông cứ lấy. Cháu tôi thì không."
+  "Mạch nước nó chạy lên theo chân quan tài. Dời đi là ông ấm.",
+  "Mộ mới chưa yên. Kể cả đêm nay, bảy đêm liền tôi sẽ ra trấn. Đêm đến, nhà mình đừng ai ra đây.",
+  "Anh đã ưng thì phải chịu.",
+  "Cậu là người có học. Cậu tin một tấm ảnh với một cái đinh giết được người à?"
  ],
  "cach": [
   {
-   "nhan": "Phạm Tuyên, cách cũ trong tập một",
-   "vieneu": "Phạm Tuyên",
-   "tempo": 0.92,
+   "nhan": "Thiện Minh, cách cũ trong tập một",
+   "vieneu": "Thiện Minh",
+   "tempo": 0.84,
    "temperature": 0.8
   },
   {
-   "nhan": "Phạm Tuyên, đọc ổn định, tốc độ gốc",
-   "vieneu": "Phạm Tuyên",
-   "tempo": 1.0,
-   "temperature": 0.5
+   "nhan": "Thiện Minh, đọc ổn định, chậm vừa",
+   "vieneu": "Thiện Minh",
+   "tempo": 0.92,
+   "temperature": 0.5,
+   "gap": 0.5
   },
   {
-   "nhan": "Phạm Tuyên, đọc ổn định, chậm một chút",
-   "vieneu": "Phạm Tuyên",
-   "tempo": 0.95,
+   "nhan": "Thiện Minh, đọc ổn định, tốc độ gốc",
+   "vieneu": "Thiện Minh",
+   "tempo": 1.0,
    "temperature": 0.5,
    "gap": 0.5
   }

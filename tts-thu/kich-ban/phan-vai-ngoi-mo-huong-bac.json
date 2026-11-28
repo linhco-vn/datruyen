@@ -28,7 +28,9 @@
  },
  "chu-ba": {
   "vieneu": "Phạm Tuyên",
-  "tempo": 0.92
+  "tempo": 1.0,
+  "temperature": 0.5,
+  "chot": true
  },
  "luc": {
   "vieneu": "Thiện Minh",
