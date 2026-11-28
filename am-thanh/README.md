@@ -41,10 +41,12 @@ Mỗi truyện có bảng phân vai riêng (nhân vật → giọng trong `giong
 | cuoc-dat | cuốc / xẻng bổ đất |
 | chuong-chua | chuông chùa ngân |
 | cua-ken-ket | cửa gỗ cót két |
+| vut | tiếng "vút" lướt qua (chuyển cảnh) |
+| vut-ma | "vút" chậm có tiếng vọng – bóng ma lướt qua |
 
 ## Tiếng động thật (nguồn ngoài, đã mã hóa)
 Danh sách và nguồn ở `hieu-ung-ngoai.json`, file ở `hieu-ung-ngoai/*.enc` (cùng khóa `GIONG_KEY`):
 tim-dap-that, buoc-chan-that, go-cua-that, de-keu-that, meo-keu-that, cho-sua-that, no-lon, xi-hoi (hài – không dùng cho truyện ma).
 Lưu ý: tiêu đề "no copyright" không phải giấy phép. Video đầu tiên dùng các tiếng này nên đăng riêng tư trước để kiểm tra YouTube có báo bản quyền không.
 
-Chưa có: quạ kêu, trẻ con khóc, tiếng cười, tiếng hét, tiếng "vút" (whoosh).
+Chưa có: quạ kêu, trẻ con khóc, tiếng cười, tiếng hét.

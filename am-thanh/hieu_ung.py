@@ -200,6 +200,25 @@ def cua_ken_ket(sec=2.2):  # cửa gỗ cót két
     return _norm(_lowpass(saw * env, 3), 0.4)
 
 
+def vut(sec=1.4, ma=False):  # tiếng "vút" lướt qua; ma=True: chậm hơn, có vọng
+    n = int(sec * SR)
+    x = _rng.standard_normal(n)
+    X = np.fft.rfft(x); f = np.fft.rfftfreq(n, 1 / SR)
+    out = np.zeros(n)
+    k = 24
+    win = np.hanning(2 * n // k)
+    for i in range(k):
+        c = 300 + 2500 * np.sin(np.pi * (i + 0.5) / k)
+        Y = X * np.exp(-((f - c) / (c * 0.6)) ** 2)
+        y = np.fft.irfft(Y, n)
+        s = max(0, i * n // k - n // (2 * k)); e = min(n, s + len(win))
+        out[s:e] += y[s:e] * win[: e - s]
+    out *= np.sin(np.pi * np.arange(n) / n) ** 2
+    if ma:
+        out = _reverb(out, ((0.11, 0.45), (0.24, 0.3), (0.4, 0.18)))
+    return _norm(out, 0.7)
+
+
 TAO = {
     "go-cua-3": go_cua,
     "go-cua-xa": go_cua_xa,
@@ -220,6 +239,8 @@ TAO = {
     "cuoc-dat": cuoc_dat,
     "chuong-chua": chuong_chua,
     "cua-ken-ket": cua_ken_ket,
+    "vut": vut,
+    "vut-ma": lambda: vut(2.4, True),
 }
 
 if __name__ == "__main__":
