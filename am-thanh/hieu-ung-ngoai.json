@@ -125,6 +125,90 @@
       "giay": 22.7,
       "mo_ta": "nhạc dạo trước đoạn kinh dị",
       "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+    },
+    "qua-keu-ron-ron": {
+      "file": "hieu-ung-ngoai/qua-keu-ron-ron.enc",
+      "giay": 3.4,
+      "mo_ta": "quạ kêu rợn",
+      "nguon": "Pixabay – dragon-studio-creepy-crow-caw-322991.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "qua-keu-vong": {
+      "file": "hieu-ung-ngoai/qua-keu-vong.enc",
+      "giay": 2.6,
+      "mo_ta": "quạ kêu có tiếng vọng",
+      "nguon": "Pixabay – dragon-studio-crow-caw-with-echoing-reverb-472375.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "qua-keu": {
+      "file": "hieu-ung-ngoai/qua-keu.enc",
+      "giay": 7.7,
+      "mo_ta": "quạ kêu",
+      "nguon": "Pixabay – u_a4gfvwagf1-crow-sound-effect-hd-336784.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-cuoi-bap-be": {
+      "file": "hieu-ung-ngoai/be-cuoi-bap-be.enc",
+      "giay": 69.8,
+      "mo_ta": "em bé cười, bập bẹ (dài)",
+      "nguon": "Pixabay – freesound_community-baby-laugh-and-babbel-20073.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-cuoi-1": {
+      "file": "hieu-ung-ngoai/be-cuoi-1.enc",
+      "giay": 7.6,
+      "mo_ta": "em bé cười",
+      "nguon": "Pixabay – scottishperson-sound-effect-baby-laughing-01-237186.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-cuoi-2": {
+      "file": "hieu-ung-ngoai/be-cuoi-2.enc",
+      "giay": 10.2,
+      "mo_ta": "em bé cười (2)",
+      "nguon": "Pixabay – freesound_community-baby-laughs-85161.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-ma-khoc-1": {
+      "file": "hieu-ung-ngoai/be-ma-khoc-1.enc",
+      "giay": 5.2,
+      "mo_ta": "tiếng hồn ma em bé khóc",
+      "nguon": "Pixabay – floraphonic-haunted-ghost-baby-crying-2-184017.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-ma-khoc-2": {
+      "file": "hieu-ung-ngoai/be-ma-khoc-2.enc",
+      "giay": 5.5,
+      "mo_ta": "tiếng hồn ma em bé khóc (2)",
+      "nguon": "Pixabay – floraphonic-haunted-ghost-baby-crying-4-184018.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-khoc-ron-ron": {
+      "file": "hieu-ung-ngoai/be-khoc-ron-ron.enc",
+      "giay": 23.3,
+      "mo_ta": "em bé khóc rợn người",
+      "nguon": "Pixabay – 42151419-creepy-crying-baby-sound-effect-369620.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-khoc-1": {
+      "file": "hieu-ung-ngoai/be-khoc-1.enc",
+      "giay": 40.3,
+      "mo_ta": "em bé khóc (dài)",
+      "nguon": "Pixabay – freesound_community-baby-cry-70258.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-khoc-thuong-tam": {
+      "file": "hieu-ung-ngoai/be-khoc-thuong-tam.enc",
+      "giay": 36.4,
+      "mo_ta": "em bé khóc thương tâm",
+      "nguon": "Pixabay – bahyudinnor-heartbreaking-baby-crying-sound-effect-realistic-amp-high-quality-311648.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-khoc-gat": {
+      "file": "hieu-ung-ngoai/be-khoc-gat.enc",
+      "giay": 7.1,
+      "mo_ta": "em bé khóc gắt, giận dữ",
+      "nguon": "Pixabay – freesound_community-angry-baby-cry-36152.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-khoc-2": {
+      "file": "hieu-ung-ngoai/be-khoc-2.enc",
+      "giay": 39.8,
+      "mo_ta": "em bé khóc (2, dài)",
+      "nguon": "Pixabay – freesound_community-baby-crying-64996.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+    },
+    "be-khoc-3": {
+      "file": "hieu-ung-ngoai/be-khoc-3.enc",
+      "giay": 4.5,
+      "mo_ta": "em bé khóc (3)",
+      "nguon": "Pixabay – dragon-studio-baby-crying-463213.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
     }
   }
 }
