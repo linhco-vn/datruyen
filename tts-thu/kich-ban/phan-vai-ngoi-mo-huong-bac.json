@@ -46,8 +46,12 @@
   "tempo": 0.92
  },
  "tho-gia": {
-  "mau": "mau-ong-gia",
-  "tempo": 0.9
+  "mau": "mau-ong",
+  "tempo": 0.92,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.6,
+  "chot": true
  },
  "co-gai": {
   "vieneu": "Ngọc Linh",
@@ -58,8 +62,12 @@
   "chot": true
  },
  "cu-cu": {
-  "mau": "mau-ong-gia",
-  "tempo": 0.86
+  "mau": "mau-ong",
+  "tempo": 0.92,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.6,
+  "chot": true
  },
  "ba-lai": {
   "mau": "mau-ba",

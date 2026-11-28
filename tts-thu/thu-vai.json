@@ -1,32 +1,34 @@
 {
- "vai": "cu-cu",
+ "vai": "ba-lai",
  "cau": [
-  "Ta đi. Năm lũ ấy ông cháu cõng ta qua dòng nước. Lần này ta không im nữa.",
-  "Bùa yểm như hòn đá ném lên trời. Không rơi trúng ai thì rơi vào đầu kẻ ném.",
-  "Đường ấy giờ là đường của nó. Ai bước theo là bước vào."
+  "Mộ ông mày quay mặt đi đằng nào?",
+  "Phía Bắc cái gò ấy là ao đìa nhà ông Khoát. Hồi tao mười mấy tuổi, có đứa con gái chết đuối ở đấy.",
+  "Thằng Lực à? Nó học cụ Cử bên kia sông, học dở thì bị cụ đuổi."
  ],
  "cach": [
   {
-   "nhan": "Ông già mẫu cũ, cách cũ",
-   "mau": "mau-ong-gia",
-   "tempo": 0.86,
-   "temperature": 0.8
-  },
-  {
-   "nhan": "Ông già mẫu cũ, đọc ổn định",
-   "mau": "mau-ong-gia",
-   "tempo": 0.92,
+   "nhan": "Giọng bà, đọc ổn định, có lọc nhiễu",
+   "mau": "mau-ba",
+   "tempo": 0.95,
    "denoise": true,
    "temperature": 0.5,
-   "gap": 0.6
+   "gap": 0.5
   },
   {
-   "nhan": "Giọng ông già thứ nhất anh gửi, đọc ổn định",
-   "mau": "mau-ong",
-   "tempo": 0.92,
-   "denoise": true,
+   "nhan": "Giọng bà, đọc ổn định, không lọc nhiễu",
+   "mau": "mau-ba",
+   "tempo": 0.95,
+   "denoise": false,
    "temperature": 0.5,
-   "gap": 0.6
+   "gap": 0.5
+  },
+  {
+   "nhan": "Giọng có sẵn Ngọc Huyền, chỉnh già",
+   "vieneu": "Ngọc Huyền",
+   "tempo": 0.95,
+   "temperature": 0.5,
+   "gap": 0.5,
+   "fx": "gia"
   }
  ]
 }

@@ -6,7 +6,7 @@ SR = 48000; OUT = "tts-thu/out"; G = "am-thanh/giong"; KE = f"{G}/mau-ke.wav"
 os.makedirs(OUT, exist_ok=True)
 spec = json.load(open("tts-thu/thu-vai.json", encoding="utf-8"))
 tts = Vieneu()
-FX = {None: "", "tram": ",asetrate=45600,aresample=48000,atempo=1.05", "ky-uc": ",lowpass=f=6000,aecho=0.7:0.5:90:0.25,volume=0.9",
+FX = {None: "", "gia": ",asetrate=45600,aresample=48000,atempo=1.0,vibrato=f=5.5:d=0.1", "tram": ",asetrate=45600,aresample=48000,atempo=1.05", "ky-uc": ",lowpass=f=6000,aecho=0.7:0.5:90:0.25,volume=0.9",
       "giac-mo": ",aecho=0.8:0.7:280|560:0.3|0.18,volume=0.85", "thi-tham": ",lowpass=f=5000,volume=0.6",
       "duoi-nuoc": ",lowpass=f=1500,aecho=0.8:0.6:140|300:0.35|0.2,volume=0.55"}
 def ff(a, af):
