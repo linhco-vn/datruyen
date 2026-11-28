@@ -11,12 +11,13 @@ TEMPO, GAP = 0.87, 0.38
 FX = {None: "", "duoi-nuoc": ",atempo=0.92,lowpass=f=1500,aecho=0.8:0.6:140|300:0.35|0.2,volume=0.55",
       "mo": ",aecho=0.8:0.7:280|560:0.3|0.18,volume=0.85"}
 THU = [
- ("Mẫu nam sáu mươi tuổi, vai bố", "mau-nam-60", "Đi đám về thì không được ngoảnh lại.", None),
- ("Mẫu nam sáu mươi tuổi, vai bố", "mau-nam-60", "Đêm nay chú ra mộ. Tha hay không, để sau.", None),
- ("Mẫu nam sáu mươi tuổi, vai cụ Tạo", "mau-nam-60", "Hướng Bắc không có tội. Cái tội là nó nhìn ra cái ao.", None),
- ("Mẫu nữ sáu mươi tuổi, vai mẹ", "mau-nu-60", "Mấy đêm nay mẹ cứ mơ thấy ông.", None),
- ("Mẫu nữ sáu mươi tuổi, vai mẹ", "mau-nu-60", "Mẹ không dám kể. Nói ra sợ thành thật.", None),
- ("Mẫu nữ sáu mươi tuổi, vai mẹ, câu cuối truyện", "mau-nu-60", "Đứa con gái ấy cũng là con nhà người ta.", None),
+ ("Nam bốn mươi, vai thầy Lực", "mau-nam-40", "Mộ mới chưa yên. Kể cả đêm nay, bảy đêm liền tôi sẽ ra trấn. Đêm đến, nhà mình đừng ai ra đây.", None),
+ ("Nam bốn mươi lăm, vai chú Ba", "mau-nam-45", "Mày thì biết cái gì! Tao trở mặt với nó là mất nhà. Vợ con tao ra đường.", None),
+ ("Nam bốn mươi lăm, vai chú Ba", "mau-nam-45", "Nhà tôi, ông cứ lấy. Cháu tôi thì không.", None),
+ ("Nữ bốn mươi lăm, vai thím Ba", "mau-nu-45", "Cháu xem giúp thím tờ giấy này với. Thím đọc mãi không hiểu.", None),
+ ("Nữ trẻ mẫu hai, vai cô gái dưới ao", "mau-nu-tre-2", "Xuống đây... dưới này ấm lắm...", "duoi-nuoc"),
+ ("Nữ trẻ mẫu hai, giọng thường", "mau-nu-tre-2", "Xuống đây... dưới này ấm lắm...", None),
+ ("Nữ trẻ mẫu một, mẫu rất ngắn", "mau-nu-tre", "Xuống đây... dưới này ấm lắm...", None),
 ]
 tts = Vieneu()
 def trim(a, thr=0.01, pad=0.04):
@@ -39,6 +40,6 @@ for k, (nhan, mau, cau, kind) in enumerate(THU, 1):
     print(k, nhan, flush=True)
 sf.write(f"{OUT}/_mix.wav", np.concatenate(parts), SR)
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{OUT}/_mix.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
-                "-ar", "48000", "-ac", "1", "-b:a", "160k", f"{OUT}/giong-nhan-vat-2.mp3"], check=True)
+                "-ar", "48000", "-ac", "1", "-b:a", "160k", f"{OUT}/giong-nhan-vat-3.mp3"], check=True)
 for f in os.listdir(OUT):
     if f.endswith(".wav"): os.remove(os.path.join(OUT, f))
