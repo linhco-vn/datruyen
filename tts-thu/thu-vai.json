@@ -1,32 +1,43 @@
 {
- "vai": "ke",
+ "vai": "co-gai",
  "cau": [
-  "Hồi nhỏ, sáng nào ông nội cũng gõ ba tiếng vào cánh cửa buồng tôi.",
-  "Ở quê tôi, bốc mộ phải làm lúc nửa đêm, vì người ta kiêng để hài cốt thấy ánh mặt trời. Thợ đã đào sẵn từ chiều, chừa lại lớp đất cuối.",
-  "Về đến nhà thì gần ba giờ. Tôi vừa nằm xuống, chưa kịp nhắm mắt, thì có người gõ cửa."
+  "Xuống đây... dưới này ấm lắm...",
+  "Xuống đây..."
  ],
  "cach": [
   {
-   "nhan": "Giọng chú, cách cũ trong tập một",
-   "mau": "mau-ke",
-   "tempo": 0.87,
-   "temperature": 0.8
+   "nhan": "Nữ trẻ mẫu hai, cách cũ",
+   "mau": "mau-nu-tre-2",
+   "tempo": 0.9,
+   "temperature": 0.8,
+   "fx": "duoi-nuoc"
   },
   {
-   "nhan": "Giọng chú, đọc ổn định, có lọc nhiễu",
-   "mau": "mau-ke",
-   "tempo": 0.92,
+   "nhan": "Nữ trẻ mẫu hai, đọc ổn định",
+   "mau": "mau-nu-tre-2",
+   "tempo": 1.0,
    "denoise": true,
    "temperature": 0.5,
-   "gap": 0.45
+   "fx": "duoi-nuoc",
+   "gap": 0.6
   },
   {
-   "nhan": "Giọng chú, đọc ổn định, không lọc nhiễu",
-   "mau": "mau-ke",
-   "tempo": 0.92,
+   "nhan": "Nữ trẻ mẫu hai, đọc ổn định, không lọc nhiễu",
+   "mau": "mau-nu-tre-2",
+   "tempo": 1.0,
    "denoise": false,
    "temperature": 0.5,
-   "gap": 0.45
+   "fx": "duoi-nuoc",
+   "gap": 0.6
+  },
+  {
+   "nhan": "Giọng trẻ mẫu một, đọc ổn định",
+   "mau": "mau-tre",
+   "tempo": 1.0,
+   "denoise": true,
+   "temperature": 0.5,
+   "fx": "duoi-nuoc",
+   "gap": 0.6
   }
  ]
 }

@@ -1,7 +1,9 @@
 {
  "ke": {
   "mau": "mau-ke",
-  "tempo": 0.87
+  "tempo": 0.87,
+  "temperature": 0.8,
+  "chot": true
  },
  "ong": {
   "mau": "mau-ong-2",
