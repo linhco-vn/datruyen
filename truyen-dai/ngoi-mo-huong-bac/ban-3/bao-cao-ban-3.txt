@@ -1,0 +1,111 @@
+BÁO CÁO BẢN 3 – NGÔI MỘ HƯỚNG BẮC (Dạ Truyện, truyện dài 5 tập)
+Ngày: 28/11/2026. Không phải phần kịch bản, không đọc audio.
+
+======================================================================
+1. SỐ CHỮ
+======================================================================
+Cách đếm: tách theo khoảng trắng, bỏ dòng tiêu đề tập và mọi ký hiệu "(ngừng)". Đếm bằng script Python trên tệp TXT.
+- Tập 1: 1.323
+- Tập 2: 1.317
+- Tập 3: 1.364
+- Tập 4: 1.341
+- Tập 5: 1.315
+- Tổng: 6.660 (cả 5 tập nằm trong khoảng 1.300–1.600).
+Thời lượng: CHƯA thử TTS. Ước tính thô khoảng 8–10 phút/tập tùy tốc độ đọc và khoảng nghỉ, chỉ để tham khảo. Nếu đo TTS thực tế mà thiếu thì cần thêm cảnh, không kéo chậm giọng.
+Nhận xét: cả 5 tập mới ở sát mức dưới 1.300. Nếu cần chắc đạt 9–11 phút, nên thêm khoảng 100–200 chữ mỗi tập sau khi duyệt khung.
+
+======================================================================
+2. QUY LUẬT HƯ CẤU (dùng thống nhất trong truyện)
+======================================================================
+- Lực chôn một gói vải ở chân mộ (phía Bắc), trong có ảnh người bị nhắm tới, rồi đóng một cây đinh xuyên qua gói xuống đất về phía chân tiểu.
+- Cây đinh giữ vong ông lại, không cho đi ("đóng vào chân ông"). Mặt mộ nhìn ra ao đìa nên ngôi mộ thành "cái cầu" nối cái ao (nơi người chết đuối "tìm người thế chỗ" theo lời đồn) với người trong ảnh.
+- Mỗi đêm vào giờ dần, khoảng 3 giờ, Lực ra "gọi" một lần. Đủ 7 đêm thì yểm thành.
+- Ông bị giữ nhưng vẫn quanh quẩn được: gõ ba tiếng lúc 3 giờ, đúng giờ bị gọi, để báo con cháu. Đó là thói quen gọi cửa của ông lúc sinh thời (cài ở đầu tập 1, Hưng nhận ra ở tập 3).
+- Muốn gỡ: phải rút đinh trước 3 giờ của một đêm nào đó, và NGƯỜI ĐÃ ƯNG CHO LÀM (chú Ba) phải tự tay rút. Người khác rút thì đinh gãy, coi như đóng thêm. Vì vậy không làm được ở đêm 6: chú Ba từ chối. Chờ đến đêm 7 là do bị ép, không phải cố ý chờ.
+- Rút đinh thì ông được thả, nhưng mộ còn nhìn ra ao thì "đường" vẫn mở. Phải quay mộ (đầu tiểu về Bắc, mặt nhìn về Nam) mới cắt được đường.
+- Ảnh của ai thì người ấy giữ, không để lọt tay (cụ Cử dặn ở tập 4). Đây là lý do Lực tìm cách giật tấm ảnh ở tập 5.
+- "Bùa yểm như hòn đá ném lên trời. Không rơi trúng ai thì rơi vào đầu kẻ ném" (tập 3). Khi đường bị cắt khỏi Hưng, cái ao "kéo" Lực (tập 5).
+- Biện pháp phòng vệ trong lúc chờ: không để ai ngủ một mình, tránh chỗ có nước (tập 3). Đêm 6 biện pháp thất bại vì bố, một tay bó bột và kiệt sức, ngủ gục (tập 4).
+- Cụ Cử luôn nói rõ "đây là cái ta học, đúng sai ta không dám chắc". Truyện không trình bày nghi thức như hướng dẫn thực hành.
+
+======================================================================
+3. DÒNG THỜI GIAN
+======================================================================
+| Thời điểm | Sự việc | Tập |
+| ~10 ngày trước | Lực và thợ ra mộ cũ với xà beng, hai can nhựa (cụ Tạo thấy). Mẹ bắt đầu mơ thấy ông ướt. | 1, 3 |
+| Đêm 1 | Thợ đào sẵn từ chiều; 23h bốc mộ. Nước chỉ đọng trong quan tài, vách huyệt khô. Ba tiếng gõ trong tiểu. Đặt mộ mới gối Nam, mặt Bắc. Hơn 2h xong, biên nhận (chữ ký móc câu, chữ "Lực"). Thấy bóng ông. Gần 3h về nhà, tiếng gõ đầu tiên. | 1–2 |
+| Ngày 2 | Vệt chân ướt. Chiều: bố nói dối đi chợ, thật ra lên xã ký giấy, lạc tay lái xuống mương, gãy tay. Tối chú Ba sang, mẹ kể lại. | 2 |
+| Đêm 2 | Cài then, kê ghế, không mở. Sáng thấy then bị rút, ghế bị đẩy lùi. | 2 |
+| Đêm 3 | Rắc tro, quay phim. Một dấu chân trần duy nhất. Cả nhà cùng thấy. | 2 |
+| Ngày 4 | Xem phim: dấu chân hiện giữa hai khung hình; mất 40 giây trong trí nhớ. Bát hương nứt. Bà Lài: ao đìa, Lực bị đuổi, xe biển tỉnh đòi nợ. | 2 |
+| Đêm 4 | Mơ cái đinh; 2h57 ra mộ, thấy đất bị xới ở chân mộ (phía Bắc); gặp Lực. Ở nhà, 3h mẹ vẫn nghe tiếng gõ. | 2–3 |
+| Ngày 5 | Sáng: cụ Tạo kể chuyện hai can nhựa; bố đưa giấy hẹn ở xã. Trưa: trả nồi cho thím, thím đưa giấy vay (bên cho vay Trịnh Văn Lực), so với biên nhận thấy cùng chữ ký. Chiều: qua đò (đò nặng như chở hai người), gặp cụ Cử (vệt ướt trên trụ cổng). | 3 |
+| Đêm 5 (chạng vạng) | Xe biển tỉnh ở nhà chú Ba, nghe lén: "tờ cam kết", "còn hai đêm nữa", "nhà anh trưởng sẽ có tang". Bị phát hiện, chạy về. Mẹ sốt, đưa trạm xá. | 3–4 |
+| Ngày 6 | Gần trưa mẹ hạ sốt, được về. Hưng đối chất, chú Ba đuổi về. | 4 |
+| Đêm 6 | Bố canh rồi ngủ gục. Hưng mộng du ra ao, nước tới bụng, bị một bàn tay kéo giật lùi lên bờ. Chó dẫn mẹ và bố ra (kể lại sau). Ở nhà chú Ba, 3h cũng có tiếng gõ. | 4 |
+| Ngày 7 | Chiều: chú Ba nhận lỗi. Chạng vạng: đón cụ Cử. | 4 |
+| Đêm 7 → rạng sáng ngày 8 | 23h ra đồng. ~1h Lực tới, giằng co. Chú Ba rút đinh, lộ ảnh Hưng. ~1h50 Lực giật ảnh, bị chú Ba quật ngã, trói. 2h20 chạm tiểu, nước rỉ từ vách Bắc. Hưng đọc la bàn, quay tiểu. Lực tuột dây, đi về phía ao. 2h55 đắp xong; 3h áp tai xuống mộ: im lặng. Gần 4h về nhà, mẹ: "Đêm nay không ai gõ cửa." | 4–5 |
+| Sáng ngày 8 | Lực được kéo lên từ ao; Hưng có mặt. | 5 |
+| Mấy hôm sau | Chú Ba, thím trình báo; Hưng đi cùng. Bốn nhà khác tìm đến (nghe kể). Bố rút hồ sơ. Cụ Cử đốt đinh và ảnh ở đền. Mẹ thắp hương ở bờ ao. | 5 |
+| Giỗ ông / Tết | Chú Ba nhận lỗi trước họ; đến Tết bố mới sang nhà chú. | 5 |
+| +49 ngày | Giấc mơ cuối. | 5 |
+Khoảng cách: nghĩa địa/gò mộ – nhà đi bộ dưới 1 giờ (đêm 1 hơn 2h xong, gần 3h về; đêm 7, 3h xong, gần 4h về). Đêm 7 không ai ở mộ chờ tiếng gõ "tại nhà"; tiếng gõ ở nhà do mẹ xác nhận.
+
+======================================================================
+4. BẢNG MANH MỐI
+======================================================================
+| Manh mối | Xuất hiện | Phát triển | Giải quyết |
+| Ba tiếng gõ | T1 (thói quen ông, trong tiểu, cuối tập) | T2 (đêm 1–3), T3 (trụ cổng cụ Cử) | T5: im lặng lúc 3h; mẹ: "không ai gõ cửa" |
+| Quan tài đọng nước, vách khô | T1 | T3 (cụ Tạo: hai can – giả thuyết) | T4 chú Ba thú nhận; T5 nước rỉ ở vách Bắc là hiện tượng thật, đối lập với nước do người đổ |
+| Mẹ mơ ông ướt trước cải táng | T1 | T3 (trùng mốc ~10 ngày) | T4 (nước đổ vào mộ cũ) |
+| Mẹ giấu lời "lạnh" | T1 | – | T1 ("nói ra sợ thành thật") |
+| Cụ Tạo nhíu mày | T1 | T3 (hướng Bắc nhìn ra ao, hai can, vì sao im) | T3 |
+| Biên nhận, chữ ký móc câu | T1 | T3 (giấy vay Trịnh Văn Lực, so chữ ký) | T3 xác nhận mạnh; T4 chú Ba thừa nhận |
+| Xe biển tỉnh, đòi nợ | T2 | T3 (xe đỗ khi Lực ở nhà chú) | T3–T4 |
+| Tai nạn của bố | T2 | T3 (đi ký giấy) | T3 |
+| Dấu chân trần, tiếng nước tí tách | T2 | T3 (đò, cổng cụ Cử), T4 (đường về, bờ ao) | T5 (bóng ông giữa mộ và ao) |
+| 40 giây mất trí nhớ | T2 | T3 (khiến Hưng chấp nhận khả năng) | Để mở có chủ ý; không giải thích thêm |
+| Cái đinh trong mơ | T2 | T3 (quy luật) | T4 (tìm thấy, chú Ba rút) |
+| Cô gái chết đuối / giọng nữ | T2 (lời đồn) | T4 (dụ Hưng) | T5 (giọng trong huyệt, bóng ở mép ao, kéo Lực; mẹ cúng). Nguồn gốc để mơ hồ có chủ ý; sau khi quay mộ không còn nhắm tới Hưng ("không phải tên tôi nữa") |
+| "Kỵ nhánh trưởng, nhà có tang" | T3 | T3 cuối tập ("nhà anh trưởng sẽ có tang") | T5 (ảnh Hưng: cái tang đã chọn sẵn tên) |
+| Tờ cam kết gán đất | T3 (nghe lén) | T4 (chú Ba kể) | T5 (đem trình báo; bố rút hồ sơ, đất không sang tay) |
+| Quá khứ Lực, làng Vân | T3 | T4 (cụ Cử nhắc làm Lực khựng lại) | T5 (bốn nhà khác) |
+| "Hòn đá ném lên trời" | T3 | – | T5 (ao kéo Lực) |
+| Cụ Cử mắt kém | T3 | T4 (phải dìu) | T5 (không đọc được kim → Hưng đọc la bàn, vai trò quyết định) |
+
+======================================================================
+5. CÁC P1 ĐÃ XỬ LÝ (đã đối chiếu trên văn bản bản 3)
+======================================================================
+P1-01 Thời gian: thêm đêm 2 (then, ghế); bỏ câu "những ngày sau"; mọi hiện tượng đều có mốc (bát hương nứt vào sáng ngày 4). Đêm 7 đắp xong 2h55, chờ tiếng gõ ngay tại mộ, gần 4h về.
+P1-02 Quy luật: xem mục 2. Lý do không làm sớm là chú Ba từ chối (T4: "Tao trở mặt với nó là mất nhà…"). Biện pháp phòng vệ và lý do thất bại có ở T3 và T4.
+P1-03 Cô gái dưới ao: T4 dụ Hưng; T5 giọng trong huyệt rồi bóng ở mép ao; Lực bị kéo đúng theo quy luật "hòn đá". Ông luôn là người kéo Hưng lại.
+P1-04 Đinh và ảnh: T2 ông chỉ nói "cái đinh… đóng vào chân ông"; T4 câu "Ông đã nói về nó trong mơ" (không còn "cái đinh trong giấc mơ"). Đã bỏ câu "người chịu tang đầu tiên là cháu đích tôn" và câu "cái tang có khi không dành cho bố tôi".
+P1-05 Chủ nợ: xác nhận mạnh từ T3 (tên trên giấy vay và chữ ký trùng biên nhận, kèm câu "chưa phải là bằng chứng, nhưng đủ để tôi sợ"). Bí ẩn chuyển sang "cái tang dành cho ai", lời giải là tấm ảnh. Cơ chế chiếm đất: bố tặng cho đất cho chú Ba, rồi chú sang cho Lực theo tờ cam kết. Hưng gặp nạn không tự làm đất chuyển quyền; đó là đòn tâm lý ép bố.
+P1-06 Cao trào: Lực đe dọa chú Ba, giằng co, giật ảnh, thao túng Hưng ("Cậu là người có học…"). Chú Ba chọn bảo vệ cháu ("Nhà tôi ông cứ lấy. Cháu tôi thì không.") và tự tay rút đinh. Hưng đọc la bàn, quay tiểu trong lúc nước dâng. Gia đình không đuổi theo Lực vì lời cụ Cử và vì phải đắp xong trước 3h.
+P1-07 Cảnh ao: tỉnh dậy cách bờ 4–5 bước, nước tới đầu gối; bước thêm thì tới bụng; bị lôi giật lùi từng đoạn tới khi lưng chạm bờ.
+P1-08 Bằng chứng: lời cụ Tạo giữ ở mức "có thể thôi"; xác nhận bằng lời thú nhận ở T4. Có lý do cụ Tạo im ("đúng thì chẳng ai cảm ơn…") và lý do cụ Cử chưa giúp sớm ("người khuất không nói tên… ta chờ người sống tìm đến").
+
+P2/P3 chính đã sửa: vì sao thợ chạm nắp nhanh (đào sẵn từ chiều); cải táng năm năm là ý định của gia đình; vì sao Hưng im (chú Ba gạt đi); Lực có những lúc làm việc rất chuyên nghiệp; biên nhận ở nghĩa địa có lý do (lệ thanh toán tại chỗ); vai trò cụ Tạo; bố "đừng ngoảnh lại"; ông có hai con trai (giải thích tên chú Ba); chú Ba biết chuyện tai nạn qua mẹ; tro "nguyên, không một vết giẫm" với một dấu chân duy nhất; góc quay; hồ sơ đất biết qua giấy hẹn của bố, không qua cán bộ; có lý do sang nhà thím (trả nồi); cụ Cử nhận ra Hưng qua giọng nói và tiếng gõ; trạm xá chỉ ghi khám, cho thuốc, theo dõi; mẹ khoác áo bông chạy ra; dụng cụ do ai mang; bố chỉ cầm đèn bằng tay lành; độ sâu hố ngang khuỷu tay; trình tự: chú rút đinh rồi Hưng mới mở vải; bỏ chi tiết "đậy nắp tiểu" ở T5; chớp trước sấm sau; bỏ câu kết khuyên đừng sợ tiếng gõ cửa.
+
+======================================================================
+6. THÊM / BỚT
+======================================================================
+Thêm: thói quen gõ cửa của ông (T1); hiện tượng ở huyệt: đèn tắt, lời thợ già (T1); đường về: ngọn lửa ngả về sau (T1); đêm 2 (T2); 40 giây (T2); chuyến đò, trụ cổng cụ Cử (T3); thím đưa giấy vay (T3); cảnh ao viết lại (T4); chú Ba chắn trước Hưng (T4); giằng co tấm ảnh, nước trong huyệt, la bàn (T5); mẹ cúng ở bờ ao (T5); kết dư âm bên ao (T5).
+Bớt: cán bộ địa chính; đoạn giảng "gốc cây – cành lá"; ẩn dụ con dao; khẳng định khởi tố, mức lãi, kết quả xử lý; câu khuyên người nghe.
+Đổi cốt truyện: chủ nợ được xác nhận ở T3 thay vì T5. Đinh do chú Ba rút. Hưng là người quay tiểu.
+
+======================================================================
+7. CHƯA KIỂM CHỨNG
+======================================================================
+- Pháp lý: chỉ kể là "trình báo", "đang được giải quyết". Không nêu tội danh, mức lãi hay kết quả xử lý. Hồ sơ tặng cho đất và việc rút hồ sơ được mô tả đơn giản, chưa đối chiếu thủ tục thực tế.
+- Y tế: chỉ ghi "khám, cho thuốc, theo dõi, hạ sốt". Không có lời khuyên y tế.
+- Phong tục: bốc mộ lúc nửa đêm, kiêng ngoảnh lại khi đi đám về, lệ thanh toán tại mộ, cải táng sau vài năm. Đây là chi tiết dân gian dùng cho truyện, có thể khác nhau theo vùng, chưa kiểm chứng.
+- Quy luật yểm, đinh, ảnh, hướng mộ là hư cấu, cần ghi chú hư cấu khi đăng.
+
+======================================================================
+8. TỰ KIỂM TRA (đã đọc lại toàn văn 5 tập)
+======================================================================
+- Đã sửa "cả năm người" thành "cả bốn người" ở T5.
+- Đã soát: không còn "run bần bật", "nổi da gà", "lạnh gáy", "im bặt", "têm", "Choang".
+- Còn có thể bàn: (1) "giờ dần" có thể khó hiểu khi nghe; nếu cần, sửa thành "lúc ba giờ sáng". (2) Lực đi bộ từ nhà chú Ba (chạng vạng) rồi ra mộ lúc 3h đêm 5: hợp lý nhưng không được kể ra. (3) Độ dài đang sát mức dưới.
+- Cần một vòng đánh giá độc lập (ChatGPT hoặc người đọc) trước khi duyệt.

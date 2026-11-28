@@ -5,7 +5,7 @@ thuong_hieu: Dạ Truyện (truyện dài)
 the_loai: Tâm linh dân gian – phong thủy (hư cấu)
 so_tap: 5
 trang_thai: draft
-phien_ban: 2
+phien_ban: 3
 ---
 
 # Ngôi mộ hướng Bắc
@@ -54,3 +54,4 @@ Ngay đêm bốc mộ ông nội, Hưng – cháu đích tôn, dân kế toán k
 ## Nhật ký sửa
 - **Bản 1**: bản gốc (~700–900 chữ/tập), nhiều lỗi thời gian, cụ Cử giải thích hết, kết hở (đất vẫn về tay Lực).
 - **Bản 2 (28/11/2026)**: sửa toàn bộ lỗi logic P1; giải thích quan tài đọng nước (Lực đổ nước), giấc mơ của mẹ, đưa cụ Tạo quay lại; Hưng tự điều tra (tro, quay phim, xã, giấy vay, chữ ký); cài manh mối chủ nợ từ tập 1; chú Ba giằng co, không được tha ngay; thêm cảnh ao đìa đêm 6; Lực bị xử lý pháp luật; bố một tay; sửa câu chữ P3. Độ dài ~1.000–1.150 chữ/tập, **còn thiếu so với mục tiêu 1.300–1.600** – mở rộng sau khi duyệt khung.
+- **Bản 3 (28/11/2026)**: viết lại theo bản giao việc của ChatGPT. Tệp ở `ban-3/` (tap-01…05.txt + bao-cao-ban-3.txt). 1.315–1.364 chữ/tập, tổng 6.660. Thêm quy luật hư cấu thống nhất, chủ nợ lộ ở tập 3, chú Ba rút đinh, Hưng quay tiểu. Các file `tap-N.md` là bản 2, giữ để đối chiếu. Trạng thái: chờ duyệt.

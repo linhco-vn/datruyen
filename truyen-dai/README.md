@@ -13,4 +13,4 @@ Thư mục này **chưa nối vào trang web**; bản dựng `datruyen/` không 
 ## Danh sách bộ
 | Mã | Tên | Số tập | Trạng thái |
 |---|---|---|---|
-| `ngoi-mo-huong-bac` | Ngôi mộ hướng Bắc | 5 | draft (bản 2) |
+| `ngoi-mo-huong-bac` | Ngôi mộ hướng Bắc | 5 | draft (bản 3 – chờ duyệt) |
