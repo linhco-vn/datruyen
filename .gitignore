@@ -2,3 +2,4 @@ datruyen/dist/
 node_modules/
 am-thanh/giong/*.wav
 am-thanh/hieu-ung-ngoai/*.wav
+__pycache__/
