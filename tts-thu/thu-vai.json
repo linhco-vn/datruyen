@@ -1,7 +1,7 @@
 {"vai": "ong",
  "cau": ["Hưng ơi, dậy đi đồng với ông.", "Ma không đáng sợ bằng lòng người, cháu ạ.", "Ông đi đây. Cháu về đi. Nhớ thắp hương cho ông."],
  "cach": [
-  {"nhan": "Cách cũ", "mau": "mau-ong-gia", "tempo": 0.88},
-  {"nhan": "Cách mới, như giọng mẹ đã chốt", "mau": "mau-ong-gia", "tempo": 1.0, "denoise": false, "temperature": 0.5},
-  {"nhan": "Cách mới, thêm tiếng vọng như ký ức", "mau": "mau-ong-gia", "tempo": 1.0, "denoise": false, "temperature": 0.5, "fx": "ky-uc"}
+  {"nhan": "Giọng ông mới, như cách giọng mẹ", "mau": "mau-ong", "tempo": 1.0, "denoise": false, "temperature": 0.5},
+  {"nhan": "Giọng ông mới, có lọc nhiễu", "mau": "mau-ong", "tempo": 1.0, "denoise": true, "temperature": 0.5},
+  {"nhan": "Giọng ông mới, khử ồn mẫu trước", "mau": "mau-ong-loc", "tempo": 1.0, "denoise": false, "temperature": 0.5}
  ]}
