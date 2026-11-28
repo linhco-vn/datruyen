@@ -17,6 +17,7 @@ NGUNG = 1.0         # (ngừng)
 DOAN = 0.5          # dòng trống = sang đoạn
 FX = {
     None: "",
+    "tram": ",asetrate=45600,aresample=48000,atempo=1.05",
     "thi-tham": ",atempo=0.95,lowpass=f=5000,volume=0.6",
     "ky-uc": ",lowpass=f=6000,aecho=0.7:0.5:90:0.25,volume=0.9",
     "giac-mo": ",aecho=0.8:0.7:280|560:0.3|0.18,volume=0.85",
@@ -51,7 +52,8 @@ def say(vai, text, fx=None):
             a = tts.infer(s, ref_audio=f"{G}/{cfg['mau']}.wav", denoise=cfg.get("denoise", True), **kw)
         else:
             a = tts.infer(s, voice=cfg["vieneu"], **kw)
-        a = ff(trim(np.asarray(a, np.float32)), f"atempo={cfg['tempo']}" + FX[fx])
+        fxs = [x for x in (cfg.get("fx", "") + "+" + (fx or "")).split("+") if x]
+        a = ff(trim(np.asarray(a, np.float32)), f"atempo={cfg['tempo']}" + "".join(FX[x] for x in fxs))
         out += [a, np.zeros(int(cfg.get("gap", GAP) * SR), np.float32)]
         chu.append((s, len(a) / SR, cfg.get("gap", GAP)))
     return np.concatenate(out[:-1]), chu

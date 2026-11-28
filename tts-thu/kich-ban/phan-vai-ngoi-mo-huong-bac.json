@@ -50,8 +50,12 @@
   "tempo": 0.9
  },
  "co-gai": {
-  "mau": "mau-nu-tre-2",
-  "tempo": 0.9
+  "vieneu": "Ngọc Linh",
+  "tempo": 0.92,
+  "temperature": 0.5,
+  "gap": 0.7,
+  "fx": "tram",
+  "chot": true
  },
  "cu-cu": {
   "mau": "mau-ong-gia",

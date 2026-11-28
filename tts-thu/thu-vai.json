@@ -1,33 +1,32 @@
 {
- "vai": "co-gai",
+ "vai": "cu-cu",
  "cau": [
-  "Xuống đây... dưới này ấm lắm...",
-  "Xuống đây..."
+  "Ta đi. Năm lũ ấy ông cháu cõng ta qua dòng nước. Lần này ta không im nữa.",
+  "Bùa yểm như hòn đá ném lên trời. Không rơi trúng ai thì rơi vào đầu kẻ ném.",
+  "Đường ấy giờ là đường của nó. Ai bước theo là bước vào."
  ],
  "cach": [
   {
-   "nhan": "Ngọc Linh hạ trầm, như dưới nước",
-   "vieneu": "Ngọc Linh",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6,
-   "fx": "tram+duoi-nuoc"
+   "nhan": "Ông già mẫu cũ, cách cũ",
+   "mau": "mau-ong-gia",
+   "tempo": 0.86,
+   "temperature": 0.8
   },
   {
-   "nhan": "Ngọc Linh hạ trầm, như dưới nước, chậm hơn",
-   "vieneu": "Ngọc Linh",
+   "nhan": "Ông già mẫu cũ, đọc ổn định",
+   "mau": "mau-ong-gia",
    "tempo": 0.92,
+   "denoise": true,
    "temperature": 0.5,
-   "gap": 0.7,
-   "fx": "tram+duoi-nuoc"
+   "gap": 0.6
   },
   {
-   "nhan": "Ngọc Linh hạ trầm, thì thầm, không qua nước",
-   "vieneu": "Ngọc Linh",
-   "tempo": 0.95,
+   "nhan": "Giọng ông già thứ nhất anh gửi, đọc ổn định",
+   "mau": "mau-ong",
+   "tempo": 0.92,
+   "denoise": true,
    "temperature": 0.5,
-   "gap": 0.6,
-   "fx": "tram+thi-tham"
+   "gap": 0.6
   }
  ]
 }
