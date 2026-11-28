@@ -56,3 +56,12 @@ Ngay đêm bốc mộ ông nội, Hưng – cháu đích tôn, dân kế toán k
 - **Bản 2 (28/11/2026)**: sửa toàn bộ lỗi logic P1; giải thích quan tài đọng nước (Lực đổ nước), giấc mơ của mẹ, đưa cụ Tạo quay lại; Hưng tự điều tra (tro, quay phim, xã, giấy vay, chữ ký); cài manh mối chủ nợ từ tập 1; chú Ba giằng co, không được tha ngay; thêm cảnh ao đìa đêm 6; Lực bị xử lý pháp luật; bố một tay; sửa câu chữ P3. Độ dài ~1.000–1.150 chữ/tập, **còn thiếu so với mục tiêu 1.300–1.600** – mở rộng sau khi duyệt khung.
 - **Bản 3 (28/11/2026)**: viết lại theo bản giao việc của ChatGPT. Tệp ở `ban-3/` (tap-01…05.txt + bao-cao-ban-3.txt). 1.315–1.364 chữ/tập, tổng 6.660. Thêm quy luật hư cấu thống nhất, chủ nợ lộ ở tập 3, chú Ba rút đinh, Hưng quay tiểu. Các file `tap-N.md` là bản 2, giữ để đối chiếu. Trạng thái: chờ duyệt.
 - **Bản 3.1 (28/11/2026)**: biên tập theo đề xuất 3.1 của ChatGPT, thư mục `ban-3-1/`. Tổng 6.911 chữ. Phản biện P3-08 (không dùng chữ "yểm" trong lời Lực), giữ P3-07/12/13 chờ TTS.
+
+## Cấu hình giọng đọc (chốt 28/11/2026 sau 3 lần nghe thử)
+- Công cụ: VieNeu-TTS v3 Turbo (CPU, chạy trên GitHub Actions; máy làm việc không tải được mô hình).
+- Người kể (Hưng): giọng có sẵn **"Thiền Tâm Đức"** (nam, Bắc, kể chuyện). Chủ dự án chọn sau khi so với "Thiện Minh", "Thanh Bình".
+- Cách đọc: sinh **từng câu một**, cắt im lặng thừa đầu/cuối, chậm 13% (atempo 0.87), nghỉ 0,38 giây giữa hai câu; các khoảng (ngừng) còn ~60% so với bản đầu.
+- Tốc độ đo được: ~159 chữ/phút → tập 1.300–1.450 chữ ước ~9,5–10,5 phút (chưa đo cả tập thật).
+- Mẹ: "Ngọc Linh". Cô gái dưới ao: "Trúc Ly" + chậm, nhỏ, lọc đục, tiếng vọng.
+- Tiếng động tự tạo bằng code (gõ cửa 3 tiếng thay cho chữ "Cộc. Cộc. Cộc.", gió, nước nhỏ giọt) – không dùng file có bản quyền.
+- Mã thử: nhánh `tts-thu`, tệp `tts-thu/tts_thu.py`.
