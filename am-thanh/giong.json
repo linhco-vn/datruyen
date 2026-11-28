@@ -130,6 +130,21 @@
         "mẹ",
         "mẹ Hưng (chốt)"
       ]
+    },
+    "ong-2": {
+      "file": "mau-ong-2.enc",
+      "mo_ta": "Nam già – giọng ông nội (chốt)",
+      "do_dai_mau_giay": 6.8,
+      "cach_doc": {
+        "tempo": 0.92,
+        "denoise": true,
+        "temperature": 0.5,
+        "gap": 0.6
+      },
+      "hop_vai": [
+        "ông nội",
+        "cụ ông"
+      ]
     }
   },
   "vieneu": {

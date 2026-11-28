@@ -1,7 +1,7 @@
-{"vai": "ong",
- "cau": ["Hưng ơi, dậy đi đồng với ông.", "Ma không đáng sợ bằng lòng người, cháu ạ.", "Ông đi đây. Cháu về đi. Nhớ thắp hương cho ông."],
+{"vai": "bo",
+ "cau": ["Đi đám về thì không được ngoảnh lại.", "Bố thấy ông đứng giữa đường. Người ướt sũng.", "Bố không nói, vì bố biết con không tin mấy chuyện này.", "Đêm nay chú ra mộ. Tha hay không, để sau."],
  "cach": [
-  {"nhan": "Giọng ông hai, có lọc nhiễu, nghỉ ở dấu phẩy", "mau": "mau-ong-2", "tempo": 1.0, "denoise": true, "temperature": 0.5, "gap": 0.55, "tach_phay": true},
-  {"nhan": "Giọng ông hai, có lọc nhiễu, chậm vừa", "mau": "mau-ong-2", "tempo": 0.92, "denoise": true, "temperature": 0.5, "gap": 0.6},
-  {"nhan": "Giọng ông hai, không lọc nhiễu, chậm vừa", "mau": "mau-ong-2", "tempo": 0.92, "denoise": false, "temperature": 0.5, "gap": 0.6}
+  {"nhan": "Giọng nam sáu mươi, có lọc nhiễu", "mau": "mau-nam-60", "tempo": 1.0, "denoise": true, "temperature": 0.5},
+  {"nhan": "Giọng nam sáu mươi, không lọc nhiễu", "mau": "mau-nam-60", "tempo": 1.0, "denoise": false, "temperature": 0.5},
+  {"nhan": "Giọng có sẵn Thanh Bình, dự phòng", "vieneu": "Thanh Bình", "tempo": 0.95, "temperature": 0.5}
  ]}

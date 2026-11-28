@@ -52,8 +52,8 @@ def say(vai, text, fx=None):
         else:
             a = tts.infer(s, voice=cfg["vieneu"], **kw)
         a = ff(trim(np.asarray(a, np.float32)), f"atempo={cfg['tempo']}" + FX[fx])
-        out += [a, np.zeros(int(GAP * SR), np.float32)]
-        chu.append((s, len(a) / SR))
+        out += [a, np.zeros(int(cfg.get("gap", GAP) * SR), np.float32)]
+        chu.append((s, len(a) / SR, cfg.get("gap", GAP)))
     return np.concatenate(out[:-1]), chu
 
 
@@ -122,8 +122,8 @@ for raw in open(kb_path, encoding="utf-8"):
         vai, _, fx = (arg or "ke").partition("|") if tag == "vai" else ("ke", "", "")
         a, chu = say(vai, text, fx or None)
         t = pos
-        for s, d in chu:
-            phude.append((t, t + d, s)); t += d + GAP
+        for s, d, gp in chu:
+            phude.append((t, t + d, s)); t += d + gp
         them(a)
         print(f"{pos/60:5.1f}′ [{vai}] {text[:50]}", flush=True)
     else:
