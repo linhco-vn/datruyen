@@ -1,0 +1,39 @@
+# Nghe thử giọng VieNeu cho truyện dài. Chỉ chạy trên nhánh tts-thu, không đăng gì, không đụng trang web.
+name: Thử giọng truyện dài
+
+on:
+  push:
+    branches: [tts-thu]
+    paths: ["tts-thu/tts_thu.py", ".github/workflows/tts-thu.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tts-thu
+  cancel-in-progress: true
+
+jobs:
+  thu:
+    if: github.ref == 'refs/heads/tts-thu'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Cài đặt
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q vieneu
+      - name: Sinh đoạn thử
+        run: python tts-thu/tts_thu.py
+      - name: Lưu kết quả vào nhánh tts-thu
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tts-thu/out
+          git commit -m "Kết quả nghe thử giọng" || exit 0
+          git push origin HEAD:tts-thu
