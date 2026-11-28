@@ -22,7 +22,7 @@ def say(text, c):
     for s in [x for x in re.split(pat, text.strip()) if x]:
         kw = {"temperature": c.get("temperature", 0.8)}
         a = tts.infer(s, ref_audio=f"{G}/{c['mau']}.wav", denoise=c.get("denoise", True), **kw) if "mau" in c else tts.infer(s, voice=c["vieneu"], **kw)
-        out += [ff(trim(np.asarray(a, np.float32)), f"atempo={c.get('tempo',1.0)}" + FX[c.get("fx")]), np.zeros(int(c.get("gap", 0.38)*SR), np.float32)]
+        out += [ff(trim(np.asarray(a, np.float32)), f"atempo={c.get('tempo',1.0)}" + "".join(FX[x] for x in (c.get("fx") or "").split("+") if x) if c.get("fx") else f"atempo={c.get('tempo',1.0)}"), np.zeros(int(c.get("gap", 0.38)*SR), np.float32)]
     return np.concatenate(out[:-1])
 z = lambda s: np.zeros(int(s*SR), np.float32)
 KEC = {"mau": "mau-ke", "tempo": 0.87}

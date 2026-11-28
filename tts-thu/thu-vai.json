@@ -1,59 +1,33 @@
 {
- "vai": "nu-tram",
+ "vai": "co-gai",
  "cau": [
   "Xuống đây... dưới này ấm lắm...",
-  "Mấy đêm nay mẹ cứ mơ thấy ông."
+  "Xuống đây..."
  ],
  "cach": [
   {
-   "nhan": "Giọng Ngọc Linh",
-   "vieneu": "Ngọc Linh",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6
-  },
-  {
-   "nhan": "Giọng Đoan Trang",
-   "vieneu": "Đoan Trang",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6
-  },
-  {
-   "nhan": "Giọng Ngọc Huyền",
-   "vieneu": "Ngọc Huyền",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6
-  },
-  {
-   "nhan": "Giọng Trúc Ly",
-   "vieneu": "Trúc Ly",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6
-  },
-  {
-   "nhan": "Giọng Quỳnh Anh",
-   "vieneu": "Quỳnh Anh",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6
-  },
-  {
-   "nhan": "Giọng Mai Anh",
-   "vieneu": "Mai Anh",
-   "tempo": 1.0,
-   "temperature": 0.5,
-   "gap": 0.6
-  },
-  {
-   "nhan": "Giọng Ngọc Linh, hạ trầm xuống",
+   "nhan": "Ngọc Linh hạ trầm, như dưới nước",
    "vieneu": "Ngọc Linh",
    "tempo": 1.0,
    "temperature": 0.5,
    "gap": 0.6,
-   "fx": "tram"
+   "fx": "tram+duoi-nuoc"
+  },
+  {
+   "nhan": "Ngọc Linh hạ trầm, như dưới nước, chậm hơn",
+   "vieneu": "Ngọc Linh",
+   "tempo": 0.92,
+   "temperature": 0.5,
+   "gap": 0.7,
+   "fx": "tram+duoi-nuoc"
+  },
+  {
+   "nhan": "Ngọc Linh hạ trầm, thì thầm, không qua nước",
+   "vieneu": "Ngọc Linh",
+   "tempo": 0.95,
+   "temperature": 0.5,
+   "gap": 0.6,
+   "fx": "tram+thi-tham"
   }
  ]
 }
