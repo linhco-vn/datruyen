@@ -35,7 +35,7 @@ jobs:
           if [ -z "$GIONG_KEY" ]; then echo "::error::Chưa có secret GIONG_KEY"; exit 1; fi
           for f in am-thanh/giong/*.enc am-thanh/hieu-ung-ngoai/*.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "${f%.enc}.wav" -pass env:GIONG_KEY; done
       - name: Sinh đoạn thử
-        run: python tts-thu/lam_doan.py
+        run: python tts-thu/thu_vai2.py
       - name: Xóa bản giải mã
         if: always()
         run: rm -f am-thanh/giong/*.wav am-thanh/hieu-ung-ngoai/*.wav
