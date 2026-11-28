@@ -1,4 +1,5 @@
 # Thử giọng VieNeu cho truyện dài "Ngôi mộ hướng Bắc" – chỉ là bản nghe thử, không dùng để đăng.
+# chạy lại sau khi thêm GIONG_KEY
 # Tiếng động (gõ cửa, gió, nước nhỏ giọt) tự tạo bằng numpy, không dùng file có bản quyền.
 import json, os, subprocess, time
 import numpy as np
