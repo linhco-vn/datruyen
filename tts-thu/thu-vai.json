@@ -1,7 +1,33 @@
-{"vai": "bo",
- "cau": ["Đi đám về thì không được ngoảnh lại.", "Bố thấy ông đứng giữa đường. Người ướt sũng.", "Bố không nói, vì bố biết con không tin mấy chuyện này.", "Đêm nay chú ra mộ. Tha hay không, để sau."],
+{
+ "vai": "bo",
+ "cau": [
+  "Đi đám về thì không được ngoảnh lại.",
+  "Bố thấy ông đứng giữa đường. Người ướt sũng.",
+  "Bố không nói, vì bố biết con không tin mấy chuyện này.",
+  "Đêm nay chú ra mộ. Tha hay không, để sau."
+ ],
  "cach": [
-  {"nhan": "Giọng nam sáu mươi, có lọc nhiễu", "mau": "mau-nam-60", "tempo": 1.0, "denoise": true, "temperature": 0.5},
-  {"nhan": "Giọng nam sáu mươi, không lọc nhiễu", "mau": "mau-nam-60", "tempo": 1.0, "denoise": false, "temperature": 0.5},
-  {"nhan": "Giọng có sẵn Thanh Bình, dự phòng", "vieneu": "Thanh Bình", "tempo": 0.95, "temperature": 0.5}
- ]}
+  {
+   "nhan": "Giọng nam sáu mươi mới, không lọc nhiễu",
+   "mau": "mau-bo",
+   "tempo": 1.0,
+   "denoise": false,
+   "temperature": 0.5
+  },
+  {
+   "nhan": "Giọng nam sáu mươi mới, có lọc nhiễu",
+   "mau": "mau-bo",
+   "tempo": 1.0,
+   "denoise": true,
+   "temperature": 0.5
+  },
+  {
+   "nhan": "Giọng nam sáu mươi mới, không lọc nhiễu, chậm một chút",
+   "mau": "mau-bo",
+   "tempo": 0.95,
+   "denoise": false,
+   "temperature": 0.5,
+   "gap": 0.5
+  }
+ ]
+}
