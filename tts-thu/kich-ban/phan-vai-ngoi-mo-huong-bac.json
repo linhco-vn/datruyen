@@ -34,7 +34,10 @@
  },
  "luc": {
   "vieneu": "Thiện Minh",
-  "tempo": 0.84
+  "tempo": 0.92,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "chot": true
  },
  "tho": {
   "mau": "mau-thanh-nien",
@@ -58,7 +61,10 @@
  },
  "cu-tao": {
   "vieneu": "Quốc Tuấn",
-  "tempo": 0.88
+  "tempo": 0.95,
+  "temperature": 0.5,
+  "chot": true,
+  "ghi_chu": "giọng có sẵn – không cần chọn lại"
  },
  "lai-do": {
   "mau": "mau-thanh-nien",

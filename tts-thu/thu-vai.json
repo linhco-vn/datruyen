@@ -1,31 +1,32 @@
 {
- "vai": "luc",
+ "vai": "ke",
  "cau": [
-  "Mạch nước nó chạy lên theo chân quan tài. Dời đi là ông ấm.",
-  "Mộ mới chưa yên. Kể cả đêm nay, bảy đêm liền tôi sẽ ra trấn. Đêm đến, nhà mình đừng ai ra đây.",
-  "Anh đã ưng thì phải chịu.",
-  "Cậu là người có học. Cậu tin một tấm ảnh với một cái đinh giết được người à?"
+  "Hồi nhỏ, sáng nào ông nội cũng gõ ba tiếng vào cánh cửa buồng tôi.",
+  "Ở quê tôi, bốc mộ phải làm lúc nửa đêm, vì người ta kiêng để hài cốt thấy ánh mặt trời. Thợ đã đào sẵn từ chiều, chừa lại lớp đất cuối.",
+  "Về đến nhà thì gần ba giờ. Tôi vừa nằm xuống, chưa kịp nhắm mắt, thì có người gõ cửa."
  ],
  "cach": [
   {
-   "nhan": "Thiện Minh, cách cũ trong tập một",
-   "vieneu": "Thiện Minh",
-   "tempo": 0.84,
+   "nhan": "Giọng chú, cách cũ trong tập một",
+   "mau": "mau-ke",
+   "tempo": 0.87,
    "temperature": 0.8
   },
   {
-   "nhan": "Thiện Minh, đọc ổn định, chậm vừa",
-   "vieneu": "Thiện Minh",
+   "nhan": "Giọng chú, đọc ổn định, có lọc nhiễu",
+   "mau": "mau-ke",
    "tempo": 0.92,
+   "denoise": true,
    "temperature": 0.5,
-   "gap": 0.5
+   "gap": 0.45
   },
   {
-   "nhan": "Thiện Minh, đọc ổn định, tốc độ gốc",
-   "vieneu": "Thiện Minh",
-   "tempo": 1.0,
+   "nhan": "Giọng chú, đọc ổn định, không lọc nhiễu",
+   "mau": "mau-ke",
+   "tempo": 0.92,
+   "denoise": false,
    "temperature": 0.5,
-   "gap": 0.5
+   "gap": 0.45
   }
  ]
 }
