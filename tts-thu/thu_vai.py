@@ -6,7 +6,7 @@ SR = 48000; OUT = "tts-thu/out"; G = "am-thanh/giong"; KE = f"{G}/mau-ke.wav"
 os.makedirs(OUT, exist_ok=True)
 spec = json.load(open("tts-thu/thu-vai.json", encoding="utf-8"))
 tts = Vieneu()
-FX = {None: "", "ky-uc": ",lowpass=f=6000,aecho=0.7:0.5:90:0.25,volume=0.9",
+FX = {None: "", "tram": ",asetrate=45600,aresample=48000,atempo=1.05", "ky-uc": ",lowpass=f=6000,aecho=0.7:0.5:90:0.25,volume=0.9",
       "giac-mo": ",aecho=0.8:0.7:280|560:0.3|0.18,volume=0.85", "thi-tham": ",lowpass=f=5000,volume=0.6",
       "duoi-nuoc": ",lowpass=f=1500,aecho=0.8:0.6:140|300:0.35|0.2,volume=0.55"}
 def ff(a, af):
@@ -32,6 +32,8 @@ for k, c in enumerate(spec["cach"], 1):
     parts += [say(f"Số {k}. {c['nhan']}.", KEC), z(0.6)]
     for cau in spec["cau"]:
         parts += [say(cau, c), z(0.7)]
+    one = say(spec["cau"][1], c); sf.write(f"{OUT}/_rieng_{k}.wav", one, SR)
+    subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{OUT}/_rieng_{k}.wav","-b:a","96k",f"{OUT}/rieng-{k}.mp3"], check=True)
     parts.append(z(0.8)); print(k, c["nhan"], flush=True)
 sf.write(f"{OUT}/_m.wav", np.concatenate(parts), SR)
 subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{OUT}/_m.wav","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-b:a","160k",f"{OUT}/thu-vai-{spec['vai']}.mp3"], check=True)

@@ -1,33 +1,59 @@
 {
- "vai": "co-gai-nu-tre-1",
+ "vai": "nu-tram",
  "cau": [
   "Xuống đây... dưới này ấm lắm...",
-  "Xuống đây..."
+  "Mấy đêm nay mẹ cứ mơ thấy ông."
  ],
  "cach": [
   {
-   "nhan": "Nữ trẻ mẫu một, giọng thường, chưa xử lý",
-   "mau": "mau-nu-tre",
+   "nhan": "Giọng Ngọc Linh",
+   "vieneu": "Ngọc Linh",
    "tempo": 1.0,
-   "denoise": true,
    "temperature": 0.5,
    "gap": 0.6
   },
   {
-   "nhan": "Nữ trẻ mẫu một, đọc ổn định, như dưới nước",
-   "mau": "mau-nu-tre",
+   "nhan": "Giọng Đoan Trang",
+   "vieneu": "Đoan Trang",
    "tempo": 1.0,
-   "denoise": true,
    "temperature": 0.5,
-   "fx": "duoi-nuoc",
    "gap": 0.6
   },
   {
-   "nhan": "Nữ trẻ mẫu một, cách cũ, như dưới nước",
-   "mau": "mau-nu-tre",
-   "tempo": 0.9,
-   "temperature": 0.8,
-   "fx": "duoi-nuoc"
+   "nhan": "Giọng Ngọc Huyền",
+   "vieneu": "Ngọc Huyền",
+   "tempo": 1.0,
+   "temperature": 0.5,
+   "gap": 0.6
+  },
+  {
+   "nhan": "Giọng Trúc Ly",
+   "vieneu": "Trúc Ly",
+   "tempo": 1.0,
+   "temperature": 0.5,
+   "gap": 0.6
+  },
+  {
+   "nhan": "Giọng Quỳnh Anh",
+   "vieneu": "Quỳnh Anh",
+   "tempo": 1.0,
+   "temperature": 0.5,
+   "gap": 0.6
+  },
+  {
+   "nhan": "Giọng Mai Anh",
+   "vieneu": "Mai Anh",
+   "tempo": 1.0,
+   "temperature": 0.5,
+   "gap": 0.6
+  },
+  {
+   "nhan": "Giọng Ngọc Linh, hạ trầm xuống",
+   "vieneu": "Ngọc Linh",
+   "tempo": 1.0,
+   "temperature": 0.5,
+   "gap": 0.6,
+   "fx": "tram"
   }
  ]
 }
