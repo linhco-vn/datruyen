@@ -96,7 +96,7 @@ import re
 PAUSE_SCALE = 0.6
 TEMPO = 0.87
 GAP_CAU = 0.38            # nghỉ lấy hơi giữa hai câu
-REF = "tts-thu/giong/mau-ke.wav"   # giải mã lúc chạy, không lưu bản rõ vào repo
+REF = "am-thanh/giong/mau-ke.wav"   # giải mã lúc chạy, không lưu bản rõ vào repo
 GIONG_KE = [("giong-chu-toc-do-goc", 1.0), ("giong-chu-cham-13", 0.87)]
 
 def trim(a, thr=0.01, pad=0.04):

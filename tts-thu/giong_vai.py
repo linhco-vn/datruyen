@@ -4,7 +4,7 @@ import numpy as np
 import soundfile as sf
 from vieneu import Vieneu
 
-SR = 48000; OUT = "tts-thu/out"; G = "tts-thu/giong"
+SR = 48000; OUT = "tts-thu/out"; G = "am-thanh/giong"
 os.makedirs(OUT, exist_ok=True)
 KE = f"{G}/mau-ke.wav"
 TEMPO, GAP = 0.87, 0.38
