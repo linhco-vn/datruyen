@@ -46,10 +46,11 @@ def say(vai, text, fx=None):
     cfg = PV[vai]
     out, chu = [], []
     for s in [x for x in re.split(r"(?<=[.!?…:])\s+", text.strip()) if x]:
+        kw = {"temperature": cfg.get("temperature", 0.8)}
         if "mau" in cfg:
-            a = tts.infer(s, ref_audio=f"{G}/{cfg['mau']}.wav")
+            a = tts.infer(s, ref_audio=f"{G}/{cfg['mau']}.wav", denoise=cfg.get("denoise", True), **kw)
         else:
-            a = tts.infer(s, voice=cfg["vieneu"])
+            a = tts.infer(s, voice=cfg["vieneu"], **kw)
         a = ff(trim(np.asarray(a, np.float32)), f"atempo={cfg['tempo']}" + FX[fx])
         out += [a, np.zeros(int(GAP * SR), np.float32)]
         chu.append((s, len(a) / SR))

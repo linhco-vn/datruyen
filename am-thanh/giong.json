@@ -69,7 +69,8 @@
       "hop_vai": [
         "mẹ, bà trung niên",
         "mẹ Hưng"
-      ]
+      ],
+      "ghi_chu": "nhái không giống mẫu (mẫu nhỏ, ồn) – không dùng"
     },
     "nam-40": {
       "file": "mau-nam-40.enc",
@@ -114,6 +115,20 @@
       "can_them_mau": "mẫu chỉ 1,5 giây, quá ngắn – cần 5–10 giây",
       "hop_vai": [
         "thiếu nữ"
+      ]
+    },
+    "me": {
+      "file": "mau-me.enc",
+      "mo_ta": "Nữ trung niên – giọng mẹ (mẫu thu lại, sạch)",
+      "do_dai_mau_giay": 6.0,
+      "cach_doc": {
+        "tempo": 1.0,
+        "denoise": false,
+        "temperature": 0.5
+      },
+      "hop_vai": [
+        "mẹ",
+        "mẹ Hưng (chốt)"
       ]
     }
   },

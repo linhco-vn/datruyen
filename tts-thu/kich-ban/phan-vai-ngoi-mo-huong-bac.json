@@ -1,15 +1,57 @@
 {
-  "ke":      {"mau": "mau-ke",          "tempo": 0.87},
-  "ong":     {"mau": "mau-ong-gia",     "tempo": 0.88},
-  "bo":      {"mau": "mau-nam-60",      "tempo": 0.9},
-  "me":      {"mau": "mau-nu-60",       "tempo": 0.9},
-  "chu-ba":  {"vieneu": "Phạm Tuyên",   "tempo": 0.92},
-  "luc":     {"vieneu": "Thiện Minh",   "tempo": 0.84},
-  "tho":     {"mau": "mau-thanh-nien",  "tempo": 0.92},
-  "tho-gia": {"mau": "mau-ong-gia",     "tempo": 0.9},
-  "co-gai":  {"mau": "mau-nu-tre-2",    "tempo": 0.9},
-  "cu-cu":   {"mau": "mau-ong-gia",     "tempo": 0.86},
-  "ba-lai":  {"mau": "mau-ba",          "tempo": 0.9},
-  "cu-tao":  {"vieneu": "Quốc Tuấn",    "tempo": 0.88},
-  "lai-do":  {"mau": "mau-thanh-nien",  "tempo": 0.92}
+ "ke": {
+  "mau": "mau-ke",
+  "tempo": 0.87
+ },
+ "ong": {
+  "mau": "mau-ong-gia",
+  "tempo": 0.88
+ },
+ "bo": {
+  "mau": "mau-nam-60",
+  "tempo": 0.9
+ },
+ "me": {
+  "mau": "mau-me",
+  "tempo": 1.0,
+  "denoise": false,
+  "temperature": 0.5,
+  "chot": true
+ },
+ "chu-ba": {
+  "vieneu": "Phạm Tuyên",
+  "tempo": 0.92
+ },
+ "luc": {
+  "vieneu": "Thiện Minh",
+  "tempo": 0.84
+ },
+ "tho": {
+  "mau": "mau-thanh-nien",
+  "tempo": 0.92
+ },
+ "tho-gia": {
+  "mau": "mau-ong-gia",
+  "tempo": 0.9
+ },
+ "co-gai": {
+  "mau": "mau-nu-tre-2",
+  "tempo": 0.9
+ },
+ "cu-cu": {
+  "mau": "mau-ong-gia",
+  "tempo": 0.86
+ },
+ "ba-lai": {
+  "mau": "mau-ba",
+  "tempo": 0.9
+ },
+ "cu-tao": {
+  "vieneu": "Quốc Tuấn",
+  "tempo": 0.88
+ },
+ "lai-do": {
+  "mau": "mau-thanh-nien",
+  "tempo": 0.92
+ }
 }
