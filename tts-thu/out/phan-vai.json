@@ -1,0 +1,128 @@
+[
+ {
+  "so": 1,
+  "nhan_vat": "Bố",
+  "lua_chon": 1,
+  "giong": "Thanh Bình",
+  "chinh": "tram"
+ },
+ {
+  "so": 2,
+  "nhan_vat": "Bố",
+  "lua_chon": 2,
+  "giong": "Quốc Tuấn",
+  "chinh": "tram"
+ },
+ {
+  "so": 3,
+  "nhan_vat": "Chú Ba",
+  "lua_chon": 1,
+  "giong": "Phạm Tuyên",
+  "chinh": null
+ },
+ {
+  "so": 4,
+  "nhan_vat": "Chú Ba",
+  "lua_chon": 2,
+  "giong": "Adam bựa",
+  "chinh": null
+ },
+ {
+  "so": 5,
+  "nhan_vat": "Thầy Lực",
+  "lua_chon": 1,
+  "giong": "Minh Đức",
+  "chinh": "cham"
+ },
+ {
+  "so": 6,
+  "nhan_vat": "Thầy Lực",
+  "lua_chon": 2,
+  "giong": "Thiện Minh",
+  "chinh": "cham"
+ },
+ {
+  "so": 7,
+  "nhan_vat": "Cụ Cử",
+  "lua_chon": 1,
+  "giong": "Xuân Vĩnh",
+  "chinh": "gia"
+ },
+ {
+  "so": 8,
+  "nhan_vat": "Cụ Cử",
+  "lua_chon": 2,
+  "giong": "Hải Đăng",
+  "chinh": "gia"
+ },
+ {
+  "so": 9,
+  "nhan_vat": "Cụ Tạo",
+  "lua_chon": 1,
+  "giong": "Quốc Tuấn",
+  "chinh": "gia-nhe"
+ },
+ {
+  "so": 10,
+  "nhan_vat": "Cụ Tạo",
+  "lua_chon": 2,
+  "giong": "Thanh Bình",
+  "chinh": "gia-nhe"
+ },
+ {
+  "so": 11,
+  "nhan_vat": "Ông nội, trong giấc mơ",
+  "lua_chon": 1,
+  "giong": "Hải Đăng",
+  "chinh": "gia-mo"
+ },
+ {
+  "so": 12,
+  "nhan_vat": "Ông nội, trong giấc mơ",
+  "lua_chon": 2,
+  "giong": "Xuân Vĩnh",
+  "chinh": "gia-mo"
+ },
+ {
+  "so": 13,
+  "nhan_vat": "Mẹ",
+  "lua_chon": 1,
+  "giong": "Ngọc Linh",
+  "chinh": null
+ },
+ {
+  "so": 14,
+  "nhan_vat": "Mẹ",
+  "lua_chon": 2,
+  "giong": "Đoan Trang",
+  "chinh": null
+ },
+ {
+  "so": 15,
+  "nhan_vat": "Bà Lài",
+  "lua_chon": 1,
+  "giong": "Ngọc Huyền",
+  "chinh": "gia"
+ },
+ {
+  "so": 16,
+  "nhan_vat": "Bà Lài",
+  "lua_chon": 2,
+  "giong": "Mai Anh",
+  "chinh": "gia"
+ },
+ {
+  "so": 17,
+  "nhan_vat": "Ông lái đò",
+  "lua_chon": 1,
+  "giong": "Adam bựa",
+  "chinh": null
+ },
+ {
+  "so": 18,
+  "nhan_vat": "Ông lái đò",
+  "lua_chon": 2,
+  "giong": "Thiền Tâm Đức",
+  "chinh": null
+ }
+]
