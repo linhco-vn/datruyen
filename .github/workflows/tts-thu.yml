@@ -28,8 +28,17 @@ jobs:
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install -q vieneu
+      - name: Giải mã giọng mẫu (khóa nằm trong Secrets, không ghi ra log)
+        env:
+          GIONG_KEY: ${{ secrets.GIONG_KEY }}
+        run: |
+          if [ -z "$GIONG_KEY" ]; then echo "::error::Chưa có secret GIONG_KEY"; exit 1; fi
+          openssl enc -d -aes-256-cbc -pbkdf2 -in tts-thu/giong/mau-ke.enc -out tts-thu/giong/mau-ke.wav -pass env:GIONG_KEY
       - name: Sinh đoạn thử
-        run: python tts-thu/phan_vai.py
+        run: python tts-thu/giong_chu.py
+      - name: Xóa bản giải mã
+        if: always()
+        run: rm -f tts-thu/giong/mau-ke.wav
       - name: Lưu kết quả vào nhánh tts-thu
         run: |
           git config user.name "github-actions[bot]"
