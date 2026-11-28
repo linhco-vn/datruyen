@@ -12,25 +12,24 @@ def ff(a, af):
 def trim(a, thr=0.01, pad=0.04):
     i = np.where(np.abs(a) > thr*(np.abs(a).max()+1e-9))[0]
     return a if len(i)==0 else a[max(0,i[0]-int(pad*SR)): i[-1]+int(pad*SR)]
-def say(text, ref, tempo, denoise=True):
+def say(text, ref, tempo, denoise=True, temp=0.8):
     out=[]
     for s in [x for x in re.split(r"(?<=[.!?…:])\s+", text.strip()) if x]:
-        a = tts.infer(s, ref_audio=ref, denoise=denoise)
+        a = tts.infer(s, ref_audio=ref, denoise=denoise, temperature=temp)
         out += [ff(trim(np.asarray(a, np.float32)), f"atempo={tempo}"), np.zeros(int(0.38*SR), np.float32)]
     return np.concatenate(out[:-1])
 z = lambda s: np.zeros(int(s*SR), np.float32)
 CAU = "Mấy đêm nay mẹ cứ mơ thấy ông. Mẹ không dám kể. Nói ra sợ thành thật."
 KE = f"{G}/mau-ke.wav"
-THU = [("Số 1. Cách cũ, như trong tập một.", f"{G}/mau-nu-60.wav", 0.9, True),
-       ("Số 2. Mẫu đã chỉnh âm lượng, không lọc nhiễu, tốc độ gốc.", f"{G}/mau-nu-60-chuan.wav", 1.0, False),
-       ("Số 3. Mẫu đã chỉnh âm lượng, có lọc nhiễu, tốc độ gốc.", f"{G}/mau-nu-60-chuan.wav", 1.0, True),
-       ("Số 4. Mẫu đã khử ồn trước, không lọc thêm, tốc độ gốc.", f"{G}/mau-nu-60-loc.wav", 1.0, False),
-       ("Số 5. Mẫu đã khử ồn trước, không lọc thêm, chậm một chút.", f"{G}/mau-nu-60-loc.wav", 0.93, False)]
+THU = [("Số 1. Giọng mẹ mới, cách thường.", f"{G}/mau-me.wav", 1.0, True, 0.8),
+       ("Số 2. Giọng mẹ mới, đọc ổn định hơn.", f"{G}/mau-me.wav", 1.0, True, 0.5),
+       ("Số 3. Giọng mẹ mới, đọc ổn định hơn, không lọc nhiễu.", f"{G}/mau-me.wav", 1.0, False, 0.5),
+]
 for f in os.listdir(OUT): os.remove(os.path.join(OUT, f))
 parts=[]
-for nhan, ref, tp, dn in THU:
-    parts += [say(nhan, KE, 0.87), z(0.6), say(CAU, ref, tp, dn), z(1.3)]; print(nhan, flush=True)
+for nhan, ref, tp, dn, tm in THU:
+    parts += [say(nhan, KE, 0.87), z(0.6), say(CAU, ref, tp, dn, tm), z(1.3)]; print(nhan, flush=True)
 sf.write(f"{OUT}/_m.wav", np.concatenate(parts), SR)
-subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{OUT}/_m.wav","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-b:a","160k",f"{OUT}/thu-giong-me.mp3"], check=True)
+subprocess.run(["ffmpeg","-y","-loglevel","error","-i",f"{OUT}/_m.wav","-af","loudnorm=I=-16:TP=-1.5:LRA=11","-b:a","160k",f"{OUT}/thu-giong-me-2.mp3"], check=True)
 for f in os.listdir(OUT):
     if f.endswith(".wav"): os.remove(os.path.join(OUT, f))
