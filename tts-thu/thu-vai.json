@@ -1,7 +1,7 @@
 {"vai": "ong",
  "cau": ["Hưng ơi, dậy đi đồng với ông.", "Ma không đáng sợ bằng lòng người, cháu ạ.", "Ông đi đây. Cháu về đi. Nhớ thắp hương cho ông."],
  "cach": [
-  {"nhan": "Chậm vừa", "mau": "mau-ong", "tempo": 0.92, "denoise": true, "temperature": 0.5, "gap": 0.6},
-  {"nhan": "Chậm hơn", "mau": "mau-ong", "tempo": 0.86, "denoise": true, "temperature": 0.5, "gap": 0.7},
-  {"nhan": "Không kéo giọng, chỉ nghỉ lâu ở mỗi dấu phẩy", "mau": "mau-ong", "tempo": 1.0, "denoise": true, "temperature": 0.5, "gap": 0.55, "tach_phay": true}
+  {"nhan": "Giọng ông hai, có lọc nhiễu, nghỉ ở dấu phẩy", "mau": "mau-ong-2", "tempo": 1.0, "denoise": true, "temperature": 0.5, "gap": 0.55, "tach_phay": true},
+  {"nhan": "Giọng ông hai, có lọc nhiễu, chậm vừa", "mau": "mau-ong-2", "tempo": 0.92, "denoise": true, "temperature": 0.5, "gap": 0.6},
+  {"nhan": "Giọng ông hai, không lọc nhiễu, chậm vừa", "mau": "mau-ong-2", "tempo": 0.92, "denoise": false, "temperature": 0.5, "gap": 0.6}
  ]}
