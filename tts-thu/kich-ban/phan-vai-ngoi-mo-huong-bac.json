@@ -12,8 +12,12 @@
   "chot": true
  },
  "bo": {
-  "mau": "mau-nam-60",
-  "tempo": 0.9
+  "mau": "mau-bo",
+  "tempo": 0.95,
+  "denoise": false,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "chot": true
  },
  "me": {
   "mau": "mau-me",

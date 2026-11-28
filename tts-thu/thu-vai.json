@@ -1,31 +1,29 @@
 {
- "vai": "bo",
+ "vai": "chu-ba",
  "cau": [
-  "Đi đám về thì không được ngoảnh lại.",
-  "Bố thấy ông đứng giữa đường. Người ướt sũng.",
-  "Bố không nói, vì bố biết con không tin mấy chuyện này.",
-  "Đêm nay chú ra mộ. Tha hay không, để sau."
+  "Để thầy làm. Cháu soi đèn cho chuẩn vào.",
+  "Anh choáng thôi. Ông về thì về phù hộ, ai lại đi hại con.",
+  "Mày thì biết cái gì! Tao trở mặt với nó là mất nhà. Vợ con tao ra đường.",
+  "Em sai rồi anh ơi.",
+  "Nhà tôi, ông cứ lấy. Cháu tôi thì không."
  ],
  "cach": [
   {
-   "nhan": "Giọng nam sáu mươi mới, không lọc nhiễu",
-   "mau": "mau-bo",
+   "nhan": "Phạm Tuyên, cách cũ trong tập một",
+   "vieneu": "Phạm Tuyên",
+   "tempo": 0.92,
+   "temperature": 0.8
+  },
+  {
+   "nhan": "Phạm Tuyên, đọc ổn định, tốc độ gốc",
+   "vieneu": "Phạm Tuyên",
    "tempo": 1.0,
-   "denoise": false,
    "temperature": 0.5
   },
   {
-   "nhan": "Giọng nam sáu mươi mới, có lọc nhiễu",
-   "mau": "mau-bo",
-   "tempo": 1.0,
-   "denoise": true,
-   "temperature": 0.5
-  },
-  {
-   "nhan": "Giọng nam sáu mươi mới, không lọc nhiễu, chậm một chút",
-   "mau": "mau-bo",
+   "nhan": "Phạm Tuyên, đọc ổn định, chậm một chút",
+   "vieneu": "Phạm Tuyên",
    "tempo": 0.95,
-   "denoise": false,
    "temperature": 0.5,
    "gap": 0.5
   }

@@ -60,7 +60,8 @@
       "hop_vai": [
         "bố, ông trưởng họ",
         "bố Hưng"
-      ]
+      ],
+      "ghi_chu": "mẫu 2,3 giây – nhái khó ra chữ, không dùng; thay bằng 'bo'"
     },
     "nu-60": {
       "file": "mau-nu-60.enc",
@@ -144,6 +145,21 @@
       "hop_vai": [
         "ông nội",
         "cụ ông"
+      ]
+    },
+    "bo": {
+      "file": "mau-bo.enc",
+      "mo_ta": "Nam ~60, trầm – giọng bố (chốt)",
+      "do_dai_mau_giay": 10.7,
+      "cach_doc": {
+        "tempo": 0.95,
+        "denoise": false,
+        "temperature": 0.5,
+        "gap": 0.5
+      },
+      "hop_vai": [
+        "bố",
+        "ông trưởng họ"
       ]
     }
   },
