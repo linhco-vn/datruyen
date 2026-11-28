@@ -18,10 +18,11 @@ def trim(a, thr=0.01, pad=0.04):
     return a if len(i)==0 else a[max(0,i[0]-int(pad*SR)): i[-1]+int(pad*SR)]
 def say(text, c):
     out=[]
-    for s in [x for x in re.split(r"(?<=[.!?…:])\s+", text.strip()) if x]:
+    pat = r"(?<=[.!?…:,])\s+" if c.get("tach_phay") else r"(?<=[.!?…:])\s+"
+    for s in [x for x in re.split(pat, text.strip()) if x]:
         kw = {"temperature": c.get("temperature", 0.8)}
         a = tts.infer(s, ref_audio=f"{G}/{c['mau']}.wav", denoise=c.get("denoise", True), **kw) if "mau" in c else tts.infer(s, voice=c["vieneu"], **kw)
-        out += [ff(trim(np.asarray(a, np.float32)), f"atempo={c.get('tempo',1.0)}" + FX[c.get("fx")]), np.zeros(int(0.38*SR), np.float32)]
+        out += [ff(trim(np.asarray(a, np.float32)), f"atempo={c.get('tempo',1.0)}" + FX[c.get("fx")]), np.zeros(int(c.get("gap", 0.38)*SR), np.float32)]
     return np.concatenate(out[:-1])
 z = lambda s: np.zeros(int(s*SR), np.float32)
 KEC = {"mau": "mau-ke", "tempo": 0.87}
