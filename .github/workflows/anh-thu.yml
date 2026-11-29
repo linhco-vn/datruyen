@@ -1,0 +1,31 @@
+# Vẽ thử ảnh cho truyện dài. Chỉ chạy trên nhánh tts-thu, không đăng gì.
+name: Vẽ thử ảnh truyện dài
+on:
+  push:
+    branches: [tts-thu]
+    paths: ["tts-thu/anh/**", "tts-thu/ve_anh.py", ".github/workflows/anh-thu.yml"]
+permissions:
+  contents: write
+concurrency:
+  group: anh-thu
+  cancel-in-progress: true
+jobs:
+  ve:
+    if: github.ref == 'refs/heads/tts-thu'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q pillow
+      - name: Vẽ
+        env:
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_AI_TOKEN: ${{ secrets.CF_AI_TOKEN }}
+        run: python tts-thu/ve_anh.py tts-thu/anh/canh-tap-01.json
+      - name: Lưu kết quả
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tts-thu/out-anh
+          git commit -m "Kết quả vẽ thử ảnh" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin tts-thu && git push origin HEAD:tts-thu && break; sleep 5; done
