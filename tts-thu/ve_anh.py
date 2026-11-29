@@ -40,6 +40,7 @@ for i, c in enumerate(spec["canh"], 1):
 json.dump(log, open(f"{OUT}/ket-qua.json", "w"), ensure_ascii=False, indent=1)
 from PIL import ImageDraw
 ok = [c for c in spec["canh"] if os.path.exists(f'{OUT}/{c["ma"]}-goc.jpg')]
+if not ok: sys.exit("Không vẽ được ảnh nào (xem lỗi ở trên)")
 cols = 3; rows = (len(ok) + cols - 1) // cols; S = 400
 sheet = Image.new("RGB", (cols * S, rows * S), "black")
 for k, c in enumerate(ok):
