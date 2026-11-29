@@ -36,12 +36,15 @@ for i, c in enumerate(spec["canh"], 1):
         cat(img, 1080, 1920).save(f'{OUT}/{c["ma"]}-doc.jpg', quality=88)
     except Exception as e:
         item["loi"] = str(e)
-    if i == 1:  # thử xem có vẽ thẳng khung ngang/dọc được không
-        for nm, w, h in (("ngang-that", 1344, 768), ("doc-that", 768, 1344)):
-            try:
-                im = ve(p, 1001, width=w, height=h)
-                item[nm] = im.size; im.save(f'{OUT}/{c["ma"]}-{nm}.jpg', quality=90)
-            except Exception as e:
-                item[nm] = f"loi: {e}"
     log.append(item); print(item, flush=True)
 json.dump(log, open(f"{OUT}/ket-qua.json", "w"), ensure_ascii=False, indent=1)
+from PIL import ImageDraw
+ok = [c for c in spec["canh"] if os.path.exists(f'{OUT}/{c["ma"]}-goc.jpg')]
+cols = 4; rows = (len(ok) + cols - 1) // cols; S = 400
+sheet = Image.new("RGB", (cols * S, rows * S), "black")
+for k, c in enumerate(ok):
+    im = Image.open(f'{OUT}/{c["ma"]}-goc.jpg').resize((S, S))
+    ImageDraw.Draw(im).text((10, 10), str(k + 1), fill="white")
+    sheet.paste(im, ((k % cols) * S, (k // cols) * S))
+sheet.save(f"{OUT}/bang-xem-nhanh.jpg", quality=85)
+
