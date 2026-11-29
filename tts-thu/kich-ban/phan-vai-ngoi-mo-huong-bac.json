@@ -42,8 +42,12 @@
   "chot": true
  },
  "tho": {
-  "mau": "mau-thanh-nien",
-  "tempo": 0.92
+  "mau": "mau-ong-gia",
+  "tempo": 0.95,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "chot": true
  },
  "tho-gia": {
   "mau": "mau-ong",
@@ -85,7 +89,11 @@
   "ghi_chu": "giọng có sẵn – không cần chọn lại"
  },
  "lai-do": {
-  "mau": "mau-thanh-nien",
-  "tempo": 0.92
+  "mau": "mau-ong-gia",
+  "tempo": 0.95,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "chot": true
  }
 }
