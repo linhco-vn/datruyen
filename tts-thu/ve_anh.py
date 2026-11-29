@@ -8,10 +8,13 @@ OUT = "tts-thu/out-anh"; os.makedirs(OUT, exist_ok=True)
 log = []
 
 def ve(prompt, seed, **extra):
-    body = json.dumps({"prompt": prompt, "steps": 8, "seed": seed, **extra}).encode()
+    body = json.dumps({"prompt": prompt[:2000], "steps": 4, **extra}).encode()
     req = urllib.request.Request(URL, data=body, headers={"Authorization": f"Bearer {TOK}", "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        d = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            d = json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode('utf-8','replace')[:400]}")
     if not d.get("success"):
         raise RuntimeError(str(d.get("errors"))[:300])
     return Image.open(io.BytesIO(base64.b64decode(d["result"]["image"]))).convert("RGB")
