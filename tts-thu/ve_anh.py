@@ -4,11 +4,11 @@ from PIL import Image
 ACC, TOK = os.environ["CF_ACCOUNT_ID"], os.environ["CF_AI_TOKEN"]
 URL = f"https://api.cloudflare.com/client/v4/accounts/{ACC}/ai/run/@cf/black-forest-labs/flux-1-schnell"
 spec = json.load(open(sys.argv[1], encoding="utf-8"))
-OUT = "tts-thu/out-anh"; os.makedirs(OUT, exist_ok=True)
+OUT = os.environ.get("OUT", "tts-thu/out-anh"); os.makedirs(OUT, exist_ok=True)
 log = []
 
 def ve(prompt, seed, **extra):
-    body = json.dumps({"prompt": prompt[:2000], "steps": 4, **extra}).encode()
+    body = json.dumps({"prompt": prompt[:2000], "steps": 8, **extra}).encode()
     req = urllib.request.Request(URL, data=body, headers={"Authorization": f"Bearer {TOK}", "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=120) as r:
@@ -40,7 +40,7 @@ for i, c in enumerate(spec["canh"], 1):
 json.dump(log, open(f"{OUT}/ket-qua.json", "w"), ensure_ascii=False, indent=1)
 from PIL import ImageDraw
 ok = [c for c in spec["canh"] if os.path.exists(f'{OUT}/{c["ma"]}-goc.jpg')]
-cols = 4; rows = (len(ok) + cols - 1) // cols; S = 400
+cols = 3; rows = (len(ok) + cols - 1) // cols; S = 400
 sheet = Image.new("RGB", (cols * S, rows * S), "black")
 for k, c in enumerate(ok):
     im = Image.open(f'{OUT}/{c["ma"]}-goc.jpg').resize((S, S))

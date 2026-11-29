@@ -1,0 +1,95 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "04-me-hien-a",
+   "doan": "Mẹ ngồi bóc tỏi ngoài hiên",
+   "prompt": "a Vietnamese peasant woman in her forties seen from behind, wearing a brown cotton blouse and a headscarf, sitting on a low wooden stool on the porch of an old tiled-roof brick village house, peeling garlic into a bamboo basket, grey cold afternoon, yard of red bricks, areca palm, no snow"
+  },
+  {
+   "ma": "04-me-hien-b",
+   "doan": "",
+   "prompt": "side view from far away of a rural Vietnamese woman sitting on a small stool under the eaves of an old village house with yellow lime-washed walls and wooden doors, a woven basket of garlic beside her, winter overcast light, bare bushes, quiet"
+  },
+  {
+   "ma": "04-me-hien-c",
+   "doan": "",
+   "prompt": "close-up of a woman's hands peeling garlic cloves over a round flat bamboo tray on a brick porch floor, garlic skins scattered, cold grey daylight, her faded brown sleeves, nostalgic rural Vietnam"
+  },
+  {
+   "ma": "05-nghia-dia-a",
+   "doan": "Mười một giờ đêm, cả nhà ra nghĩa địa",
+   "prompt": "a small Vietnamese village cemetery in the middle of rice fields at night: scattered rounded earth grave mounds and small whitewashed tombs with tiny tiled roofs, incense sticks glowing, thin fog, several people far away seen from behind carrying oil lamps, a big old tree"
+  },
+  {
+   "ma": "05-nghia-dia-b",
+   "doan": "",
+   "prompt": "wide shot of a rural northern Vietnamese graveyard on a field at midnight, irregular earth mounds and small lime-white tombs of different sizes, a few glowing incense sticks, ground mist, dark bamboo hedge in the background, very dim moonlight"
+  },
+  {
+   "ma": "05-nghia-dia-c",
+   "doan": "",
+   "prompt": "a group of villagers seen from behind walking along a narrow rice-field dyke at night towards a graveyard of small white tombs, each holding a glass oil lamp, cold fog, dark sky"
+  },
+  {
+   "ma": "06-la-ban-a",
+   "doan": "Thầy Lực cầm la bàn gỗ",
+   "prompt": "close-up of an old round wooden feng shui disc (luopan), flat and thick like a plate, its polished brown wood worn glossy with many concentric rings of carved marks and a small needle in a glass center, held by thin bony old hands in black sleeves, oil lamp light, night"
+  },
+  {
+   "ma": "06-la-ban-b",
+   "doan": "",
+   "prompt": "a large round flat wooden geomancy plate with concentric engraved rings and a tiny magnetic needle in the center, resting on an old man's palms, black long coat sleeves, dark background, warm lamp glow, worn glossy wood"
+  },
+  {
+   "ma": "06-la-ban-c",
+   "doan": "",
+   "prompt": "over-the-shoulder view at night of a thin old man in a long black traditional coat holding a round wooden luopan disc towards an empty field, an oil lamp on the ground, fog, his face not visible"
+  },
+  {
+   "ma": "08-quan-tai-a",
+   "doan": "Lòng quan tài đọng nước đen",
+   "prompt": "looking down into a rectangular earth pit at night: an old dark rotten wooden coffin with the lid removed, its inside filled with still black water like ink, an oil lamp reflected on the water, the earth walls of the pit dry and cracked"
+  },
+  {
+   "ma": "08-quan-tai-b",
+   "doan": "",
+   "prompt": "an opened old wooden coffin half buried in dry cracked brown soil, seen from the edge of the pit at night, the box full of motionless pitch-black water reflecting lamp light, people's legs and hoes at the edge, eerie"
+  },
+  {
+   "ma": "08-quan-tai-c",
+   "doan": "",
+   "prompt": "close-up of black stagnant water filling a decayed wooden coffin box, the rotten wooden planks soaked dark, a reflection of a small flame on the surface, dry dusty soil around, unsettling stillness"
+  },
+  {
+   "ma": "11-bong-ong-a",
+   "doan": "Cạnh mộ có bóng người gầy lưng còng",
+   "prompt": "a single new earth grave mound in the middle of empty harvested rice fields at night, one glowing red incense stick on top, next to it the faint dark silhouette of a thin bare-headed elderly man with a bent back in an old traditional loose shirt, standing still, far away, heavy mist"
+  },
+  {
+   "ma": "11-bong-ong-b",
+   "doan": "",
+   "prompt": "wide night shot of winter rice stubble fields under fog, in the distance a lonely grave mound with a tiny red incense glow, a shadowy hunched thin old figure barely visible beside it, almost blending into the mist, ghostly"
+  },
+  {
+   "ma": "11-bong-ong-c",
+   "doan": "",
+   "prompt": "silhouette from behind of a frail old man with a bowed back and no hat standing next to a small earth grave in a misty field at night, a red incense ember, dark bluish fog, he is translucent and faint like a ghost"
+  },
+  {
+   "ma": "13-cua-a",
+   "doan": "Gần ba giờ sáng, có người gõ cửa",
+   "prompt": "inside a traditional Vietnamese village house at night, a closed old wooden double door with vertical panels and a wooden latch bar, a thin line of pale cold moonlight under and between the doors, a dim oil lamp turned low on a table casting faint warm light, deep shadows"
+  },
+  {
+   "ma": "13-cua-b",
+   "doan": "",
+   "prompt": "an old wooden front door of a Vietnamese rural house seen from inside, lit faintly by a small oil lamp on the floor, cold blue light leaking through the gaps of the door planks, a stone threshold, tense silence, 3am"
+  },
+  {
+   "ma": "13-cua-c",
+   "doan": "",
+   "prompt": "close-up of an old wooden door latch bar and weathered door planks at night inside a village house, a faint blue light seeping through cracks, low warm lamp glow on one side, dust in the air, suspense"
+  }
+ ]
+}
