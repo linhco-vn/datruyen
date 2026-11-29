@@ -1,34 +1,40 @@
 {
- "vai": "ba-lai",
+ "vai": "tho-lai-do",
  "cau": [
-  "Mộ ông mày quay mặt đi đằng nào?",
-  "Phía Bắc cái gò ấy là ao đìa nhà ông Khoát. Hồi tao mười mấy tuổi, có đứa con gái chết đuối ở đấy.",
-  "Thằng Lực à? Nó học cụ Cử bên kia sông, học dở thì bị cụ đuổi."
+  "Ơ, đất khô thế này mà ván lại ướt?",
+  "Cậu đi một mình mà đò nặng như chở hai người."
  ],
  "cach": [
   {
-   "nhan": "Giọng bà, đọc ổn định, có lọc nhiễu",
-   "mau": "mau-ba",
+   "nhan": "Thanh niên, đọc ổn định, có lọc nhiễu",
+   "mau": "mau-thanh-nien",
+   "tempo": 1.0,
+   "denoise": true,
+   "temperature": 0.5,
+   "gap": 0.5
+  },
+  {
+   "nhan": "Thanh niên, đọc ổn định, không lọc nhiễu",
+   "mau": "mau-thanh-nien",
+   "tempo": 1.0,
+   "denoise": false,
+   "temperature": 0.5,
+   "gap": 0.5
+  },
+  {
+   "nhan": "Ông già mẫu cũ, đọc ổn định",
+   "mau": "mau-ong-gia",
    "tempo": 0.95,
    "denoise": true,
    "temperature": 0.5,
    "gap": 0.5
   },
   {
-   "nhan": "Giọng bà, đọc ổn định, không lọc nhiễu",
-   "mau": "mau-ba",
-   "tempo": 0.95,
-   "denoise": false,
+   "nhan": "Giọng có sẵn Adam bựa",
+   "vieneu": "Adam bựa",
+   "tempo": 1.0,
    "temperature": 0.5,
    "gap": 0.5
-  },
-  {
-   "nhan": "Giọng có sẵn Ngọc Huyền, chỉnh già",
-   "vieneu": "Ngọc Huyền",
-   "tempo": 0.95,
-   "temperature": 0.5,
-   "gap": 0.5,
-   "fx": "gia"
   }
  ]
 }

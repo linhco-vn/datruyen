@@ -71,7 +71,11 @@
  },
  "ba-lai": {
   "mau": "mau-ba",
-  "tempo": 0.9
+  "tempo": 0.95,
+  "denoise": false,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "chot": true
  },
  "cu-tao": {
   "vieneu": "Quốc Tuấn",
