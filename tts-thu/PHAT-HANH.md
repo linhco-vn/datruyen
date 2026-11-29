@@ -10,3 +10,9 @@
 
 Giai đoạn thử (trước khi bật R2): video dựng xong để ở trang kết quả lượt chạy GitHub Actions (giữ 7 ngày), gửi link tải.
 Lưu ý: tài khoản Cloudflare đang dùng chung với Linh Cơ (10.000 neuron/ngày, reset 7h sáng giờ VN).
+
+## Giờ dùng chung tài nguyên với Linh Cơ (chốt 29/11/2026)
+- 0:00–14:00 giờ VN: chỉ Linh Cơ (vẽ ảnh 7:02, video 11:20, dự phòng 12:15, 13:15).
+- Sau 14:00 giờ VN: Dạ Truyện. Dạ Truyện KHÔNG gọi Cloudflare (vẽ ảnh, LLM) và không chạy tác vụ nặng trước 14:00.
+- Mọi tác vụ hẹn giờ của Dạ Truyện đặt sau 14:00.
+- Hạn mức Cloudflare dùng chung (10.000 neuron/ngày, làm mới 7:00 VN; Linh Cơ dùng ~1.000). Cần nhiều hơn → tài khoản Cloudflare riêng hoặc gói trả phí.
