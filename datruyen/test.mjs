@@ -202,3 +202,14 @@ test("thiếu key chuyển đúng sang chế độ RSS, không gọi API", async
 });
 
 
+
+test("video tự lưu trên trang", () => {
+  const base = { tong: 100, tap: [{ so: 1, ten: "Bộ A - Phần 1", ngay: "2026-11-30", bo: "Bộ A", phan: 1, video: "/video/bo-a-01.mp4" }] };
+  assert.deepEqual(validate(base).errors, []);
+  const bad = { tong: 100, tap: [{ so: 1, ten: "A", ngay: "2026-11-30", video: "javascript:alert(1)" }] };
+  assert.ok(validate(bad).errors.some((e) => e.includes('"video"')));
+  // Khi kênh đăng bản YouTube cùng tên, video YouTube được gắn vào đúng tập đó (không tạo tập mới).
+  const { data, added, linked } = mergeFeed(base, [{ id: "abcDEF12_-x", title: "Bộ A - Phần 1 | Tên phụ", published: "2026-12-01T12:00:00Z", description: "" }]);
+  assert.equal(added, 0); assert.equal(linked, 1);
+  assert.equal(data.tap[0].youtube, "abcDEF12_-x");
+});

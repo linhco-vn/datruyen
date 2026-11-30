@@ -71,6 +71,13 @@ Các phần có cùng `"bo"` sẽ tự gom thành một bộ, xếp theo `"phan"
 
 Commit xong, GitHub tự kiểm tra và đăng lại cả trang Dạ Truyện lẫn mục "Chuyện đêm" trên linhco.vn (khoảng 2–5 phút). Nếu sai định dạng, lần chạy báo đỏ kèm dòng lỗi bằng tiếng Việt và trang cũ vẫn giữ nguyên.
 
+## Video đăng web trước (truyện dài)
+
+Tập truyện dài được đăng lên web trước YouTube/TikTok 1 ngày: video đặt ở `datruyen/public/video/<tên>.mp4`
+(bản nén ≤ 24 MB vì Cloudflare Pages giới hạn 25 MB mỗi file) và ghi vào tập bằng trường `"video": "/video/<tên>.mp4"`.
+Trang phát thẳng video này. Khi kênh đăng bản YouTube **cùng tên tập** (vd `Ngôi mộ hướng Bắc - Phần 1 | …`), lần đồng bộ
+mỗi giờ tự gắn mã YouTube vào đúng tập đó, trang chuyển sang phát YouTube; sau đó xóa file mp4 và dòng `"video"`.
+
 ## Ảnh bìa và logo (không bắt buộc)
 
 - Ảnh bìa tự lấy từ video YouTube. Muốn ảnh riêng: đặt file `datruyen/public/anh/<số tập>.jpg` (hoặc `.png`, `.webp`), ảnh dọc 9:16.

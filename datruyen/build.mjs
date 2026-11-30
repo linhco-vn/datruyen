@@ -50,6 +50,8 @@ for (const t of data.tap) {
   if (Array.isArray(t.theloaiThuCong)) row.theloaiThuCong = t.theloaiThuCong;
   if (Array.isArray(t.theloaiTuDong)) row.theloaiTuDong = t.theloaiTuDong;
   if (t.youtubeHiddenAuto) row.youtubeHiddenAuto = true;
+  // Video tự lưu trên trang (đăng web trước 1 ngày). Có YouTube rồi thì dùng YouTube.
+  if (t.video && !row.youtube) row.video = t.video;
   tap.push(row);
 }
 const a = arrange({ tap, tong: data.tong }, today);
@@ -128,7 +130,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-betw
 #modal.on{display:flex}
 .m-box{position:relative;width:min(92vw,360px);max-height:94vh;overflow:auto;background:#14110f;border:1px solid var(--line);border-radius:14px}
 .m-p{width:100%;aspect-ratio:9/16;max-height:72vh;background:#000}
-.m-p iframe{width:100%;height:100%;border:0;display:block}
+.m-p iframe,.m-p video{width:100%;height:100%;border:0;display:block;background:#000}
 .m-x{position:absolute;top:8px;right:10px;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px;line-height:1;cursor:pointer}
 .m-cap{padding:12px 14px}
 .m-cap b{font:700 1.1rem var(--serif);color:#f2e6cc}
@@ -158,8 +160,8 @@ var KENH=${JSON.stringify(kenh)};
   }
   function openModal(t){
     var m=$("modal"), id=videoId(t.youtube);
-    var player=id?'<div class="m-p"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title="'+esc(t.ten)+'"></iframe></div>':"";
-    var cap='<div class="m-cap"><b>'+esc(t.ten)+"</b>"+(t.tomtat?"<p>"+esc(t.tomtat)+"</p>":"")+(id?"":"<p>Video đang được cập nhật, bạn quay lại sau nhé.</p>")+"</div>";
+    var player=(!id&&t.video)?'<div class="m-p"><video src="'+esc(t.video)+'" controls autoplay playsinline preload="metadata" controlslist="nodownload" oncontextmenu="return false"'+(t.anh?' poster="'+esc(t.anh)+'"':"")+' title="'+esc(t.ten)+'"></video></div>':id?'<div class="m-p"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title="'+esc(t.ten)+'"></iframe></div>':"";
+    var cap='<div class="m-cap"><b>'+esc(t.ten)+"</b>"+(t.tomtat?"<p>"+esc(t.tomtat)+"</p>":"")+((id||t.video)?"":"<p>Video đang được cập nhật, bạn quay lại sau nhé.</p>")+"</div>";
     m.innerHTML='<div class="m-box"><button class="m-x" aria-label="Đóng">×</button>'+player+cap+"</div>";
     m.classList.add("on");document.body.style.overflow="hidden";
     history.replaceState(null,"","#tap-"+t.so);

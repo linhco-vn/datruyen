@@ -156,6 +156,7 @@ export function validate(data) {
     const id = videoId(t.youtube);
     if (id && seenVideos.has(id)) errors.push(`${where}: video YouTube ${id} bị trùng record.`);
     if (id) seenVideos.add(id);
+    if (t.video !== undefined && !/^(\/video\/[\w.-]+\.mp4|https:\/\/[^\s"'<>]+\.mp4)$/.test(String(t.video))) errors.push(`${where}: "video" phải là đường dẫn /video/<tên>.mp4 hoặc link https kết thúc bằng .mp4.`);
     if (t.tiktok !== undefined) warnings.push(`${where}: trang không còn dùng "tiktok", có thể xóa dòng này.`);
     if (t.bo !== undefined && (typeof t.bo !== "string" || !t.bo.trim())) errors.push(`${where}: "bo" phải là tên bộ (chữ), hoặc bỏ đi nếu là truyện lẻ.`);
     if (t.phan !== undefined && (!Number.isInteger(t.phan) || t.phan < 1)) errors.push(`${where}: "phan" phải là số thứ tự phần (1, 2, 3…).`);
@@ -219,7 +220,7 @@ export function arrange(data, today = todayVN()) {
   for (const t of p.released) {
     // Chỉ hiện chuyên mục cho video có mã YouTube hợp lệ. Tập lịch cũ chưa có video
     // vẫn được giữ ở khu Truyện lẻ/bộ nhưng không tạo ra chuyên mục rỗng.
-    if (!videoId(t.youtube)) continue;
+    if (!videoId(t.youtube) && !t.video) continue;
     const ids = categoryIdsFor(t);
     const use = ids.length ? ids : [UNCLASSIFIED_CATEGORY.id];
     for (const id of use) {
