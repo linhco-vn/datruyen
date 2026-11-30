@@ -16,3 +16,7 @@ Lưu ý: tài khoản Cloudflare đang dùng chung với Linh Cơ (10.000 neuron
 - Sau 14:00 giờ VN: Dạ Truyện. Dạ Truyện KHÔNG gọi Cloudflare (vẽ ảnh, LLM) và không chạy tác vụ nặng trước 14:00.
 - Mọi tác vụ hẹn giờ của Dạ Truyện đặt sau 14:00.
 - Hạn mức Cloudflare dùng chung (10.000 neuron/ngày, làm mới 7:00 VN; Linh Cơ dùng ~1.000). Cần nhiều hơn → tài khoản Cloudflare riêng hoặc gói trả phí.
+
+## Khung video (chốt 30/11/2026)
+- Truyện bộ: dựng 2 bản – ngang (YouTube) và dọc (TikTok) gửi anh Đức; lên web datruyen CHỈ đăng bản NGANG (theo YouTube),
+  nén 1280x720 ≤ 24 MB, ảnh bìa lấy khung ngang 960x540 (không cắt), tập ghi "ngang": true trong tap.json.
