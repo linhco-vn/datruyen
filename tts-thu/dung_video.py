@@ -78,8 +78,8 @@ TONG = T + KET
 
 
 def phu_de_ass(path, W, H, doc):
-    fs = 54 if doc else 46
-    mv = 560 if doc else 70
+    fs = 66 if doc else 58
+    mv = 520 if doc else 60
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -88,9 +88,9 @@ WrapStyle: 0
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Sub,Roboto,{fs},&H00F2F2F2,&H000000FF,&H00000000,&H64000000,0,0,0,0,100,100,0,0,1,3,1,2,{90 if doc else 200},{90 if doc else 200},{mv},1
-Style: Tieu,Lora,{96 if doc else 88},&H00E8E8E8,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,3,0,5,60,60,0,1
-Style: Phu,Lora,{52 if doc else 46},&H00B8C4D0,&H000000FF,&H00000000,&H00000000,0,1,0,0,100,100,1,0,1,2,0,5,60,60,0,1
+Style: Sub,Roboto,{fs},&H00F2F2F2,&H000000FF,&H90000000,&H90000000,0,0,0,0,100,100,0,0,3,10,0,2,{90 if doc else 200},{90 if doc else 200},{mv},1
+Style: Tieu,Lora,{84 if doc else 104},&H00F0F0F0,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,5,2,5,60,60,0,1
+Style: Phu,Lora,{64 if doc else 66},&H00D8E2EA,&H000000FF,&H00000000,&H00000000,1,0,0,0,100,100,1,0,1,4,2,5,60,60,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -101,14 +101,14 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     tt, pt = cfg["tieu_de"], cfg["phu_tieu_de"]
     cy = H // 2
     ev.append(f"Dialogue: 1,{f(0.3)},{f(max(dau - 0.2, 3))},Tieu,,0,0,0,,{{\\fad(600,500)\\pos({W // 2},{cy - 50})}}{tt}")
-    ev.append(f"Dialogue: 1,{f(0.8)},{f(max(dau - 0.2, 3))},Phu,,0,0,0,,{{\\fad(600,500)\\pos({W // 2},{cy + 60})}}{pt}")
+    ev.append(f"Dialogue: 1,{f(0.8)},{f(max(dau - 0.2, 3))},Phu,,0,0,0,,{{\\fad(600,500)\\pos({W // 2},{cy + 80})}}{pt}")
     for a, b, txt in srt:
         if a < dau + 3.5 and txt.strip().rstrip(".:") in (tt.rstrip("."), ) :
             continue
         ev.append(f"Dialogue: 0,{f(a)},{f(b + 0.25)},Sub,,0,0,0,,{txt}")
     k0 = T + 0.3
     for i, (s, st) in enumerate(cfg["the_ket"]):
-        y = cy - 120 + i * 110
+        y = cy - 210 + i * 130
         ev.append(f"Dialogue: 1,{f(k0 + i * 0.4)},{f(TONG)},{st},,0,0,0,,{{\\fad(500,0)\\pos({W // 2},{y})}}{s}")
     open(path, "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
 
@@ -140,11 +140,20 @@ def dung(ten, W, H, doc):
     open(lst, "w").write("".join(f"file '{x}'\n" for x in parts))
     ass = os.path.join(tmp, "pd.ass")
     phu_de_ass(ass, W, H, doc)
-    wm_fs = 30 if doc else 26
-    wm_y = "h-th-300" if doc else "h-th-28"
+    # Watermark to hơn, đổi vị trí mỗi 20 giây và trôi nhẹ liên tục để khó cắt/xoá khi tải lại.
+    wm_fs = 44 if doc else 36
+    if doc:  # tránh cột nút bên phải và vùng chữ dưới đáy của TikTok
+        xs = ["60", "w-tw-60", "60", "(w-tw)/2"]
+        ys = ["250", "250", "1180", "430"]
+    else:
+        xs = ["40", "w-tw-40", "40", "w-tw-40"]
+        ys = ["34", "34", "h-th-34", "h-th-34"]
+    k = "mod(floor(t/20),4)"
+    chon = lambda v: f"if(eq({k},0),{v[0]},if(eq({k},1),{v[1]},if(eq({k},2),{v[2]},{v[3]})))"
     vf = (f"ass={ass},"
-          f"drawtext=fontfile={FONT}:text='datruyen.linhco.vn':fontcolor=white@0.55:fontsize={wm_fs}:"
-          f"x=w-tw-36:y={wm_y}:enable='lt(t,{T:.2f})'")
+          f"drawtext=fontfile={FONT}:text='datruyen.linhco.vn':fontcolor=white@0.6:fontsize={wm_fs}:"
+          f"borderw=2:bordercolor=black@0.35:"
+          f"x='{chon(xs)}+12*sin(t/2.7)':y='{chon(ys)}+8*cos(t/3.3)':enable='lt(t,{T:.2f})'")
     out = os.path.join(OUT, ten)
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", lst, "-i", audio,
          "-filter_complex", f"[0:v]{vf}[v];[1:a]apad=whole_dur={TONG:.2f}[a]",
