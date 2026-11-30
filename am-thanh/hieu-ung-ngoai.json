@@ -215,6 +215,108 @@
       "giay": 8.0,
       "mo_ta": "nước nhỏ giọt tí tách (thay tiếng tự tạo nuoc-nho-giot)",
       "nguon": "Anh Đức gửi 30/11/2026 (Nhỏ nước.mp3)"
+    },
+    "vut-bay-that": {
+      "file": "hieu-ung-ngoai/vut-bay-that.enc",
+      "giay": 11.2,
+      "mo_ta": "vật bay vút qua",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "vo-chen-bat-that": {
+      "file": "hieu-ung-ngoai/vo-chen-bat-that.enc",
+      "giay": 16.0,
+      "mo_ta": "chén bát, đĩa vỡ",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "kinh-vo-that": {
+      "file": "hieu-ung-ngoai/kinh-vo-that.enc",
+      "giay": 2.9,
+      "mo_ta": "kính vỡ",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "lua-chay-that": {
+      "file": "hieu-ung-ngoai/lua-chay-that.enc",
+      "giay": 60.0,
+      "mo_ta": "lửa cháy (nền, 60 giây đầu)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "chay-nha-that": {
+      "file": "hieu-ung-ngoai/chay-nha-that.enc",
+      "giay": 46.1,
+      "mo_ta": "cháy nhà",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "lua-vut-that": {
+      "file": "hieu-ung-ngoai/lua-vut-that.enc",
+      "giay": 5.4,
+      "mo_ta": "lửa bùng vút qua",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "vung-dao-that": {
+      "file": "hieu-ung-ngoai/vung-dao-that.enc",
+      "giay": 0.7,
+      "mo_ta": "vung dao, quơ gậy vút",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "mo-cua-tu-tu-that": {
+      "file": "hieu-ung-ngoai/mo-cua-tu-tu-that.enc",
+      "giay": 1.8,
+      "mo_ta": "mở cửa từ từ",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "mo-cua-keu-that": {
+      "file": "hieu-ung-ngoai/mo-cua-keu-that.enc",
+      "giay": 1.1,
+      "mo_ta": "mở cửa kêu (thay cua-ken-ket tự tạo)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "buoc-chan-cham-that": {
+      "file": "hieu-ung-ngoai/buoc-chan-cham-that.enc",
+      "giay": 15.1,
+      "mo_ta": "bước chân đi chậm",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "cua-so-gio-that": {
+      "file": "hieu-ung-ngoai/cua-so-gio-that.enc",
+      "giay": 23.3,
+      "mo_ta": "cửa sổ kêu cót két khi gió thổi",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "cuoc-dat-that": {
+      "file": "hieu-ung-ngoai/cuoc-dat-that.enc",
+      "giay": 23.4,
+      "mo_ta": "cuốc đất, bới đất (thay cuoc-dat tự tạo)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "cu-meo-that": {
+      "file": "hieu-ung-ngoai/cu-meo-that.enc",
+      "giay": 60.0,
+      "mo_ta": "cú mèo (nền, 60 giây đầu; thay cu-meo tự tạo)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "gio-bac-that": {
+      "file": "hieu-ung-ngoai/gio-bac-that.enc",
+      "giay": 2.9,
+      "mo_ta": "gió bấc thổi qua (ngắn 3 giây, dùng làm sfx, không làm nền)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "mua-roi-that": {
+      "file": "hieu-ung-ngoai/mua-roi-that.enc",
+      "giay": 60.0,
+      "mo_ta": "mưa rơi (nền, 60 giây đầu)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "ech-nhai-that": {
+      "file": "hieu-ung-ngoai/ech-nhai-that.enc",
+      "giay": 60.0,
+      "mo_ta": "ếch nhái kêu ban đêm (nền, 60 giây đầu)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "loi-nuoc-that": {
+      "file": "hieu-ung-ngoai/loi-nuoc-that.enc",
+      "giay": 15.5,
+      "mo_ta": "lội nước, đi trong nước",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
     }
   }
 }
