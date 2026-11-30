@@ -3,13 +3,13 @@
 [ke] Ngôi mộ hướng Bắc. Tập một: Ngày bốc mộ.
 [z:1.2]
 [ke] Hồi nhỏ, sáng nào ông nội cũng gõ ba tiếng vào cánh cửa buồng tôi.
-[sfx:go-cua-3|0.4||lowpass=f=2500]
+[sfx:go-cua-that|0.45||lowpass=f=2500]
 [ke] Rồi ông gọi:
 [vai:ong|ky-uc] Hưng ơi, dậy đi đồng với ông.
 [ke] Ông mất đã bốn năm. Từ ngày ấy, không ai gõ cửa buồng tôi như thế nữa.
 (ngừng)
 
-[nen:gio-dem|0.06]
+[nen:gio-dem-that|0.06]
 [ke] Tôi tên Hưng, hai mươi tám tuổi, làm kế toán cho một công ty nhỏ trên Hà Nội. Quê tôi ở một làng ven sông Đáy, đi xe máy chừng hai tiếng. Ông có hai người con trai là bố tôi và chú Ba, ở giữa là cô Hai đi lấy chồng xa. Tôi là cháu đích tôn. Ở quê, cái danh ấy nặng lắm. Giỗ chạp, hương khói, mồ mả, rồi sẽ đổ cả lên vai tôi.
 
 [ke] Ông hiền, cả đời làm ruộng, chưa từng to tiếng với ai. Mùa đông, ông hay ủ hai bàn chân tôi vào vạt áo bông, kể chuyện ma cho tôi nghe. Kể xong, bao giờ ông cũng dặn:
@@ -24,7 +24,7 @@
 [nen:het]
 (ngừng)
 
-[nen:gio-dem|0.09]
+[nen:gio-dem-that|0.09]
 [nen:de-keu-that|0.05]
 [ke] Ở quê tôi, bốc mộ phải làm lúc nửa đêm, vì người ta kiêng để hài cốt thấy ánh mặt trời. Thợ đã đào sẵn từ chiều, chừa lại lớp đất cuối. Mười một giờ đêm, cả nhà ra nghĩa địa. Đèn pin, đèn dầu, hương, vàng mã. Và một cái tiểu sành mới.
 
@@ -35,7 +35,7 @@
 [ke] Tôi đoán là chuyện tiền công.
 
 [ke] Tiếng cuốc bổ xuống lớp đất cuối nghe rất rõ.
-[sfx:cuoc-dat|0.7||]
+[sfx:cuoc-dat-that|0.7|0-4|]
 [ke] Xung quanh là hàng trăm ngôi mộ, im lìm, như đang nghiêng tai nghe.
 
 [ke] Rồi lưỡi cuốc chạm nắp ván. Một người thợ kêu lên:
@@ -74,7 +74,7 @@
 [nen-het:de-keu-that]
 (ngừng)
 
-[nen:cu-meo|0.12]
+[nen:cu-meo-that|0.1]
 [ke] Trên đường về, tôi đi cuối. Ra khỏi gò được một quãng, tôi ngoái lại. Đốm hương trên mộ ông vẫn đỏ. Cạnh đó có một bóng người gầy, lưng hơi còng, đứng im, mặt quay về phía tôi.
 [sfx:tim-dap-that|0.3||]
 [ke] Tôi biết cái dáng ấy. Cái dáng chắp tay sau lưng đứng nhìn ruộng mỗi chiều.

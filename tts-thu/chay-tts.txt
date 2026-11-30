@@ -1,3 +1,4 @@
-tts-thu/kich-ban/ngoi-mo-huong-bac-tap-03.txt
-tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
-# lần 2: tiếng nước nhỏ giọt thật
+# 30/11: đọc lại cả 3 tập bằng tiếng động thật + rút khoảng lặng dài
+tts-thu/kich-ban/ngoi-mo-huong-bac-tap-01.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+tts-thu/kich-ban/ngoi-mo-huong-bac-tap-02.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+tts-thu/kich-ban/ngoi-mo-huong-bac-tap-03.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json

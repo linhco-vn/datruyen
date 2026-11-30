@@ -2,7 +2,7 @@
 [sfx:dao-dau-kinh-di|0.6|0-6|]
 [ke] Ngôi mộ hướng Bắc. Tập ba: Ông thầy bên kia sông.
 [z:1.2]
-[nen:gio-dem|0.07]
+[nen:gio-dem-that|0.07]
 [nen:de-keu-that|0.04]
 [ke] Tôi quay phắt lại, rọi đèn vào mặt người vừa nói. Là thầy Lực.
 (ngừng)
@@ -48,7 +48,7 @@
 [ke] Về nhà, tôi lấy tờ biên nhận đêm bốc mộ, đặt cạnh tấm ảnh. Cùng một nét móc câu. Chữ ký giống nhau chưa phải là bằng chứng. Nhưng đủ để tôi sợ. Người cho chú tôi vay nặng lãi và người đặt mộ ông tôi, rất có thể là một.
 (ngừng)
 
-[nen:gio-dem|0.05]
+[nen:gio-dem-that|0.05]
 [ke] Chiều, tôi ra bến đò. Ông lái đò đã già, chèo bến này mấy chục năm. Ra đến giữa sông, đò bỗng chìm xuống phía đuôi, như có người vừa bước lên. Ông lái nhíu mày nhìn tôi:
 [vai:lai-do] Cậu đi một mình mà đò nặng như chở hai người.
 [ke] Sau lưng tôi, trên ván đò, có tiếng nước nhỏ giọt.
@@ -83,7 +83,7 @@
 [vai:cu-cu] Từ giờ, đêm đêm đừng để ai trong nhà ngủ một mình. Đừng lại gần chỗ có nước.
 (ngừng)
 
-[nen:cu-meo|0.08]
+[nen:cu-meo-that|0.07]
 [ke] Lúc tôi về đến làng thì trời đã nhá nhem. Trước cổng nhà chú Ba có cái xe biển tỉnh. Hai gã xăm trổ ngồi hút thuốc bên ngoài. Tôi vòng ra sau vườn, nép vào bụi chuối cạnh cửa sổ.
 
 [ke] Trong nhà, chú Ba đẩy một phong bì dày sang phía thầy Lực. Thầy cầm lấy, không đếm.

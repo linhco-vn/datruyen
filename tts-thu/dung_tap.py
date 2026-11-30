@@ -53,7 +53,9 @@ def say(vai, text, fx=None):
         else:
             a = tts.infer(s, voice=cfg["vieneu"], **kw)
         fxs = [x for x in (cfg.get("fx", "") + "+" + (fx or "")).split("+") if x]
-        a = ff(trim(np.asarray(a, np.float32)), f"atempo={cfg['tempo']}" + "".join(FX[x] for x in fxs))
+        # Máy đọc đôi khi tự chèn khoảng lặng dài giữa câu: rút mọi khoảng lặng > 0,9 giây còn 0,4 giây.
+        nen = "silenceremove=stop_periods=-1:stop_duration=0.9:stop_threshold=-42dB:stop_silence=0.4,"
+        a = ff(trim(np.asarray(a, np.float32)), nen + f"atempo={cfg['tempo']}" + "".join(FX[x] for x in fxs))
         out += [a, np.zeros(int(cfg.get("gap", GAP) * SR), np.float32)]
         chu.append((s, len(a) / SR, cfg.get("gap", GAP)))
     return np.concatenate(out[:-1]), chu

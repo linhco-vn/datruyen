@@ -6,7 +6,7 @@
 [ke] Cộc. Cộc. Cộc. Ba tiếng, đều đặn, không nhanh không chậm.
 (ngừng)
 
-[nen:gio-dem|0.06]
+[nen:gio-dem-that|0.06]
 [ke] Tôi nằm ở gian ngoài, sát cửa chính. Tôi bật màn hình điện thoại lên xem: ba giờ. Tôi nín thở. Một lúc sau, lại ba tiếng nữa.
 [sfx:go-cua-that|0.6||]
 
@@ -28,7 +28,7 @@
 [ke] Rồi chú bảo có việc trên tỉnh, đứng dậy đi luôn.
 (ngừng)
 
-[nen:gio-dem|0.07]
+[nen:gio-dem-that|0.07]
 [ke] Đêm thứ hai, tôi cài then thật chặt, kê thêm cái ghế vào cánh cửa. Đúng ba giờ, ba tiếng gõ lại vang lên.
 [sfx:go-cua-that|0.6||]
 [ke] Tôi không mở. Tôi nằm im, nghe tim mình đập, cho đến khi gà gáy.
@@ -40,7 +40,7 @@
 [ke] Tôi không tin ma. Nhưng tôi tin có chuyện gì đó đang xảy ra trong nhà mình. Và tôi muốn biết đó là chuyện gì.
 (ngừng)
 
-[nen:gio-dem|0.06]
+[nen:gio-dem-that|0.06]
 [ke] Đêm thứ ba, tôi chuẩn bị. Tôi đặt điện thoại trên bậu cửa sổ, bật quay, khung hình bắt được cả hiên và bậc thềm trên cùng. Tôi xúc tro bếp, rắc một lớp mỏng phủ kín cả ba bậc thềm. Ai bước lên, dù đi giày hay chân không, cũng phải để lại dấu. Rồi tôi ngồi trong bóng tối, lưng tựa vào cánh cửa.
 
 [ke] Hai giờ. Hai giờ ba mươi. Ngoài làng có tiếng chó sủa xa xa, rồi tắt dần, từng con một, như có ai đi qua đến đâu là chó im đến đó.
@@ -52,7 +52,7 @@
 [sfx:go-cua-that|0.9||]
 [ke] Cộc. Cộc. Cộc.
 [ke] Tiếng gõ dội thẳng vào lưng tôi qua lớp gỗ. Tôi bật dậy, giật tung cửa.
-[sfx:cua-ken-ket|0.5||]
+[sfx:mo-cua-keu-that|0.8||]
 [nen:het]
 
 [ke] Không có ai. Lớp tro trên ba bậc thềm vẫn nguyên, không một vết giẫm. Chỉ trừ một chỗ. Ngay sát ngưỡng cửa, trên bậc trên cùng, có đúng một dấu chân trần, ướt, lún xuống tro. Không có dấu nào đi tới. Không có dấu nào đi khỏi. Ngón chân quay vào trong nhà.
@@ -88,7 +88,7 @@
 (ngừng)
 
 [ke] Đêm thứ tư, gần hai giờ tôi mới thiếp đi. Và lần đầu tiên, tôi mơ thấy ông.
-[nen:gio-dem|0.05]
+[nen:gio-dem-that|0.05]
 [ke] Tôi đứng giữa một cánh đồng ngập nước đen, nước tới đầu gối. Ông đứng cách mấy bước, tóc bết vào trán, người ướt sũng. Ông cúi xuống, chỉ vào chân mình.
 [vai:ong|giac-mo] Cháu ơi... cái đinh... người ta đóng vào chân ông...
 [nen:het]
@@ -97,7 +97,7 @@
 (ngừng)
 
 [nen:de-keu-that|0.05]
-[nen:gio-dem|0.08]
+[nen:gio-dem-that|0.08]
 [ke] Cánh đồng tối mù, chỉ có quầng đèn xe lắc lư trên bờ ruộng. Tôi có cảm giác hai bên bờ có ai đứng nhìn mình đi qua. Soi đèn sang thì chỉ có gốc rạ. Giữa đồng, xe chết máy. Tôi đạp mãi mới nổ, lưng ướt đẫm mồ hôi dù trời lạnh cắt da.
 
 [ke] Mộ ông hiện lên trên gò như một cái bóng xám. Đầu mộ quay về Nam, nên chân mộ là phía Bắc, phía nhìn ra ao. Tôi soi xuống đó.
