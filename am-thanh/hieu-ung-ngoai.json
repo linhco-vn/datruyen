@@ -317,6 +317,18 @@
       "giay": 15.5,
       "mo_ta": "lội nước, đi trong nước",
       "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "gio-thoi-that": {
+      "file": "hieu-ung-ngoai/gio-thoi-that.enc",
+      "giay": 8.8,
+      "mo_ta": "gió thổi (đoạn gốc 8,8 giây)",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "gio-thoi-dai-that": {
+      "file": "hieu-ung-ngoai/gio-thoi-dai-that.enc",
+      "giay": 60.0,
+      "mo_ta": "gió thổi nối liền 60 giây (ghép mềm từ gio-thoi-that) – dùng làm NỀN thay gio-dem tự tạo",
+      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
     }
   }
 }
