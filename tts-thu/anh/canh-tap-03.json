@@ -1,0 +1,85 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "01-thay-luc-den",
+   "doan": "Rọi đèn vào mặt thầy Lực",
+   "prompt": "night on a grave hill in fog, a flashlight beam lighting the chest and long black traditional coat of a thin man holding a cloth bag, his face hidden in deep shadow above the beam, eerie calm"
+  },
+  {
+   "ma": "02-mo-khong-huong",
+   "doan": "Ông ta đứng cạnh mộ, không nén hương",
+   "prompt": "far shot at night of a dark silhouette of a man in a long black coat standing still beside an earth grave mound in misty fields, no incense light at all, a motorbike headlight in the foreground road"
+  },
+  {
+   "ma": "03-me-cho-hien",
+   "doan": "Mẹ ngồi chờ ở hiên",
+   "prompt": "a middle-aged rural Vietnamese woman seen from behind sitting on a low stool on a dark porch of a village house at night, a small oil lamp beside her, wrapped in a brown shawl, waiting"
+  },
+  {
+   "ma": "04-cu-tao-quet-la",
+   "doan": "Cụ Tạo quét lá ngoài ngõ",
+   "prompt": "an old Vietnamese village man seen from behind sweeping fallen leaves with a long bamboo broom in a narrow brick lane between old walls, early grey morning, mist"
+  },
+  {
+   "ma": "05-can-nhua",
+   "doan": "Thằng thợ vác xà beng với hai can nhựa",
+   "prompt": "two old plastic jerrycans and an iron crowbar lying on the grass beside an old earth grave mound in a field at dawn, mist, nobody around, ominous"
+  },
+  {
+   "ma": "06-giay-hen-xa",
+   "doan": "Bố đưa tờ giấy hẹn của xã",
+   "prompt": "close-up of an old man's hand with a plaster cast on the other arm holding a folded paper document above an open wooden drawer, dim indoor light, the paper blank and blurred, no readable text"
+  },
+  {
+   "ma": "07-thim-ba-bep",
+   "doan": "Thím Ba ngồi khóc trong bếp",
+   "prompt": "a Vietnamese woman in her forties seen from the side with her face hidden by her hand, sitting alone on a low stool in a dark rural kitchen, an aluminium steamer pot on the floor, sad afternoon light"
+  },
+  {
+   "ma": "08-giay-vay",
+   "doan": "Tờ giấy vay, chữ ký hình lưỡi câu",
+   "prompt": "close-up top-down of an old blurred paper document on a wooden table, a smartphone above it taking a photo, the paper text completely unreadable and out of focus, a hand holding the phone, tense"
+  },
+  {
+   "ma": "09-ben-do",
+   "doan": "Bến đò chiều",
+   "prompt": "an old wooden rowing ferry boat with an elderly boatman rowing across a wide calm grey river at dusk, bamboo banks on both sides, mist on the water"
+  },
+  {
+   "ma": "10-van-do-nuoc",
+   "doan": "Tiếng nước nhỏ giọt trên ván đò",
+   "prompt": "close-up of the wet wooden planks at the back of an old ferry boat, water drops falling and forming small puddles as if someone wet were sitting there, but nobody is there, dusk light"
+  },
+  {
+   "ma": "11-cong-cu-cu",
+   "doan": "Trụ cổng ướt, dấu chân trần",
+   "prompt": "an old brick gate pillar of a village house in a garden of tall areca palms, a wet dark stain on the pillar at hand height, a few wet bare footprints on the brick ground below, dry late afternoon"
+  },
+  {
+   "ma": "12-cu-cu-pha-tra",
+   "doan": "Cụ Cử ngồi trên phản pha trà",
+   "prompt": "a very old frail man around ninety with white hair, seen from the side and slightly behind, sitting on a wooden plank bed pouring tea in a low old wooden house, soft window light, quiet"
+  },
+  {
+   "ma": "13-dinh-chan-mo",
+   "doan": "Nó đóng đinh ở chân mộ",
+   "prompt": "close-up of a rusty old iron nail half driven into dark damp soil at the foot of an earth grave at night, a few drops of water on it, eerie dim light"
+  },
+  {
+   "ma": "14-ao-ba-gio",
+   "doan": "Cái lạnh dưới ao theo đường lên",
+   "prompt": "a dark pond at 3am with thin mist rising from the water and drifting towards a grave mound on a low hill, moonless night, cold blue tone"
+  },
+  {
+   "ma": "15-xe-bien-tinh",
+   "doan": "Xe biển tỉnh trước cổng nhà chú Ba",
+   "prompt": "a dark car parked in front of a village house gate at dusk, two men with tattooed arms sitting and smoking beside it, seen from far behind a banana tree, their faces not visible, tense"
+  },
+  {
+   "ma": "16-cua-so",
+   "doan": "Phong bì dày, thầy Lực nhìn thẳng ra cửa sổ",
+   "prompt": "view through an old wooden window from outside at night: inside a dim room, a thick envelope on a wooden table, a man's hand tapping the table, a dark figure in a long black coat turning towards the window, face in shadow"
+  }
+ ]
+}
