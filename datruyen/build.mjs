@@ -114,13 +114,12 @@ aside{margin-top:28px;display:grid;gap:14px}
 .strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
 .strip .card{flex:0 0 128px;width:128px;scroll-snap-align:start}
 .strip .c-name{font-size:.82rem}
-.strip .card.sc{flex:0 0 300px;width:300px;display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px}
-.strip .card.sc .cov{flex:0 0 84px;width:84px;padding:6px}
-.strip .sc .c-badge{font-size:.62rem}
-.sc .c-name{margin:0}
-.sc .c-name b{display:block;font:700 1rem/1.3 var(--serif);color:#f2e6cc}
-.sc .c-name small{display:block;color:var(--muted);font-size:.8rem;margin-top:4px}
-.sc .c-name i{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:#b3261e;color:#fff4e0;font-style:normal;font-size:.8rem;font-weight:600}
+.strip .card.sc{flex:0 0 300px;width:300px;display:block}
+.strip .card.sc .cov{width:100%;aspect-ratio:16/9;padding:10px}
+.sc .c-name{margin-top:8px}
+.sc .c-name b{display:block;font:700 1.02rem/1.3 var(--serif);color:#f2e6cc}
+.sc .c-name small{display:block;color:var(--muted);font-size:.8rem;margin-top:2px}
+.sc .c-name i{display:inline-block;margin-top:6px;padding:4px 12px;border-radius:999px;background:#b3261e;color:#fff4e0;font-style:normal;font-size:.8rem;font-weight:600}
 /* "Truyện đêm nay" gọn: ảnh nhỏ bên trái, chữ bên phải (mọi màn hình) */
 main .cap.has-v{flex-direction:row!important;align-items:center!important;gap:12px;margin:6px 0 2px}
 main .cap-v{flex:0 0 42%;max-width:240px;aspect-ratio:16/9;border-radius:10px}
