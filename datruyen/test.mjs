@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { validate, plan, arrange, videoId, nextLabel, todayVN, parseTitle, summaryFrom, parseFeed, mergeFeed } from "./lib.mjs";
+import { validate, plan, arrange, videoId, nextLabel, todayVN, parseTitle, summaryFrom, parseFeed, mergeFeed, donVideoTam } from "./lib.mjs";
 import { featuredCaption, seriesHtml, standaloneHtml } from "./render.mjs";
 import { durationSeconds, normalisePlaylistConfig, syncWithYouTube, YouTubeApiError } from "./youtube.mjs";
 
@@ -212,4 +212,12 @@ test("video tự lưu trên trang", () => {
   const { data, added, linked } = mergeFeed(base, [{ id: "abcDEF12_-x", title: "Bộ A - Phần 1 | Tên phụ", published: "2026-12-01T12:00:00Z", description: "" }]);
   assert.equal(added, 0); assert.equal(linked, 1);
   assert.equal(data.tap[0].youtube, "abcDEF12_-x");
+});
+
+test("có YouTube thì bỏ video tạm", () => {
+  const d = { tong: 100, tap: [{ so: 1, ten: "A - Phần 1", ngay: "2026-11-30", video: "/video/a-01.mp4", youtube: "abcDEF12_-x" }, { so: 2, ten: "A - Phần 2", ngay: "2026-12-01", video: "/video/a-02.mp4" }] };
+  const { data, xoa } = donVideoTam(d);
+  assert.deepEqual(xoa, ["/video/a-01.mp4"]);
+  assert.equal(data.tap[0].video, undefined);
+  assert.equal(data.tap[1].video, "/video/a-02.mp4");
 });

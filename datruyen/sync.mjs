@@ -1,9 +1,9 @@
 // Đồng bộ Dạ Truyện: YouTube Data API v3 (playlist + metadata) nếu đã cấu hình,
 // RSS là đường dự phòng khi thiếu key, lỗi mạng hoặc hết quota.
-import { readFileSync, writeFileSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, existsSync, unlinkSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { parseFeed, mergeFeed, validate } from "./lib.mjs";
+import { parseFeed, mergeFeed, validate, donVideoTam } from "./lib.mjs";
 import { syncWithYouTube } from "./youtube.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
@@ -58,6 +58,13 @@ if (key) {
 
 const merged = mergeFeed(next, entries);
 next = merged.data;
+// Tập đã lên YouTube: bỏ video tạm đăng web trước, xóa file để trang nhẹ lại.
+const don = donVideoTam(next);
+next = don.data;
+for (const v of don.xoa) {
+  const f = join(ROOT, "public", v);
+  if (existsSync(f)) { unlinkSync(f); console.log("Đã có YouTube, xóa video tạm " + v); }
+}
 const { errors } = validate(next);
 if (errors.length) {
   errors.forEach((error) => console.error("Lỗi: " + error));

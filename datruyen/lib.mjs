@@ -262,3 +262,18 @@ export function nextLabel(iso, today = todayVN()) {
 export const SITE = "https://datruyen.linhco.vn";
 
 
+
+/**
+ * Tập đã có video YouTube thì bỏ video tạm trên trang (trường "video", file trong public/video).
+ * Trả về { data, xoa } – xoa là danh sách đường dẫn file cần xóa (dạng "/video/ten.mp4").
+ */
+export function donVideoTam(data) {
+  const xoa = [];
+  const tap = data.tap.map((t) => {
+    if (!t.video || !videoId(t.youtube)) return t;
+    const { video, ...con } = t;
+    if (/^\/video\/[\w.-]+\.mp4$/.test(video)) xoa.push(video);
+    return con;
+  });
+  return { data: { ...data, tap }, xoa };
+}
