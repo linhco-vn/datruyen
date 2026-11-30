@@ -104,7 +104,7 @@ export function categoriesHtml(categories) {
 
 
 /** Cột phải (chỉ hiện rõ trên máy tính): đêm mai có gì, truyện bộ đang ra, theo dõi kênh, ô Linh Cơ. */
-export function asideHtml(a, nextText, kenh, tiktok) {
+export function asideHtml(a, nextText, kenh, tiktok, hn) {
   let next = a.nextLe;
   for (const s of a.series) if (s.next && (!next || s.next.ngay < next.ngay)) next = s.next;
   let h = "";
@@ -126,6 +126,52 @@ export function asideHtml(a, nextText, kenh, tiktok) {
       (kenh ? '<a class="follow big" href="' + esc(kenh) + '" rel="noopener" target="_blank">YouTube</a>' : "") +
       (tiktok ? '<a class="follow big" href="' + esc(tiktok) + '" rel="noopener" target="_blank">TikTok</a>' : "") + "</div></section>";
   }
-  h += '<a class="box lc" href="https://linhco.vn/" rel="noopener"><h3>Lịch âm hôm nay</h3><p class="mut">Ngày âm, giờ hoàng đạo, việc nên làm và nên tránh, văn khấn.</p><span class="lc-go">Xem tại Linh Cơ →</span></a>';
+  h += hn ? homNayHtml(hn) : '<a class="box lc" href="https://linhco.vn/" rel="noopener" target="_blank"><h3>Lịch âm hôm nay</h3><p class="mut">Ngày âm, giờ hoàng đạo, việc nên làm và nên tránh, văn khấn.</p><span class="lc-go">Xem tại Linh Cơ →</span></a>';
   return h;
+}
+
+/** Hàng ngang "Truyện bộ": mỗi bộ một thẻ (bìa phần mới nhất), bấm là nghe phần mới nhất. */
+export function rowBoHtml(series) {
+  if (!series.length) return "";
+  let h = '<section class="row"><div class="row-h"><h2>Truyện bộ</h2><a href="#bo">Xem tất cả →</a></div><div class="strip">';
+  for (const s of series) {
+    const n = s.newest;
+    h += '<a class="card sc" href="#tap-' + n.so + '" data-play="' + n.so + '">' + coverHtml(n, s.next ? "Đang ra" : "Trọn bộ") +
+      '<span class="c-name"><b>' + esc(s.bo) + "</b><small>" + s.parts.length + " phần đã ra" + (s.next ? " · còn tiếp" : "") + "</small><i>▶ Nghe Phần " + (n.phan ?? n.so) + "</i></span></a>";
+  }
+  return h + "</div></section>";
+}
+
+/** Hàng ngang "Truyện lẻ": mới nhất trước, thẻ khóa truyện sắp ra ở đầu. */
+export function rowLeHtml(standalone, nextLe, nextText, newestSo) {
+  if (!standalone.length && !nextLe) return "";
+  let h = '<section class="row"><div class="row-h"><h2>Truyện lẻ</h2><a href="#le">Xem tất cả →</a></div><div class="strip">';
+  if (nextLe) h += lockCardHtml(nextText, "Truyện lẻ");
+  for (const t of standalone) h += cardHtml(t, t.ten, t.so === newestSo ? "Mới" : "");
+  return h + "</div></section>";
+}
+
+/** Danh sách tiện ích Linh Cơ (cột trái / hàng trên điện thoại). */
+export function lcNavHtml(ds, homNay) {
+  if (!ds || !ds.length) return "";
+  let h = '<div class="lc-h"><b>Tiện ích Linh Cơ</b>' + (homNay && homNay.am ? "<span>Hôm nay " + esc(homNay.am) + (homNay.loai ? " · " + esc(homNay.loai) : "") + "</span>" : "") + "</div><div class=\"lc-list\">";
+  for (const t of ds) {
+    h += '<a class="lc-i" href="#lc/' + esc(t.id) + '" data-lc="' + esc(t.id) + '"><span class="lc-ic" aria-hidden="true">' + esc(t.bieuTuong || "•") +
+      '</span><span class="lc-tx"><b>' + esc(t.ten) + "</b>" + (t.moTa ? "<small>" + esc(t.moTa) + "</small>" : "") + "</span></a>";
+  }
+  return h + '</div><a class="lc-more" href="https://linhco.vn/" rel="noopener" target="_blank">Mở linhco.vn ↗</a>';
+}
+
+/** Ô "Lịch âm hôm nay" (dữ liệu hom-nay.json của Linh Cơ). */
+export function homNayHtml(d) {
+  if (!d) return "";
+  const li = (a) => (a || []).map((x) => "<li>" + esc(x) + "</li>").join("");
+  return '<section class="box hn"><h3>Lịch âm hôm nay</h3>' +
+    '<p class="hn-d">' + esc(d.thu || "") + " · " + esc(d.amChu || d.am || "") + " âm</p>" +
+    '<p class="mut">' + esc(d.canChi || "") + "</p>" +
+    '<p class="hn-l ' + (d.loai === "Hoàng đạo" ? "tot" : "xau") + '">' + esc(d.loai || "") + (d.sao ? " · " + esc(d.sao) : "") + "</p>" +
+    (d.gioTot && d.gioTot.length ? '<p class="hn-k">Giờ tốt</p><p class="mut">' + esc(d.gioTot.join(", ")) + "</p>" : "") +
+    (d.nen && d.nen.length ? '<p class="hn-k">Nên</p><ul>' + li(d.nen) + "</ul>" : "") +
+    (d.tranh && d.tranh.length ? '<p class="hn-k">Tránh</p><ul>' + li(d.tranh) + "</ul>" : "") +
+    '<a class="lc-go" href="' + esc(d.link || "https://linhco.vn/") + '" rel="noopener" target="_blank">Xem chi tiết tại Linh Cơ →</a></section>';
 }

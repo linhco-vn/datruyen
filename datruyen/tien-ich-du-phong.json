@@ -1,0 +1,186 @@
+{
+ "tienIch": [
+  {
+   "id": "hom-nay",
+   "ten": "Lịch âm hôm nay",
+   "bieuTuong": "📅",
+   "url": "https://linhco.vn/?nhung=1",
+   "moTa": "Ngày âm dương, giờ hoàng đạo"
+  },
+  {
+   "id": "lich-thang",
+   "ten": "Lịch tháng",
+   "bieuTuong": "🗓️",
+   "url": "https://linhco.vn/lich/?nhung=1",
+   "moTa": "Ngày tốt xấu cả tháng"
+  },
+  {
+   "id": "chon-ngay",
+   "ten": "Chọn ngày tốt",
+   "bieuTuong": "✅",
+   "url": "https://linhco.vn/lich/chon-ngay/?nhung=1",
+   "moTa": "Cưới hỏi, động thổ, khai trương…"
+  },
+  {
+   "id": "doi-ngay",
+   "ten": "Đổi ngày âm dương",
+   "bieuTuong": "🔁",
+   "url": "https://linhco.vn/doi-ngay/?nhung=1",
+   "moTa": "Đổi qua lại âm lịch, dương lịch"
+  },
+  {
+   "id": "tet-2027",
+   "ten": "Tết Đinh Mùi 2027",
+   "bieuTuong": "🧧",
+   "url": "https://linhco.vn/tet-2027/?nhung=1",
+   "moTa": "Các mốc Tết, giờ tốt đầu năm"
+  },
+  {
+   "id": "tu-vi",
+   "ten": "Lập lá số tử vi",
+   "bieuTuong": "🔮",
+   "url": "https://linhco.vn/tu-vi/?nhung=1",
+   "moTa": "12 cung, đại hạn, luận giải"
+  },
+  {
+   "id": "sao-han",
+   "ten": "Sao hạn năm 2027",
+   "bieuTuong": "⭐",
+   "url": "https://linhco.vn/tet-2027/?nhung=1#sao-han",
+   "moTa": "Sao chiếu mệnh, hạn, Tam Tai"
+  },
+  {
+   "id": "xong-dat",
+   "ten": "Xông đất 2027",
+   "bieuTuong": "🚪",
+   "url": "https://linhco.vn/tet-2027/?nhung=1#xong-dat",
+   "moTa": "Chọn tuổi xông đất đầu năm"
+  },
+  {
+   "id": "ghep-doi",
+   "ten": "Ghép đôi",
+   "bieuTuong": "💞",
+   "url": "https://linhco.vn/ghep-doi/?nhung=1",
+   "moTa": "Hợp tuổi vợ chồng"
+  },
+  {
+   "id": "tuoi-cuoi",
+   "ten": "Tuổi cưới, năm cưới đẹp",
+   "bieuTuong": "💍",
+   "url": "https://linhco.vn/xem-tuoi/cuoi/?nhung=1",
+   "moTa": "Kim Lâu, Tam Tai 10 năm tới"
+  },
+  {
+   "id": "tuoi-lam-nha",
+   "ten": "Tuổi làm nhà",
+   "bieuTuong": "🏠",
+   "url": "https://linhco.vn/xem-tuoi/lam-nha/?nhung=1",
+   "moTa": "Kim Lâu, Hoang Ốc, Tam Tai"
+  },
+  {
+   "id": "hop-tac",
+   "ten": "Tuổi làm ăn, hợp tác",
+   "bieuTuong": "🤝",
+   "url": "https://linhco.vn/xem-tuoi/hop-tac/?nhung=1",
+   "moTa": "Can chi, mệnh hợp"
+  },
+  {
+   "id": "mau-hop-menh",
+   "ten": "Màu hợp mệnh",
+   "bieuTuong": "🎨",
+   "url": "https://linhco.vn/xem-tuoi/mau-hop-menh/?nhung=1",
+   "moTa": "Màu xe, sơn nhà, ví"
+  },
+  {
+   "id": "so-dep",
+   "ten": "Số điện thoại, biển số",
+   "bieuTuong": "🔢",
+   "url": "https://linhco.vn/xem-tuoi/so-dep/?nhung=1",
+   "moTa": "Tham khảo theo quẻ"
+  },
+  {
+   "id": "la-ban",
+   "ten": "La bàn",
+   "bieuTuong": "🧭",
+   "url": "https://linhco.vn/phong-thuy/la-ban/?nhung=1",
+   "moTa": "Đo hướng, tô hướng hợp tuổi"
+  },
+  {
+   "id": "huong-hop-tuoi",
+   "ten": "Hướng hợp tuổi",
+   "bieuTuong": "🧿",
+   "url": "https://linhco.vn/phong-thuy/huong-hop-tuoi/?nhung=1",
+   "moTa": "Cung phi, 4 hướng tốt theo năm sinh"
+  },
+  {
+   "id": "huong-nha",
+   "ten": "Hướng nhà theo tuổi",
+   "bieuTuong": "🏡",
+   "url": "https://linhco.vn/phong-thuy/huong-nha/?nhung=1",
+   "moTa": "Cung phi Bát Trạch"
+  },
+  {
+   "id": "nam-sinh-con",
+   "ten": "Chọn năm sinh con",
+   "bieuTuong": "👶",
+   "url": "https://linhco.vn/me-va-be/chon-nam-sinh-con/?nhung=1",
+   "moTa": "Hợp tuổi bố mẹ"
+  },
+  {
+   "id": "ngay-gio-sinh",
+   "ten": "Ý nghĩa ngày giờ sinh",
+   "bieuTuong": "🕰️",
+   "url": "https://linhco.vn/me-va-be/ngay-gio-sinh/?nhung=1",
+   "moTa": "Ngày giờ sinh theo dân gian"
+  },
+  {
+   "id": "lich-du-sinh",
+   "ten": "Lịch dự sinh, tuổi thai",
+   "bieuTuong": "🤰",
+   "url": "https://linhco.vn/me-va-be/lich-du-sinh/?nhung=1",
+   "moTa": "Ngày dự sinh, lịch khám thai"
+  },
+  {
+   "id": "day-thang",
+   "ten": "Đầy tháng, thôi nôi",
+   "bieuTuong": "🎂",
+   "url": "https://linhco.vn/me-va-be/day-thang/?nhung=1",
+   "moTa": "Tính ngày, mâm lễ, trình tự"
+  },
+  {
+   "id": "van-khan",
+   "ten": "Văn khấn",
+   "bieuTuong": "🙏",
+   "url": "https://linhco.vn/van-khan/?nhung=1",
+   "moTa": "Các bài khấn thường dùng"
+  },
+  {
+   "id": "sam-le",
+   "ten": "Sắm lễ",
+   "bieuTuong": "🕯️",
+   "url": "https://linhco.vn/tam-linh/sam-le/?nhung=1",
+   "moTa": "Danh sách đồ lễ từng lễ"
+  },
+  {
+   "id": "cung-sao",
+   "ten": "Cúng sao giải hạn",
+   "bieuTuong": "✨",
+   "url": "https://linhco.vn/tam-linh/cung-sao/?nhung=1",
+   "moTa": "Theo sao chiếu năm"
+  },
+  {
+   "id": "xin-xam",
+   "ten": "Xin xăm",
+   "bieuTuong": "🎋",
+   "url": "https://linhco.vn/tam-linh/xin-xam/?nhung=1",
+   "moTa": "Quan Âm 100 quẻ"
+  },
+  {
+   "id": "giai-mong",
+   "ten": "Giải mộng",
+   "bieuTuong": "💭",
+   "url": "https://linhco.vn/giai-mong/?nhung=1",
+   "moTa": "Con vật, người, thiên nhiên…"
+  }
+ ]
+}

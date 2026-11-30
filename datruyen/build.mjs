@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } fr
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { todayVN, videoId, validate, plan, arrange, shortDate, nextLabel, SITE, CATEGORY_DEFS, UNCLASSIFIED_CATEGORY, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel } from "./lib.mjs";
-import { esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml, asideHtml } from "./render.mjs";
+import { esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml, asideHtml, rowBoHtml, rowLeHtml, lcNavHtml, homNayHtml } from "./render.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -55,6 +55,22 @@ for (const t of data.tap) {
   tap.push(row);
 }
 const a = arrange({ tap, tong: data.tong }, today);
+
+// Tiện ích Linh Cơ + lịch hôm nay: đọc dữ liệu công khai của linhco.vn lúc dựng (trình duyệt sẽ đọc lại bản mới).
+// Lỗi mạng thì dùng danh sách dự phòng trong repo, không làm hỏng bản dựng.
+async function layJson(url) {
+  // Thử cục bộ: LC_THU=<thư mục có tien-ich.json, hom-nay.json>
+  if (process.env.LC_THU) { try { return JSON.parse(readFileSync(join(process.env.LC_THU, url.split("/").pop()), "utf8")); } catch { return null; } }
+  try {
+    const ac = new AbortController(); const to = setTimeout(() => ac.abort(), 8000);
+    try { const r = await fetch(url, { signal: ac.signal }); if (!r.ok) throw new Error("HTTP " + r.status); return await r.json(); }
+    finally { clearTimeout(to); }
+  } catch (e) { console.warn("Không đọc được " + url + " (" + e.message + "), dùng dự phòng."); return null; }
+}
+const LC = "https://linhco.vn/data/";
+const tienIch = (await layJson(LC + "tien-ich.json"))?.tienIch || JSON.parse(readFileSync(join(ROOT, "tien-ich-du-phong.json"), "utf8")).tienIch;
+const homNayDs = (await layJson(LC + "hom-nay.json"))?.danhSach || [];
+const hn = homNayDs.find((d) => d.ngay === today) || null;
 const kenh = data.kenh || "";
 
 const title = "Dạ Truyện – Truyện ma Việt Nam kể mỗi đêm";
@@ -89,14 +105,76 @@ aside{margin-top:28px;display:grid;gap:14px}
 .follow.big{flex:1;justify-content:center;padding:9px 12px}
 .lc:hover{border-color:var(--gold-dim)}
 .lc-go{display:inline-block;margin-top:8px;color:var(--gold);font-weight:600;font-size:.9rem}
+.bo-s{display:none}
+/* Hàng ngang truyện bộ / truyện lẻ */
+.row{margin:18px 0 4px}
+.row-h{display:flex;align-items:baseline;justify-content:space-between;margin-bottom:8px}
+.row-h h2{font:700 1.15rem var(--serif);color:var(--gold);margin:0}
+.row-h a{color:var(--soft);font-size:.88rem;text-decoration:none}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;scrollbar-width:thin}
+.strip .card{flex:0 0 128px;width:128px;scroll-snap-align:start}
+.strip .c-name{font-size:.82rem}
+.strip .card.sc{flex:0 0 300px;width:300px;display:flex;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:8px}
+.strip .card.sc .cov{flex:0 0 84px;width:84px;padding:6px}
+.strip .sc .c-badge{font-size:.62rem}
+.sc .c-name{margin:0}
+.sc .c-name b{display:block;font:700 1rem/1.3 var(--serif);color:#f2e6cc}
+.sc .c-name small{display:block;color:var(--muted);font-size:.8rem;margin-top:4px}
+.sc .c-name i{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:#b3261e;color:#fff4e0;font-style:normal;font-size:.8rem;font-weight:600}
+/* "Truyện đêm nay" gọn: ảnh nhỏ bên trái, chữ bên phải (mọi màn hình) */
+main .cap.has-v{flex-direction:row!important;align-items:center!important;gap:12px;margin:6px 0 2px}
+main .cap-v{flex:0 0 42%;max-width:240px;aspect-ratio:16/9;border-radius:10px}
+main .cap-pl{width:44px;height:44px}
+main .cap-t{font-size:1.15rem}
+main .cap-s{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:.9rem}
+main .cap-btn{margin-top:6px;padding:6px 14px;font-size:.9rem}
+@media (max-width:560px){main .cap-s{display:none}.cap-l{font-size:.72rem}}
+/* Tiện ích Linh Cơ */
+.lc-col{display:none}
+.lc-h{display:flex;flex-direction:column;gap:2px;margin-bottom:8px}
+.lc-h b{font:700 1rem var(--serif);color:var(--gold)}
+.lc-h span{color:var(--soft);font-size:.82rem}
+.lc-list{display:flex;flex-direction:column;gap:2px}
+.lc-i{display:flex;gap:10px;align-items:center;padding:7px 8px;border-radius:9px;text-decoration:none;color:var(--ink)}
+.lc-i:hover,.lc-i.on{background:#221c18}
+.lc-i.on{outline:1px solid var(--gold-dim)}
+.lc-ic{width:30px;height:30px;flex:none;border-radius:8px;background:#221c18;display:flex;align-items:center;justify-content:center;font-size:16px}
+.lc-tx{min-width:0}
+.lc-tx b{display:block;font-weight:600;font-size:.88rem;line-height:1.25}
+.lc-tx small{display:block;color:var(--muted);font-size:.74rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lc-more{display:block;margin-top:8px;font-size:.85rem;text-decoration:none}
+#v-lc{position:relative}
+.lc-bar{display:flex;align-items:center;gap:12px;padding:8px 0}
+.lc-bar a{text-decoration:none;font-size:.9rem}
+.lc-bar b{font:700 1.05rem var(--serif);color:#f2e6cc;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#lc-f{display:block;width:100%;height:calc(100vh - 140px);min-height:520px;border:1px solid var(--line);border-radius:12px;background:#fff}
+.hn ul{margin:2px 0 0;padding-left:1.1em;color:var(--ink);font-size:.88rem}
+.hn-d{font:700 1.05rem var(--serif);color:#f2e6cc}
+.hn-l{font-size:.88rem;margin-top:4px!important}
+.hn-l.tot{color:#8fd19e}.hn-l.xau{color:#e6a07a}
+.hn-k{color:var(--gold);font-size:.8rem;margin-top:8px!important;text-transform:uppercase;letter-spacing:.4px}
+/* Điện thoại: tiện ích Linh Cơ thành hàng ngang vuốt */
+@media (max-width:1499px){
+  .lc-col.m{display:block;margin:14px 0 0}
+  .lc-col.m .lc-list{flex-direction:row;overflow-x:auto;gap:8px;padding-bottom:6px}
+  .lc-col.m .lc-i{flex:0 0 auto;flex-direction:column;width:84px;text-align:center;gap:4px;padding:8px 4px;background:var(--panel);border:1px solid var(--line)}
+  .lc-col.m .lc-tx small{display:none}
+  .lc-col.m .lc-tx b{font-size:.74rem;font-weight:500}
+  .lc-col.m .lc-more{display:none}
+}
+@media (max-width:1099px){
+  #v-lc{position:fixed;inset:0;z-index:90;background:var(--bg);padding:0 10px 10px}
+  #lc-f{height:calc(100vh - 56px);min-height:0}
+}
 @media (min-width:1100px){
-  .wrap{max-width:1560px;padding:0 32px}
-  .layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
+  .wrap{max-width:1600px;padding:0 28px}
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}
   aside{margin-top:8px;position:sticky;top:16px}
-  main .cap.has-v{gap:28px}
-  main .cap-v{flex:0 0 52%;max-width:640px;aspect-ratio:16/9}
-  main .cap-t{font-size:2rem}
-  main .cap-s{font-size:1.05rem}
+  main .cap.has-v{gap:20px}
+  main .cap-v{flex-basis:240px}
+  main .cap-t{font-size:1.4rem}
+  main .cap-s{font-size:1rem}
+  .strip .card{flex-basis:132px;width:132px}
   main .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
   main .grid .card{width:auto}
   main .bo{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
@@ -105,7 +183,11 @@ aside{margin-top:28px;display:grid;gap:14px}
   main .bo .grid{margin:0}
   .bo-s{display:block!important;color:var(--soft);font-size:.92rem;margin:8px 0 0}
 }
-.bo-s{display:none}
+@media (min-width:1500px){
+  .layout{grid-template-columns:270px minmax(0,1fr) 320px}
+  .lc-col.m{display:none!important}
+  .lc-col{display:block;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;padding-right:4px;scrollbar-width:thin}
+}
 }
 header{border-bottom:1px solid var(--line);background:#120f0e}
 header .wrap{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:12px}
@@ -177,7 +259,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-betw
 `;
 
 // Mã chạy trong trình duyệt: chép nguyên các hàm dùng chung rồi tính lại theo ngày của người xem.
-const shared = [todayVN, videoId, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel, plan, arrange, shortDate, nextLabel, esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml, asideHtml]
+const shared = [todayVN, videoId, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel, plan, arrange, shortDate, nextLabel, esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml, asideHtml, rowBoHtml, rowLeHtml, lcNavHtml, homNayHtml]
   .map((f) => f.toString()).join("\n");
 const client = `
 var CATEGORY_DEFS=${JSON.stringify(CATEGORY_DEFS)};
@@ -186,6 +268,8 @@ ${shared}
 var DATA=${JSON.stringify({ tap, tong: data.tong }).replace(/</g, "\\u003c")};
 var KENH=${JSON.stringify(kenh)};
 var TIKTOK=${JSON.stringify(data.tiktok || "")};
+var TI=${JSON.stringify(tienIch).replace(/</g, "\\u003c")};
+var HN=${JSON.stringify(homNayDs).replace(/</g, "\\u003c")};
 (function(){
   var a=arrange(DATA);
   var $=function(id){return document.getElementById(id)};
@@ -196,8 +280,43 @@ var TIKTOK=${JSON.stringify(data.tiktok || "")};
     $("categories").innerHTML=categoriesHtml(a.categories);
     $("bo").innerHTML=seriesHtml(a.series);
     $("le").innerHTML=standaloneHtml(a.standalone,a.nextLe,a.nextLe?nextLabel(a.nextLe.ngay):"",a.featured?a.featured.so:null);
-    $("aside").innerHTML=asideHtml(a,function(d){return nextLabel(d)},KENH,TIKTOK);
+    $("rows").innerHTML=rowBoHtml(a.series)+rowLeHtml(a.standalone,a.nextLe,a.nextLe?nextLabel(a.nextLe.ngay):"",a.featured?a.featured.so:null);
+    renderLc();
   }
+  function hnNay(){var d=todayVN();for(var i=0;i<HN.length;i++)if(HN[i].ngay===d)return HN[i];return null}
+  function renderLc(){
+    var hn=hnNay();
+    $("aside").innerHTML=asideHtml(a,function(d){return nextLabel(d)},KENH,TIKTOK,hn);
+    var nav=lcNavHtml(TI,hn);$("lc-nav").innerHTML=nav;$("lc-nav-m").innerHTML=nav;
+    danhDau();
+  }
+  // Tiện ích Linh Cơ: bấm ở cột trái → mở trang Linh Cơ (chế độ nhúng) ở cột giữa. Địa chỉ #lc/<id>.
+  var NHUNG=false; // chỉ nhúng khi Linh Cơ đã bật chế độ nhúng (đọc được dữ liệu công khai của Linh Cơ)
+  function tim(id){for(var i=0;i<TI.length;i++)if(TI[i].id===id)return TI[i];return null}
+  function goc(u){return String(u||"").replace(/([?&])nhung=1&?/,"$1").replace(/[?&](#|$)/,"$1")}
+  function danhDau(){var m=/^#lc\\/(.+)$/.exec(location.hash),id=m&&m[1];var els=document.querySelectorAll("[data-lc]");for(var i=0;i<els.length;i++)els[i].classList.toggle("on",els[i].getAttribute("data-lc")===id)}
+  function moLc(id,them){
+    var t=tim(id);if(!t)return;
+    if(!NHUNG){window.open(goc(t.url),"_blank","noopener");return}
+    $("lc-ten").textContent=t.ten;$("lc-mo").href=goc(t.url);
+    var f=$("lc-f");if(f.getAttribute("src")!==t.url)f.setAttribute("src",t.url);
+    $("v-truyen").hidden=true;$("v-lc").hidden=false;
+    if(them&&location.hash!=="#lc/"+id)history.pushState(null,"","#lc/"+id);
+    danhDau();dem("dt:lc-"+id);
+    if(window.innerWidth>=1100)window.scrollTo(0,0);else document.body.style.overflow="hidden";
+  }
+  function veTruyen(){$("v-lc").hidden=true;$("v-truyen").hidden=false;document.body.style.overflow="";danhDau()}
+  function theoHash(){var m=/^#lc\\/(.+)$/.exec(location.hash);if(m&&NHUNG)moLc(m[1],false);else if(!$("v-lc").hidden)veTruyen()}
+  window.addEventListener("popstate",theoHash);
+  function docLc(){
+    if(!window.fetch)return;
+    var u="https://linhco.vn/data/";
+    Promise.all([fetch(u+"tien-ich.json").then(function(r){if(!r.ok)throw 0;return r.json()}),fetch(u+"hom-nay.json").then(function(r){return r.ok?r.json():null}).catch(function(){return null})])
+      .then(function(x){if(x[0]&&x[0].tienIch&&x[0].tienIch.length){TI=x[0].tienIch;NHUNG=true}if(x[1]&&x[1].danhSach)HN=x[1].danhSach;renderLc();theoHash()})
+      .catch(function(){});
+  }
+  // Mỗi phút: qua 0 giờ thì tự đổi ô lịch sang ngày mới.
+  var homTruoc=todayVN();setInterval(function(){var d=todayVN();if(d!==homTruoc){homTruoc=d;a=arrange(DATA);render()}},60000);
   // Đếm ngược tới 0 giờ (giờ Việt Nam) của ngày mở phần/tập kế tiếp.
   function demNguoc(){
     var el=$("dem-nguoc");if(!el)return;
@@ -227,10 +346,13 @@ var TIKTOK=${JSON.stringify(data.tiktok || "")};
     if(!sessionStorage.getItem("lc.phien")){sessionStorage.setItem("lc.phien","1");var rh="";try{rh=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
       dem("nguon:"+(!rh?"truc-tiep":/google\./.test(rh)?"google":/facebook|fb\./.test(rh)?"facebook":/tiktok/.test(rh)?"tiktok":/youtube|youtu\.be/.test(rh)?"youtube":/zalo/.test(rh)?"zalo":/linhco\.(id\.)?vn/.test(rh)?"linh-co":"trang-khac"))}
   }catch(e){}
-  render();demNguoc();
+  render();demNguoc();docLc();
   var h=/^#tap-(\\d+)$/.exec(location.hash), start=h&&find(Number(h[1]));
   if(start)openModal(start);
   document.addEventListener("click",function(e){
+    var lc=e.target.closest&&e.target.closest("[data-lc]");
+    if(lc){e.preventDefault();moLc(lc.getAttribute("data-lc"),true);return}
+    if(e.target.id==="lc-ve"){e.preventDefault();if(/^#lc\\//.test(location.hash))history.pushState(null,"",location.pathname);veTruyen();return}
     var el=e.target.closest&&e.target.closest("[data-play]");
     if(el){e.preventDefault();var t=find(Number(el.getAttribute("data-play")));if(t){dem("dt:xem-tap-"+t.so);openModal(t)}return}
     var f=e.target.closest&&e.target.closest(".follow");
@@ -273,14 +395,20 @@ const html = `<!doctype html>
 ${follow}
 </div></header>
 <main class="wrap layout">
+<nav id="lc-nav" class="lc-col" aria-label="Tiện ích Linh Cơ">${lcNavHtml(tienIch, hn)}</nav>
 <div class="content">
+<div id="v-truyen">
 <div id="cap">${featuredCaption(a.featured)}</div>
+<div id="rows">${rowBoHtml(a.series)}${rowLeHtml(a.standalone, a.nextLe, a.nextLe ? nextLabel(a.nextLe.ngay, today) : "", a.featured ? a.featured.so : null)}</div>
+<div id="lc-nav-m" class="lc-col m">${lcNavHtml(tienIch, hn)}</div>
 <div id="prog">${progressHtml(a.releasedCount, a.total)}</div>
 <div id="categories">${categoriesHtml(a.categories)}</div>
 <div id="bo">${seriesHtml(a.series)}</div>
 <div id="le">${standaloneHtml(a.standalone, a.nextLe, a.nextLe ? nextLabel(a.nextLe.ngay, today) : "", a.featured ? a.featured.so : null)}</div>
 </div>
-<aside id="aside">${asideHtml(a, (d) => nextLabel(d, today), kenh, data.tiktok || "")}</aside>
+<div id="v-lc" hidden><div class="lc-bar"><a href="#" id="lc-ve">← Về truyện</a><b id="lc-ten"></b><a id="lc-mo" href="https://linhco.vn/" rel="noopener" target="_blank">Mở linhco.vn ↗</a></div><iframe id="lc-f" title="Tiện ích Linh Cơ" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+</div>
+<aside id="aside">${asideHtml(a, (d) => nextLabel(d, today), kenh, data.tiktok || "", hn)}</aside>
 </main>
 <footer><div class="wrap">
 <span>Truyện hư cấu · Không dành cho trẻ em</span>
