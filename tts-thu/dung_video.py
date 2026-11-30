@@ -144,7 +144,7 @@ def dung(ten, W, H, doc):
     wm_fs = 44 if doc else 36
     if doc:  # tránh cột nút bên phải và vùng chữ dưới đáy của TikTok
         xs = ["60", "w-tw-60", "60", "(w-tw)/2"]
-        ys = ["250", "250", "1180", "430"]
+        ys = ["250", "250", "760", "430"]
     else:
         xs = ["40", "w-tw-40", "40", "w-tw-40"]
         ys = ["34", "34", "h-th-34", "h-th-34"]
