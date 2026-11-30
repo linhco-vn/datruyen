@@ -38,7 +38,7 @@ export function coverHtml(t, badge) {
 /** Một thẻ truyện trong lưới. */
 export function cardHtml(t, name, badge) {
   const href = "#tap-" + t.so;
-  return '<a class="card" href="' + esc(href) + '" data-play="' + t.so + '">' + coverHtml(t, badge) + '<span class="c-name">' + esc(name) + "</span></a>";
+  return '<a class="card' + (t.ngang ? " ng" : "") + '" href="' + esc(href) + '" data-play="' + t.so + '">' + coverHtml(t, badge) + '<span class="c-name">' + esc(name) + "</span></a>";
 }
 
 /** Thẻ khóa cho tập/phần sắp ra. */

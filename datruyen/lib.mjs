@@ -157,6 +157,7 @@ export function validate(data) {
     if (id && seenVideos.has(id)) errors.push(`${where}: video YouTube ${id} bị trùng record.`);
     if (id) seenVideos.add(id);
     if (t.video !== undefined && !/^(\/video\/[\w.-]+\.mp4|https:\/\/[^\s"'<>]+\.mp4)$/.test(String(t.video))) errors.push(`${where}: "video" phải là đường dẫn /video/<tên>.mp4 hoặc link https kết thúc bằng .mp4.`);
+    if (t.ngang !== undefined && typeof t.ngang !== "boolean") errors.push(`${where}: "ngang" phải là true/false (video khung ngang 16:9).`);
     if (t.tiktok !== undefined) warnings.push(`${where}: trang không còn dùng "tiktok", có thể xóa dòng này.`);
     if (t.bo !== undefined && (typeof t.bo !== "string" || !t.bo.trim())) errors.push(`${where}: "bo" phải là tên bộ (chữ), hoặc bỏ đi nếu là truyện lẻ.`);
     if (t.phan !== undefined && (!Number.isInteger(t.phan) || t.phan < 1)) errors.push(`${where}: "phan" phải là số thứ tự phần (1, 2, 3…).`);
