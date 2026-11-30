@@ -1,0 +1,100 @@
+# Kịch bản audio – Ngôi mộ hướng Bắc, Tập 3 (từ bản 3.1). Cú pháp: am-thanh/README.md
+[sfx:dao-dau-kinh-di|0.6|0-6|]
+[ke] Ngôi mộ hướng Bắc. Tập ba: Ông thầy bên kia sông.
+[z:1.2]
+[nen:gio-dem|0.07]
+[nen:de-keu-that|0.04]
+[ke] Tôi quay phắt lại, rọi đèn vào mặt người vừa nói. Là thầy Lực.
+(ngừng)
+
+[ke] Ông ta vẫn khoác cái áo đen dài, tay xách túi vải. Bị đèn soi thẳng mặt, ông ta không chớp mắt, chỉ mỉm cười.
+[vai:luc] Ta đã dặn, bảy đêm ta ra trấn mộ.
+[ke] Ông ta chỉ khoảng đất vừa xới.
+[vai:luc] Chỗ này ta vừa đặt bùa trấn mộ. Cháu đừng động vào, động vào là nhà gặp hạn. Về ngủ đi. Bố cháu đang đau, mẹ cháu cần người.
+
+[ke] Giọng ông ta ôn tồn như người lớn khuyên trẻ con. Tôi không cãi. Tôi dắt xe về. Đi một quãng, tôi ngoái lại. Ông ta vẫn đứng cạnh mộ, nhìn theo tôi. Tôi không thấy nén hương nào được thắp.
+[nen:het]
+
+[ke] Về đến nhà, mẹ ngồi chờ ở hiên.
+[vai:me|thi-tham] Ba giờ lại gõ. Mẹ gọi con không thấy.
+(ngừng)
+
+[ke] Sáng ngày thứ năm, tôi đến nhà cụ Tạo. Cụ đang quét lá ngoài ngõ. Tôi hỏi đêm bốc mộ cụ định nói gì. Cụ chống chổi, nhìn tôi.
+[vai:cu-tao] Hướng Bắc không có tội. Cái tội là nó nhìn ra cái ao.
+[ke] Cụ hạ giọng.
+[vai:cu-tao|thi-tham] Còn chuyện này. Trước hôm bốc mộ chừng mười ngày, tôi đi thăm đồng sớm, thấy thằng Lực với một thằng thợ ở mộ cũ của ông. Thằng thợ vác xà beng với hai can nhựa. Tôi tưởng người ta xem đất.
+[ke] Sao hôm ấy cụ không nói ạ?
+[vai:cu-tao] Nhà anh đã mời thầy. Ông già này xen vào, đúng thì chẳng ai cảm ơn, sai thì thành phá đám. Mà tôi cũng không chắc.
+[ke] Cụ thở dài.
+[vai:cu-tao] Giờ thì tôi hối.
+
+[ke] Tôi về, đầu cứ quay quanh hai can nhựa. Quan tài đọng nước mà vách huyệt khô. Mẹ mơ thấy ông ướt từ sau hôm thầy về xem mộ. Có thể đã có người đổ nước vào mộ ông, để có cớ bốc sớm. Có thể thôi. Cụ Tạo chỉ thấy hai cái can, không thấy ai đổ.
+
+[ke] Tôi hỏi bố hôm ngã xe thật ra bố đi đâu. Bố im rất lâu. Rồi bố mở ngăn kéo, đưa tôi tờ giấy hẹn của xã. Hôm ấy bố lên ký giấy cho chú Ba mảnh đất mặt đường. Chú Ba nói thầy Lực đã xem, đất ấy kỵ nhánh trưởng, ai giữ thì nhà có tang.
+[vai:bo] Bố không nói, vì bố biết con không tin mấy chuyện này.
+
+[ke] Ông đứng giữa đường đúng cái hôm bố đi ký. Tôi không biết có ma hay không. Nhưng tôi biết có người rất muốn bố tôi ký.
+(ngừng)
+
+[ke] Trưa, mẹ bảo tôi mang trả thím Ba cái nồi hấp mượn từ hôm cải táng. Chú không có nhà. Thím ngồi một mình trong bếp, mắt đỏ hoe. Thấy tôi, thím òa khóc.
+
+[ke] Thím kể sổ đỏ căn nhà đã cầm cho người ta, tiền lãi tính theo ngày, người đến đòi đêm nào cũng đập cổng. Rồi thím lấy trong hòm ra một tờ giấy vay, nhờ tôi xem giúp, vì thím đọc không hiểu.
+
+[ke] Số tiền lớn đến mức tôi phải đọc lại. Tài sản bảo đảm là căn nhà thím đang ngồi. Bên cho vay ghi: Trịnh Văn Lực. Cuối trang là một chữ ký, nét cuối hất ngược lên, cong như lưỡi câu.
+[sfx:vut-ma|0.25||]
+
+[ke] Thím cho tôi chụp lại. Lúc bấm máy, tôi thấy tay mình nặng trĩu. Tôi đang gom chứng cứ về chính người chú đã dạy tôi đi xe đạp.
+
+[ke] Về nhà, tôi lấy tờ biên nhận đêm bốc mộ, đặt cạnh tấm ảnh. Cùng một nét móc câu. Chữ ký giống nhau chưa phải là bằng chứng. Nhưng đủ để tôi sợ. Người cho chú tôi vay nặng lãi và người đặt mộ ông tôi, rất có thể là một.
+(ngừng)
+
+[nen:gio-dem|0.05]
+[ke] Chiều, tôi ra bến đò. Ông lái đò đã già, chèo bến này mấy chục năm. Ra đến giữa sông, đò bỗng chìm xuống phía đuôi, như có người vừa bước lên. Ông lái nhíu mày nhìn tôi:
+[vai:lai-do] Cậu đi một mình mà đò nặng như chở hai người.
+[ke] Sau lưng tôi, trên ván đò, có tiếng nước nhỏ giọt.
+[sfx:nuoc-nho-giot|0.5||]
+[ke] Tí tách. Tí tách. Tôi không dám quay lại cho đến khi đò cập bờ.
+[nen:het]
+
+[ke] Cụ Cử sống một mình trong căn nhà gỗ thấp giữa vườn cau già. Cụ gần chín mươi, mắt mờ đục, đã bỏ nghề hơn chục năm. Trên trụ cổng nhà cụ có một vệt ướt ngang tầm tay người, dù chiều ấy trời hanh khô. Dưới chân trụ, mấy dấu chân trần còn in trên nền gạch.
+
+[ke] Cụ ngồi trên phản, đang pha trà. Tôi chào. Cụ ngẩng lên, nghe giọng tôi thì khựng lại.
+[vai:cu-cu] Giọng cháu giống ông Thanh hồi hai mươi tuổi quá. Ngày xưa, ta với ông ấy cùng đi dân công.
+[ke] Cụ chỉ ra cổng.
+[vai:cu-cu] Mấy đêm nay, có người đứng đấy. Ướt sũng. Gõ vào trụ cổng ba tiếng rồi đứng chờ. Sáng ra, trụ cổng vẫn còn ướt. Ngày xưa ông Thanh gọi cửa nhà ta cũng gõ ba tiếng như thế. Ta biết có người khuất cần giúp. Nhưng người khuất không nói tên, ta già rồi, biết đi tìm nhà nào. Ta chờ người sống tìm đến.
+
+[ke] Ba tiếng gõ. Sáng nào ông cũng gõ ba tiếng vào cửa buồng tôi. Tôi ngồi xuống, kể hết cho cụ.
+
+[ke] Nghe đến cái tên Trịnh Văn Lực, cụ nhắm mắt lại.
+[vai:cu-cu] Ba mươi năm trước, nó là học trò ta. Có nhà ở làng Vân thuê nó yểm mộ nhà hàng xóm để tranh đất. Chưa đầy tháng sau, đứa con nhà kia chết đuối ngoài sông. Ta đào được cái gói nó chôn, rồi đuổi nó đi. Hồi ấy không ai tin chuyện bùa ngải, nên cũng chẳng ai đưa nó ra quan. Ta cũng im. Cái tội im lặng ấy, ta mang đến giờ.
+[ke] Cụ ngừng một lúc.
+[vai:cu-cu] Nghe nói mấy làng quanh đây có nhà mất đất vào tay một ông thầy trên tỉnh.
+
+[ke] Tôi hỏi cụ có tin là ông tôi đang cầu cứu không. Cụ bảo:
+[vai:cu-cu] Ta không biết. Ta chỉ biết người khuất mà muốn hại con cháu thì không đứng chờ ngoài cổng.
+
+[ke] Nếu ba hôm trước có ai nói với tôi những lời này, tôi sẽ cười. Bây giờ tôi chỉ ngồi im. Không phải vì tôi đã tin. Mà vì tôi không còn cách nào khác để giải thích bốn mươi giây đứng sau cánh cửa.
+
+[ke] Tôi hỏi phải làm gì để chặn lại.
+[vai:cu-cu] Đây là cái ta học, cái ta thấy, đúng sai ta không dám chắc. Nó đóng đinh ở chân mộ để giữ ông cháu lại. Còn mặt mộ nhìn ra ao thì thành một con đường. Đêm nào đến khoảng ba giờ sáng, cái lạnh dưới ao cũng theo đường ấy mà lên. Thằng Lực ra gọi là để dắt cái lạnh ấy đến đúng người mà nó nhắm. Đủ bảy đêm thì đường thông hẳn, không gỡ được nữa. Muốn gỡ thì phải rút cái đinh trước ba giờ của một đêm nào đó. Nhưng người đã ưng cho nó làm, phải tự tay rút. Người khác rút, đinh gãy trong đất, coi như đóng thêm.
+[ke] Nếu nó làm không thành thì sao ạ?
+[vai:cu-cu] Bùa yểm như hòn đá ném lên trời. Không rơi trúng ai thì rơi vào đầu kẻ ném.
+[ke] Cụ nhìn tôi bằng đôi mắt đục.
+[vai:cu-cu] Từ giờ, đêm đêm đừng để ai trong nhà ngủ một mình. Đừng lại gần chỗ có nước.
+(ngừng)
+
+[nen:cu-meo|0.08]
+[ke] Lúc tôi về đến làng thì trời đã nhá nhem. Trước cổng nhà chú Ba có cái xe biển tỉnh. Hai gã xăm trổ ngồi hút thuốc bên ngoài. Tôi vòng ra sau vườn, nép vào bụi chuối cạnh cửa sổ.
+
+[ke] Trong nhà, chú Ba đẩy một phong bì dày sang phía thầy Lực. Thầy cầm lấy, không đếm.
+[vai:chu-ba] Thầy bảo chỉ làm cho anh tôi sợ mà nhường đất. Sao anh ấy gãy tay? Sao đêm nào cổng nhà tôi cũng có người gõ?
+[vai:luc] Anh đã ưng thì phải chịu.
+[ke] Thầy Lực gõ ngón tay lên mặt bàn.
+[vai:luc] Anh nhớ tờ cam kết. Đất về tên anh hôm nào, sang cho tôi hôm ấy, trừ nợ. Đêm nay là đêm thứ năm. Còn hai đêm nữa là đủ. Qua đêm thứ bảy...
+[nen:het]
+[z:0.8]
+[ke] Ông ta dừng lại, rồi quay đầu, nhìn thẳng ra cửa sổ. Nhìn thẳng vào chỗ tôi đang nấp.
+[sfx:tim-dap-that|0.35||]
+(ngừng)
+[vai:luc|thi-tham] ...nhà anh trưởng sẽ có tang.
+[z:2.5]
