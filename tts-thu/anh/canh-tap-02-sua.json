@@ -1,0 +1,20 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "01-cua-dem",
+   "doan": "Cộc. Cộc. Cộc.",
+   "prompt": "inside a dark traditional Vietnamese village house at night, an old closed wooden double door with a horizontal wooden latch bar, thin cold blue light leaking through the gaps between the planks, plain walls, deep shadows, tense silence"
+  },
+  {
+   "ma": "02-dau-chan-nuoc",
+   "doan": "Trên bậc thềm có một vệt nước",
+   "prompt": "top-down view of an old flat stone doorstep at night with one flat wet mark in the shape of a bare human footprint, just a damp stain on dry stone, a flashlight circle of light, the rest dark"
+  },
+  {
+   "ma": "03-cho-gam-chan",
+   "doan": "Con chó vàng nằm co dưới gầm chạn",
+   "prompt": "a frightened yellow village dog curled up and hiding under an old plain wooden cupboard on a dirt floor at night, ears flat, dim light, rural Vietnamese kitchen, nothing else in the frame"
+  }
+ ]
+}
