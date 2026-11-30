@@ -1,6 +1,6 @@
 // YouTube Data API v3: đồng bộ playlist theo ID, không suy đoán thể loại từ tiêu đề.
 // Module này chỉ được gọi từ GitHub Actions; không được đưa khóa API vào HTML/browser.
-import { CATEGORY_DEFS, videoId, parseTitle, summaryFrom, todayVN } from "./lib.mjs";
+import { CATEGORY_DEFS, videoId, parseTitle, summaryFrom, todayVN, foldTitle } from "./lib.mjs";
 
 export const PLAYLIST_ID_RE = /^[A-Za-z0-9_-]{10,}$/;
 export const DEFAULT_MAX_PLAYLIST_PAGES = 20;
@@ -220,6 +220,10 @@ export async function syncWithYouTube({ data, config, key, fetchImpl, now = new 
     const categories = [...(memberships.get(id) || new Set())];
     let row = byVideo.get(id);
     if (!row) {
+      // Tập đã đăng web trước (chưa có YouTube) mà trùng tên: gắn video vào đúng tập đó, không tạo tập mới.
+      const key = foldTitle(parseTitle(video.snippet?.title || "").ten || "");
+      const cu = key && tap.find((t) => !videoId(t.youtube) && foldTitle(t.ten) && (foldTitle(t.ten) === key || key.startsWith(foldTitle(t.ten) + " ")));
+      if (cu) { cu.youtube = id; cu.youtubeManaged = true; cu.youtubeMeta = copyMeta(video); cu.theloaiTuDong = categories; byVideo.set(id, cu); continue; }
       row = rowForVideo(video, categories, data, nextSo++, now);
       if (!row) continue;
       tap.push(row); byVideo.set(id, row);
