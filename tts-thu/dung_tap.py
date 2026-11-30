@@ -34,7 +34,7 @@ tts = Vieneu()
 def ff(a, af):
     i, o = f"{OUT}/_i.wav", f"{OUT}/_o.wav"
     sf.write(i, a, SR)
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", i, "-af", af, "-ar", str(SR), "-ac", "1", o], check=True)
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", i, "-af", af, "-ar", str(SR), "-ac", "1", o], check=True)
     return sf.read(o, dtype="float32")[0]
 
 
@@ -147,7 +147,7 @@ for s, e, g, name in beds.values():
     bed[a0:a1] += seg
 
 sf.write(f"{OUT}/_mix.wav", voice + bed, SR)
-subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{OUT}/_mix.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", f"{OUT}/_mix.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
                 "-ar", "48000", "-ac", "1", "-b:a", "160k", f"{OUT}/{ten}.mp3"], check=True)
 
 

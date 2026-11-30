@@ -39,7 +39,7 @@ jobs:
         run: |
           # Mỗi dòng: <kịch bản> <phân vai>. Dòng bắt đầu bằng # bỏ qua. Đọc lần lượt từng tập.
           grep -v '^#' tts-thu/chay-tts.txt | while read -r KB PV; do
-            [ -n "$KB" ] && python tts-thu/dung_tap.py "$KB" "$PV"
+            [ -n "$KB" ] && python tts-thu/dung_tap.py "$KB" "$PV" < /dev/null
           done
       - name: Xóa bản giải mã
         if: always()

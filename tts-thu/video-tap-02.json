@@ -29,126 +29,144 @@
    "doan": "Cộc. Cộc. Cộc.",
    "anh_ngang": "out-anh-sua/13-cua-a-ngang.jpg",
    "anh_doc": "out-anh-sua/13-cua-a-doc.jpg",
-   "luc": 0
+   "luc": 0.0,
+   "tim": null
   },
   {
    "anh": "03-cho-gam-chan",
    "doan": "Con chó vàng",
    "anh_ngang": "out-anh-tap-02/03-cho-gam-chan-ngang.jpg",
    "anh_doc": "out-anh-tap-02/03-cho-gam-chan-doc.jpg",
-   "luc": 40
+   "luc": 40.4,
+   "tim": "nằm co dưới gầm chạn"
   },
   {
    "anh": "04-chen-tra",
    "doan": "Chén trà",
    "anh_ngang": "out-anh-tap-02/04-chen-tra-ngang.jpg",
    "anh_doc": "out-anh-tap-02/04-chen-tra-doc.jpg",
-   "luc": 58
+   "luc": 58.12,
+   "tim": "sóng sánh"
   },
   {
    "anh": "05-xe-duoi-muong",
    "doan": "Xe xuống mương",
    "anh_ngang": "out-anh-tap-02/05-xe-duoi-muong-ngang.jpg",
    "anh_doc": "out-anh-tap-02/05-xe-duoi-muong-doc.jpg",
-   "luc": 64
+   "luc": 64.88,
+   "tim": "xuống mương"
   },
   {
    "anh": "06-mam-com",
    "doan": "Mâm cơm",
    "anh_ngang": "out-anh-tap-02/06-mam-com-ngang.jpg",
    "anh_doc": "out-anh-tap-02/06-mam-com-doc.jpg",
-   "luc": 79
+   "luc": 79.07,
+   "tim": "mâm cơm"
   },
   {
    "anh": "07-ghe-chan-cua",
    "doan": "Kê ghế",
    "anh_ngang": "out-anh-tap-02/07-ghe-chan-cua-ngang.jpg",
    "anh_doc": "out-anh-tap-02/07-ghe-chan-cua-doc.jpg",
-   "luc": 101
+   "luc": 101.8,
+   "tim": "kê thêm cái ghế"
   },
   {
    "anh": "08-tro-bac-them",
    "doan": "Rắc tro",
    "anh_ngang": "out-anh-tap-02/08-tro-bac-them-ngang.jpg",
    "anh_doc": "out-anh-tap-02/08-tro-bac-them-doc.jpg",
-   "luc": 149
+   "luc": 149.92,
+   "tim": "rắc một lớp"
   },
   {
    "anh": "03-cho-gam-chan",
    "doan": "Chó rên",
    "anh_ngang": "out-anh-tap-02/03-cho-gam-chan-ngang.jpg",
    "anh_doc": "out-anh-tap-02/03-cho-gam-chan-doc.jpg",
-   "luc": 194
+   "luc": 194.84,
+   "tim": "bắt đầu rên"
   },
   {
    "anh": "13-cua-a",
    "doan": "Ba giờ, gõ cửa",
    "anh_ngang": "out-anh-sua/13-cua-a-ngang.jpg",
    "anh_doc": "out-anh-sua/13-cua-a-doc.jpg",
-   "luc": 206
+   "luc": 200.27,
+   "tim": "^Ba giờ\\.$"
   },
   {
    "anh": "09-dau-chan-tro",
    "doan": "Dấu chân trên tro",
    "anh_ngang": "out-anh-tap-02/09-dau-chan-tro-ngang.jpg",
    "anh_doc": "out-anh-tap-02/09-dau-chan-tro-doc.jpg",
-   "luc": 222
+   "luc": 222.74,
+   "tim": "có đúng một dấu chân"
   },
   {
    "anh": "08-tro-bac-them",
    "doan": "Đoạn phim",
    "anh_ngang": "out-anh-tap-02/08-tro-bac-them-ngang.jpg",
    "anh_doc": "out-anh-tap-02/08-tro-bac-them-doc.jpg",
-   "luc": 277
+   "luc": 277.5,
+   "tim": "mở đoạn phim"
   },
   {
    "anh": "10-bat-huong-nut",
    "doan": "Bát hương nứt",
    "anh_ngang": "out-anh-tap-02/10-bat-huong-nut-ngang.jpg",
    "anh_doc": "out-anh-tap-02/10-bat-huong-nut-doc.jpg",
-   "luc": 321
+   "luc": 321.91,
+   "tim": "nứt một đường"
   },
   {
    "anh": "11-ba-lai",
    "doan": "Bà Lài",
    "anh_ngang": "out-anh-tap-02/11-ba-lai-ngang.jpg",
    "anh_doc": "out-anh-tap-02/11-ba-lai-doc.jpg",
-   "luc": 356
+   "luc": 356.42,
+   "tim": "nước vối"
   },
   {
    "anh": "12-ao-dia",
    "doan": "Ao đìa",
    "anh_ngang": "out-anh-tap-02/12-ao-dia-ngang.jpg",
    "anh_doc": "out-anh-tap-02/12-ao-dia-doc.jpg",
-   "luc": 363
+   "luc": 363.76,
+   "tim": "ao đìa"
   },
   {
    "anh": "13-giac-mo",
    "doan": "Giấc mơ",
    "anh_ngang": "out-anh-tap-02/13-giac-mo-ngang.jpg",
    "anh_doc": "out-anh-tap-02/13-giac-mo-doc.jpg",
-   "luc": 440
+   "luc": 440.12,
+   "tim": "ngập nước đen"
   },
   {
    "anh": "14-xe-dong-dem",
    "doan": "Ra đồng",
    "anh_ngang": "out-anh-tap-02/14-xe-dong-dem-ngang.jpg",
    "anh_doc": "out-anh-tap-02/14-xe-dong-dem-doc.jpg",
-   "luc": 478
+   "luc": 478.86,
+   "tim": "quầng đèn xe"
   },
   {
    "anh": "15-dat-xoi",
    "doan": "Đất xới",
    "anh_ngang": "out-anh-tap-02/15-dat-xoi-ngang.jpg",
    "anh_doc": "out-anh-tap-02/15-dat-xoi-doc.jpg",
-   "luc": 508
+   "luc": 508.83,
+   "tim": "xới lên"
   },
   {
    "anh": "16-bong-sau-lung",
    "doan": "Sau lưng",
    "anh_ngang": "out-anh-tap-02/16-bong-sau-lung-ngang.jpg",
    "anh_doc": "out-anh-tap-02/16-bong-sau-lung-doc.jpg",
-   "luc": 527
+   "luc": 527.48,
+   "tim": "sau lưng tôi, có tiếng"
   }
  ]
 }

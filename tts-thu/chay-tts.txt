@@ -1,4 +1,4 @@
-# 30/11: đọc lại cả 3 tập bằng tiếng động thật + rút khoảng lặng dài
+# 30/11: đọc lại cả 3 tập bằng tiếng động thật + rút khoảng lặng dài (lần 2)
 tts-thu/kich-ban/ngoi-mo-huong-bac-tap-01.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
 tts-thu/kich-ban/ngoi-mo-huong-bac-tap-02.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
 tts-thu/kich-ban/ngoi-mo-huong-bac-tap-03.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json

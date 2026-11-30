@@ -29,98 +29,112 @@
    "doan": "Hồi nhỏ, sáng nào ông nội cũng gõ ba tiếng vào cửa buồng",
    "anh_ngang": "out-anh/01-go-cua-buong-ngang.jpg",
    "anh_doc": "out-anh/01-go-cua-buong-doc.jpg",
-   "luc": 0
-  },
-  {
-   "anh": "02-ao-bong",
-   "doan": "Ông ủ hai bàn chân tôi vào vạt áo bông",
-   "anh_ngang": "out-anh/02-ao-bong-ngang.jpg",
-   "anh_doc": "out-anh/02-ao-bong-doc.jpg",
-   "luc": 58
+   "luc": 0.0,
+   "tim": null
   },
   {
    "anh": "03-lang-ven-song",
    "doan": "Quê tôi ở một làng ven sông Đáy",
    "anh_ngang": "out-anh/03-lang-ven-song-ngang.jpg",
    "anh_doc": "out-anh/03-lang-ven-song-doc.jpg",
-   "luc": 32
+   "luc": 32.74,
+   "tim": "sông Đáy"
+  },
+  {
+   "anh": "02-ao-bong",
+   "doan": "Ông ủ hai bàn chân tôi vào vạt áo bông",
+   "anh_ngang": "out-anh/02-ao-bong-ngang.jpg",
+   "anh_doc": "out-anh/02-ao-bong-doc.jpg",
+   "luc": 58.02,
+   "tim": "áo bông"
   },
   {
    "anh": "04-me-hien-a",
    "doan": "Mẹ ngồi bóc tỏi ngoài hiên",
    "anh_ngang": "out-anh-sua/04-me-hien-a-ngang.jpg",
    "anh_doc": "out-anh-sua/04-me-hien-a-doc.jpg",
-   "luc": 110
+   "luc": 110.98,
+   "tim": "bóc tỏi"
   },
   {
    "anh": "05-nghia-dia-a",
    "doan": "Mười một giờ đêm, cả nhà ra nghĩa địa",
    "anh_ngang": "out-anh-sua/05-nghia-dia-a-ngang.jpg",
    "anh_doc": "out-anh-sua/05-nghia-dia-a-doc.jpg",
-   "luc": 150
+   "luc": 150.67,
+   "tim": "Mười một giờ đêm"
   },
   {
    "anh": "06-la-ban-a",
    "doan": "Thầy Lực tay cầm la bàn gỗ đã bóng lên",
    "anh_ngang": "out-anh-sua/06-la-ban-a-ngang.jpg",
    "anh_doc": "out-anh-sua/06-la-ban-a-doc.jpg",
-   "luc": 167
+   "luc": 167.99,
+   "tim": "la bàn gỗ cũ"
   },
   {
    "anh": "07-cuoc-dat",
    "doan": "Tiếng cuốc bổ xuống lớp đất cuối",
    "anh_ngang": "out-anh/07-cuoc-dat-ngang.jpg",
    "anh_doc": "out-anh/07-cuoc-dat-doc.jpg",
-   "luc": 212
+   "luc": 212.8,
+   "tim": "Tiếng cuốc bổ"
   },
   {
    "anh": "08-quan-tai-c",
    "doan": "Lòng quan tài đọng một lớp nước đen",
    "anh_ngang": "out-anh-sua/08-quan-tai-c-ngang.jpg",
    "anh_doc": "out-anh-sua/08-quan-tai-c-doc.jpg",
-   "luc": 237
+   "luc": 237.03,
+   "tim": "lòng quan tài đọng"
   },
   {
    "anh": "09-den-tat",
    "doan": "Ngọn đèn dầu bỗng tắt phụt",
    "anh_ngang": "out-anh/09-den-tat-ngang.jpg",
    "anh_doc": "out-anh/09-den-tat-doc.jpg",
-   "luc": 256
+   "luc": 256.55,
+   "tim": "tắt phụt"
   },
   {
    "anh": "10-tieu-sanh",
    "doan": "Cái tiểu sành",
    "anh_ngang": "out-anh/10-tieu-sanh-ngang.jpg",
    "anh_doc": "out-anh/10-tieu-sanh-doc.jpg",
-   "luc": 305
-  },
-  {
-   "anh": "11-bong-ong-c",
-   "doan": "Cạnh mộ có một bóng người gầy, lưng hơi còng",
-   "anh_ngang": "out-anh-sua/11-bong-ong-c-ngang.jpg",
-   "anh_doc": "out-anh-sua/11-bong-ong-c-doc.jpg",
-   "luc": 409
-  },
-  {
-   "anh": "12-duong-ve",
-   "doan": "Ngọn đèn dầu cứ ngả về phía sau",
-   "anh_ngang": "out-anh/12-duong-ve-ngang.jpg",
-   "anh_doc": "out-anh/12-duong-ve-doc.jpg",
-   "luc": 463
-  },
-  {
-   "anh": "13-cua-a",
-   "doan": "Gần ba giờ sáng, có người gõ cửa",
-   "anh_ngang": "out-anh-sua/13-cua-a-ngang.jpg",
-   "anh_doc": "out-anh-sua/13-cua-a-doc.jpg",
-   "luc": 482
+   "luc": 305.8,
+   "tim": "nhặt cốt"
   },
   {
    "anh": "06-la-ban-a",
    "doan": "Thầy Lực đặt la bàn lên mộ mới",
    "anh_ngang": "out-anh-sua/06-la-ban-a-ngang.jpg",
    "anh_doc": "out-anh-sua/06-la-ban-a-doc.jpg",
-   "luc": 350
+   "luc": 350.19,
+   "tim": "đặt la bàn lên"
+  },
+  {
+   "anh": "11-bong-ong-c",
+   "doan": "Cạnh mộ có một bóng người gầy, lưng hơi còng",
+   "anh_ngang": "out-anh-sua/11-bong-ong-c-ngang.jpg",
+   "anh_doc": "out-anh-sua/11-bong-ong-c-doc.jpg",
+   "luc": 409.01,
+   "tim": "bóng người gầy"
+  },
+  {
+   "anh": "12-duong-ve",
+   "doan": "Ngọn đèn dầu cứ ngả về phía sau",
+   "anh_ngang": "out-anh/12-duong-ve-ngang.jpg",
+   "anh_doc": "out-anh/12-duong-ve-doc.jpg",
+   "luc": 463.03,
+   "tim": "ngả về phía sau, như có ai"
+  },
+  {
+   "anh": "13-cua-a",
+   "doan": "Gần ba giờ sáng, có người gõ cửa",
+   "anh_ngang": "out-anh-sua/13-cua-a-ngang.jpg",
+   "anh_doc": "out-anh-sua/13-cua-a-doc.jpg",
+   "luc": 482.73,
+   "tim": "có người gõ cửa"
   }
  ]
 }
