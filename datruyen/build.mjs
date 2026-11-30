@@ -90,13 +90,22 @@ aside{margin-top:28px;display:grid;gap:14px}
 .lc:hover{border-color:var(--gold-dim)}
 .lc-go{display:inline-block;margin-top:8px;color:var(--gold);font-weight:600;font-size:.9rem}
 @media (min-width:1100px){
-  .wrap{max-width:1240px}
-  .layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}
+  .wrap{max-width:1560px;padding:0 32px}
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:40px;align-items:start}
   aside{margin-top:8px;position:sticky;top:16px}
-  .cap-v{max-width:440px}
-  .cap-t{font-size:1.8rem}
-  main .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr))}
+  main .cap.has-v{gap:28px}
+  main .cap-v{flex:0 0 52%;max-width:640px;aspect-ratio:16/9}
+  main .cap-t{font-size:2rem}
+  main .cap-s{font-size:1.05rem}
+  main .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
   main .grid .card{width:auto}
+  main .bo{display:grid;grid-template-columns:260px minmax(0,1fr);gap:24px;align-items:start;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
+  main .bo-h{flex-direction:column;gap:4px}
+  main .bo-h h3{font-size:1.3rem}
+  main .bo .grid{margin:0}
+  .bo-s{display:block!important;color:var(--soft);font-size:.92rem;margin:8px 0 0}
+}
+.bo-s{display:none}
 }
 header{border-bottom:1px solid var(--line);background:#120f0e}
 header .wrap{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:12px}

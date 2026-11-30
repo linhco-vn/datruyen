@@ -63,7 +63,9 @@ export function seriesHtml(series) {
   if (!series.length) return "";
   let h = '<h2 class="sec">Truyện bộ</h2>';
   for (const s of series) {
-    h += '<div class="bo"><div class="bo-h"><h3>' + esc(s.bo) + "</h3><span>" + s.parts.length + ' phần</span></div><div class="grid">';
+    const first = s.parts[0];
+    h += '<div class="bo"><div><div class="bo-h"><h3>' + esc(s.bo) + "</h3><span>" + s.parts.length + " phần đã ra" + (s.next ? " · còn tiếp" : "") + "</span></div>" +
+      (first && first.tomtat ? '<p class="bo-s">' + esc(first.tomtat) + "</p>" : "") + '</div><div class="grid">';
     for (const t of s.parts) h += cardHtml(t, "Phần " + (t.phan ?? t.so), t.so === s.newest.so ? "Mới" : "");
     if (s.next) h += lockCardHtml("Phần sau", s.next.phan ? "Phần " + s.next.phan : "Sắp ra");
     h += "</div></div>";
