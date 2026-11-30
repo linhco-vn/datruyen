@@ -1,0 +1,85 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "01-cua-dem",
+   "doan": "Cộc. Cộc. Cộc.",
+   "prompt": "inside a traditional Vietnamese village house at 3am, an old closed wooden double door with a wooden latch bar, faint cold blue light through the gaps, a mobile phone screen glowing dimly on a straw mat nearby, deep shadows, tense"
+  },
+  {
+   "ma": "02-dau-chan-nuoc",
+   "doan": "Trên bậc thềm có một vệt nước",
+   "prompt": "close-up at night of a single wet bare human footprint on a dry old stone doorstep of a village house, lit by a flashlight beam, the yard behind is empty and dark, no rain, eerie"
+  },
+  {
+   "ma": "03-cho-gam-chan",
+   "doan": "Con chó vàng nằm co dưới gầm chạn",
+   "prompt": "a frightened yellow Vietnamese village dog curled up and hiding under an old wooden kitchen cupboard at night, ears flat, eyes reflecting faint light, dim rural kitchen"
+  },
+  {
+   "ma": "04-chen-tra",
+   "doan": "Chén trà trong tay bố cứ sóng sánh",
+   "prompt": "close-up of an older man's rough hand holding a small cup of green tea that is trembling and spilling slightly, a clay teapot on a wooden tray, grey cold morning light, rural Vietnamese house"
+  },
+  {
+   "ma": "05-xe-duoi-muong",
+   "doan": "Bố lạc tay lái, lao cả xe xuống mương",
+   "prompt": "an old motorbike lying on its side in a muddy irrigation ditch beside a straight empty country road between rice fields, grey winter afternoon, nobody around, quiet and unsettling"
+  },
+  {
+   "ma": "06-mam-com",
+   "doan": "Cả nhà ngồi quanh mâm cơm",
+   "prompt": "a simple Vietnamese family dinner tray on a bamboo mat on the floor at night, bowls of rice and vegetables, a dim yellow bulb, a man's arm in a white plaster cast resting beside the tray, faces not visible, heavy silence"
+  },
+  {
+   "ma": "07-ghe-chan-cua",
+   "doan": "Kê thêm cái ghế vào cánh cửa",
+   "prompt": "an old wooden chair pushed against the inside of a closed wooden front door at night with the latch bar fastened, seen from inside a dark village house, a thin line of moonlight under the door"
+  },
+  {
+   "ma": "08-tro-bac-them",
+   "doan": "Rắc tro bếp phủ kín ba bậc thềm",
+   "prompt": "three old stone steps in front of a village house at night, completely covered by a thin even layer of pale grey kitchen ash, a phone on a windowsill recording with a tiny red light, still and cold"
+  },
+  {
+   "ma": "09-dau-chan-tro",
+   "doan": "Một dấu chân trần, ướt, lún xuống tro",
+   "prompt": "top-down close-up of one single wet bare footprint pressed into a smooth layer of grey ash on a stone step, toes pointing towards the doorway, no other prints anywhere, flashlight light, chilling"
+  },
+  {
+   "ma": "10-bat-huong-nut",
+   "doan": "Bát hương nứt, mẹ quấn băng dính",
+   "prompt": "an old ceramic incense bowl on a wooden family altar with a long crack from the rim to the bottom, wrapped around with a strip of tape, incense sticks smoking, dim morning light, solemn"
+  },
+  {
+   "ma": "11-ba-lai",
+   "doan": "Bà Lài rót chén nước vối",
+   "prompt": "a very old Vietnamese woman with a deeply bent back, seen from behind, pouring brown herbal tea from a kettle into small cups on a low wooden table in a simple village house at noon, soft light"
+  },
+  {
+   "ma": "12-ao-dia",
+   "doan": "Phía Bắc cái gò là ao đìa",
+   "prompt": "a still dark village pond surrounded by tall reeds and a few bare trees, grey water like a mirror, a small grassy grave mound on a low hill at the edge, misty cold afternoon, ominous"
+  },
+  {
+   "ma": "13-giac-mo",
+   "doan": "Cánh đồng ngập nước đen",
+   "prompt": "a dreamlike flooded field of black still water up to the knees at night, a thin old man standing a few steps away seen from behind with wet clothes, his head bowed, pale fog, surreal and sad"
+  },
+  {
+   "ma": "14-xe-dong-dem",
+   "doan": "Quầng đèn xe lắc lư trên bờ ruộng",
+   "prompt": "a lone motorbike headlight on a narrow dirt dyke between dark harvested rice fields at 3am, stubble on both sides, fog, the beam lighting only a few meters, the rest pitch black"
+  },
+  {
+   "ma": "15-dat-xoi",
+   "doan": "Khoảng đất vừa bị xới, vết đầu gối và ngón tay cào",
+   "prompt": "close-up at night of freshly dug and refilled patch of soil at the foot of an earth grave mound, knee-shaped dents and finger scratch marks in damp earth, lit by a flashlight, dew, ominous"
+  },
+  {
+   "ma": "16-bong-sau-lung",
+   "doan": "Có tiếng người cất lên sau lưng",
+   "prompt": "night scene on a grave hill in fog, a flashlight beam pointing at the ground, behind it the dark tall silhouette of a man in a long black coat standing very close, face hidden in shadow, suspense"
+  }
+ ]
+}

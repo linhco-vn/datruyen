@@ -1,0 +1,115 @@
+# Kịch bản audio – Ngôi mộ hướng Bắc, Tập 2 (từ bản 3.1). Cú pháp: am-thanh/README.md
+[sfx:dao-dau-kinh-di|0.6|0-6|]
+[ke] Ngôi mộ hướng Bắc. Tập hai: Ba tiếng gõ cửa.
+[z:1.2]
+[sfx:go-cua-that|0.7||]
+[ke] Cộc. Cộc. Cộc. Ba tiếng, đều đặn, không nhanh không chậm.
+(ngừng)
+
+[nen:gio-dem|0.06]
+[ke] Tôi nằm ở gian ngoài, sát cửa chính. Tôi bật màn hình điện thoại lên xem: ba giờ. Tôi nín thở. Một lúc sau, lại ba tiếng nữa.
+[sfx:go-cua-that|0.6||]
+
+[ke] Tôi cầm đèn pin, rút then, mở cửa. Ngoài sân trống trơn. Con chó vàng, ngày thường có con mèo đi qua cũng sủa, giờ nằm co dưới gầm chạn, rên ư ử. Trên bậc thềm có một vệt nước hình bàn chân trần.
+[z:0.8]
+[ke] Đêm ấy trời không mưa.
+
+[ke] Sáng ra tôi kể với bố. Bố gắt:
+[vai:bo] Trẻ con trong làng nghịch.
+[ke] Nhưng chén trà trong tay bố cứ sóng sánh.
+[nen:het]
+(ngừng)
+
+[ke] Chiều hôm ấy bố bảo đi chợ huyện. Gần bốn giờ, có người chạy vào báo bố lạc tay lái, lao cả xe xuống mương. Đoạn đường ấy bố đi ba mươi năm, thẳng tắp, lúc ấy chẳng có xe nào khác. Bố gãy tay trái, mặt sưng vù. Tối, lúc cả nhà ngồi quanh mâm cơm, bố nói nhỏ:
+[vai:bo|thi-tham] Bố thấy ông đứng giữa đường. Người ướt sũng.
+
+[ke] Lúc chú Ba sang thăm, mẹ kể lại chuyện ấy. Chú cười, tiếng cười khan:
+[vai:chu-ba] Anh choáng thôi. Ông về thì về phù hộ, ai lại đi hại con.
+[ke] Rồi chú bảo có việc trên tỉnh, đứng dậy đi luôn.
+(ngừng)
+
+[nen:gio-dem|0.07]
+[ke] Đêm thứ hai, tôi cài then thật chặt, kê thêm cái ghế vào cánh cửa. Đúng ba giờ, ba tiếng gõ lại vang lên.
+[sfx:go-cua-that|0.6||]
+[ke] Tôi không mở. Tôi nằm im, nghe tim mình đập, cho đến khi gà gáy.
+[sfx:tim-dap-that|0.3||]
+[nen:het]
+
+[ke] Sáng ra, then cửa đã bị rút. Cái ghế bị đẩy lùi vào trong nhà một gang tay. Bố thề là bố không dậy.
+
+[ke] Tôi không tin ma. Nhưng tôi tin có chuyện gì đó đang xảy ra trong nhà mình. Và tôi muốn biết đó là chuyện gì.
+(ngừng)
+
+[nen:gio-dem|0.06]
+[ke] Đêm thứ ba, tôi chuẩn bị. Tôi đặt điện thoại trên bậu cửa sổ, bật quay, khung hình bắt được cả hiên và bậc thềm trên cùng. Tôi xúc tro bếp, rắc một lớp mỏng phủ kín cả ba bậc thềm. Ai bước lên, dù đi giày hay chân không, cũng phải để lại dấu. Rồi tôi ngồi trong bóng tối, lưng tựa vào cánh cửa.
+
+[ke] Hai giờ. Hai giờ ba mươi. Ngoài làng có tiếng chó sủa xa xa, rồi tắt dần, từng con một, như có ai đi qua đến đâu là chó im đến đó.
+[sfx:cho-sua-that|0.18||lowpass=f=1800,aecho=0.6:0.5:120:0.3]
+[ke] Hai giờ năm mươi tám, con chó vàng dưới gầm chạn bắt đầu rên.
+[z:1.0]
+[ke] Ba giờ.
+[z:1.2]
+[sfx:go-cua-that|0.9||]
+[ke] Cộc. Cộc. Cộc.
+[ke] Tiếng gõ dội thẳng vào lưng tôi qua lớp gỗ. Tôi bật dậy, giật tung cửa.
+[sfx:cua-ken-ket|0.5||]
+[nen:het]
+
+[ke] Không có ai. Lớp tro trên ba bậc thềm vẫn nguyên, không một vết giẫm. Chỉ trừ một chỗ. Ngay sát ngưỡng cửa, trên bậc trên cùng, có đúng một dấu chân trần, ướt, lún xuống tro. Không có dấu nào đi tới. Không có dấu nào đi khỏi. Ngón chân quay vào trong nhà.
+[sfx:vut-ma|0.3||]
+
+[ke] Đèn gian trong bật sáng. Mẹ đứng ở cửa buồng, tay bám khung cửa. Bố đi ra, cánh tay bó bột ôm trước ngực. Mẹ nhìn dấu chân, rồi khẽ nói:
+[vai:me|thi-tham] Chân ông to bè, ngón cái chĩa ra thế này.
+[ke] Bố quát mẹ im. Nhưng bố không rời mắt khỏi dấu chân. Bố cầm đèn ra soi khắp sân, quanh bờ rào, cả gầm đống rơm. Không có ai. Lúc quay vào, bố cài then, rồi đứng tựa lưng vào cánh cửa rất lâu, như sợ nó tự mở. Không ai ngủ lại được nữa. Cả nhà ngồi trong bếp, bật hết đèn, chờ trời sáng.
+(ngừng)
+
+[ke] Sáng ngày thứ tư, tôi mở đoạn phim. Hình tối, lấm tấm như phủ bụi, nhưng vẫn nhìn được bậc thềm trắng tro. Hai giờ năm mươi chín phút năm mươi tám giây, mặt tro vẫn phẳng. Khung hình kế tiếp, dấu chân đã nằm đó. Ở giữa không có gì cả. Không bóng, không người.
+
+[ke] Nhưng điều làm tôi sợ lại là chuyện khác. Theo tôi nhớ, tiếng gõ vừa dứt là tôi mở cửa ngay. Vậy mà trong phim, từ tiếng gõ cuối đến lúc cánh cửa bật ra là bốn mươi giây. Bốn mươi giây tôi đứng sau cánh cửa ấy, làm gì, tôi không nhớ.
+[z:0.8]
+[ke] Tôi tua đi tua lại mấy lần. Vẫn là bốn mươi giây.
+
+[ke] Sáng đó mẹ thắp hương thì thấy bát hương trên ban thờ nứt một đường dài từ miệng xuống đáy. Mẹ đứng nhìn rất lâu, rồi lặng lẽ lấy băng dính quấn quanh, như người ta băng một vết thương. Từ hôm ấy, mẹ không dám ngủ một mình, đêm nào cũng kéo chiếu nằm sát giường bố.
+
+[ke] Lần đầu tiên, tôi thấy ngôi nhà mình lớn lên không còn là chỗ an toàn.
+(ngừng)
+
+[ke] Trưa, bà Lài hàng xóm vẫy tôi sang. Bà ngót tám mươi, lưng còng gập, nói năng thì vẫn sang sảng. Bà rót chén nước vối, hỏi luôn:
+[vai:ba-lai] Mộ ông mày quay mặt đi đằng nào?
+[ke] Dạ, hướng Bắc ạ.
+[ke] Bà tặc lưỡi.
+[vai:ba-lai] Phía Bắc cái gò ấy là ao đìa nhà ông Khoát. Hồi tao mười mấy tuổi, có đứa con gái chết đuối ở đấy. Người làng đồn chết đuối thì hay tìm người thế chỗ. Đúng sai tao không biết. Tao chỉ biết từ ngày ấy, không nhà nào đặt mộ nhìn ra cái ao.
+[ke] Thầy Lực có biết chuyện đấy không bà?
+[vai:ba-lai] Thằng Lực à? Nó học cụ Cử bên kia sông, học dở thì bị cụ đuổi. Vì sao thì tao không rõ, mày qua mà hỏi cụ.
+[ke] Bà ngừng một chút, như tiện miệng:
+[vai:ba-lai] Mà dạo này tao hay thấy cái xe biển tỉnh đỗ trước cổng nhà thằng Ba. Hai thằng xăm trổ vào ra. Người ta bảo đến đòi nợ.
+
+[ke] Tôi về, nằm nghĩ. Tôi không muốn nghĩ xấu về chú Ba. Chú là người dạy tôi đi xe đạp, người dúi vào tay tôi tờ tiền đầu tiên khi tôi đỗ đại học. Nhưng từ khi ông mất, chú với bố đã mấy lần to tiếng về mảnh đất mặt đường ông để lại cho con trưởng. Một người đang bị đòi nợ. Một mảnh đất đáng tiền. Một ông thầy do chính người ấy mời về. Đặt cạnh nhau, chúng khớp vào nhau đến khó chịu.
+(ngừng)
+
+[ke] Đêm thứ tư, gần hai giờ tôi mới thiếp đi. Và lần đầu tiên, tôi mơ thấy ông.
+[nen:gio-dem|0.05]
+[ke] Tôi đứng giữa một cánh đồng ngập nước đen, nước tới đầu gối. Ông đứng cách mấy bước, tóc bết vào trán, người ướt sũng. Ông cúi xuống, chỉ vào chân mình.
+[vai:ong|giac-mo] Cháu ơi... cái đinh... người ta đóng vào chân ông...
+[nen:het]
+[sfx:tim-dap-that|0.35||]
+[ke] Tôi choàng dậy. Hai giờ năm mươi bảy. Tôi nhớ lời thầy Lực dặn, đêm đến đừng ai ra mộ. Nhưng tôi vẫn vơ đèn pin, dắt xe ra cổng. Nếu có ai đang làm gì ở mộ ông vào giờ này, tôi muốn tận mắt thấy.
+(ngừng)
+
+[nen:de-keu-that|0.05]
+[nen:gio-dem|0.08]
+[ke] Cánh đồng tối mù, chỉ có quầng đèn xe lắc lư trên bờ ruộng. Tôi có cảm giác hai bên bờ có ai đứng nhìn mình đi qua. Soi đèn sang thì chỉ có gốc rạ. Giữa đồng, xe chết máy. Tôi đạp mãi mới nổ, lưng ướt đẫm mồ hôi dù trời lạnh cắt da.
+
+[ke] Mộ ông hiện lên trên gò như một cái bóng xám. Đầu mộ quay về Nam, nên chân mộ là phía Bắc, phía nhìn ra ao. Tôi soi xuống đó.
+
+[ke] Một khoảng đất to bằng cái nón vừa bị xới lên rồi lấp lại. Sương làm đất ẩm, còn in mấy vết lõm như đầu gối người quỳ, và mấy vệt ngón tay cào.
+[z:0.8]
+[ke] Tôi không biết ai đã quỳ ở đây. Nhưng ma thì không cần quỳ xuống mà đào đất.
+[nen-het:de-keu-that]
+(ngừng)
+
+[ke] Đúng lúc ấy, sau lưng tôi, có tiếng người cất lên, rất gần:
+[z:0.4]
+[vai:luc|thi-tham] Cháu ra đây làm gì vào giờ này?
+[nen:het]
+[z:2.5]

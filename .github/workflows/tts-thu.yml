@@ -35,7 +35,7 @@ jobs:
           if [ -z "$GIONG_KEY" ]; then echo "::error::Chưa có secret GIONG_KEY"; exit 1; fi
           for f in am-thanh/giong/*.enc am-thanh/hieu-ung-ngoai/*.enc; do openssl enc -d -aes-256-cbc -pbkdf2 -in "$f" -out "${f%.enc}.wav" -pass env:GIONG_KEY; done
       - name: Sinh đoạn thử
-        run: python tts-thu/dung_tap.py tts-thu/kich-ban/ngoi-mo-huong-bac-tap-01.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+        run: python tts-thu/dung_tap.py tts-thu/kich-ban/ngoi-mo-huong-bac-tap-02.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
       - name: Xóa bản giải mã
         if: always()
         run: rm -f am-thanh/giong/*.wav am-thanh/hieu-ung-ngoai/*.wav
@@ -45,4 +45,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add tts-thu/out
           git commit -m "Kết quả nghe thử giọng" || exit 0
-          git push origin HEAD:tts-thu
+          for i in 1 2 3; do git pull --rebase -q origin tts-thu && git push origin HEAD:tts-thu && break; sleep 5; done
