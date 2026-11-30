@@ -329,6 +329,12 @@
       "giay": 60.0,
       "mo_ta": "gió thổi nối liền 60 giây (ghép mềm từ gio-thoi-that) – dùng làm NỀN thay gio-dem tự tạo",
       "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+    },
+    "gio-dem-that": {
+      "file": "hieu-ung-ngoai/gio-dem-that.enc",
+      "giay": 70.0,
+      "mo_ta": "gió đêm liền mạch (gốc 27 giây, ghép mềm thành 70 giây) – NỀN GIÓ CHÍNH, thay gio-dem tự tạo",
+      "nguon": "Anh Đức gửi 30/11/2026 (Tiếng gió thổi Audio; đã chuẩn hóa âm lượng -20 LUFS)"
     }
   }
 }
