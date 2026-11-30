@@ -1,0 +1,122 @@
+{
+ "ten": "ngoi-mo-huong-bac-tap-01",
+ "thu_muc_ra": "/tmp/video-tap-01",
+ "am_thanh": "out/ngoi-mo-huong-bac-tap-01.mp3",
+ "phu_de": "out/ngoi-mo-huong-bac-tap-01.srt",
+ "tieu_de": "NGÔI MỘ HƯỚNG BẮC",
+ "phu_tieu_de": "Tập 1 · Ngày bốc mộ",
+ "the_ket": [
+  [
+   "Hết tập 1",
+   "Tieu"
+  ],
+  [
+   "Tập 2: Ba tiếng gõ cửa",
+   "Phu"
+  ],
+  [
+   "Nghe trọn bộ tại datruyen.linhco.vn",
+   "Phu"
+  ]
+ ],
+ "canh": [
+  {
+   "anh": "01-go-cua-buong",
+   "doan": "Hồi nhỏ, sáng nào ông nội cũng gõ ba tiếng vào cửa buồng",
+   "anh_ngang": "out-anh/01-go-cua-buong-ngang.jpg",
+   "anh_doc": "out-anh/01-go-cua-buong-doc.jpg",
+   "luc": 0
+  },
+  {
+   "anh": "02-ao-bong",
+   "doan": "Ông ủ hai bàn chân tôi vào vạt áo bông",
+   "anh_ngang": "out-anh/02-ao-bong-ngang.jpg",
+   "anh_doc": "out-anh/02-ao-bong-doc.jpg",
+   "luc": 58
+  },
+  {
+   "anh": "03-lang-ven-song",
+   "doan": "Quê tôi ở một làng ven sông Đáy",
+   "anh_ngang": "out-anh/03-lang-ven-song-ngang.jpg",
+   "anh_doc": "out-anh/03-lang-ven-song-doc.jpg",
+   "luc": 32
+  },
+  {
+   "anh": "04-me-hien-a",
+   "doan": "Mẹ ngồi bóc tỏi ngoài hiên",
+   "anh_ngang": "out-anh-sua/04-me-hien-a-ngang.jpg",
+   "anh_doc": "out-anh-sua/04-me-hien-a-doc.jpg",
+   "luc": 110
+  },
+  {
+   "anh": "05-nghia-dia-a",
+   "doan": "Mười một giờ đêm, cả nhà ra nghĩa địa",
+   "anh_ngang": "out-anh-sua/05-nghia-dia-a-ngang.jpg",
+   "anh_doc": "out-anh-sua/05-nghia-dia-a-doc.jpg",
+   "luc": 150
+  },
+  {
+   "anh": "06-la-ban-a",
+   "doan": "Thầy Lực tay cầm la bàn gỗ đã bóng lên",
+   "anh_ngang": "out-anh-sua/06-la-ban-a-ngang.jpg",
+   "anh_doc": "out-anh-sua/06-la-ban-a-doc.jpg",
+   "luc": 167
+  },
+  {
+   "anh": "07-cuoc-dat",
+   "doan": "Tiếng cuốc bổ xuống lớp đất cuối",
+   "anh_ngang": "out-anh/07-cuoc-dat-ngang.jpg",
+   "anh_doc": "out-anh/07-cuoc-dat-doc.jpg",
+   "luc": 212
+  },
+  {
+   "anh": "08-quan-tai-c",
+   "doan": "Lòng quan tài đọng một lớp nước đen",
+   "anh_ngang": "out-anh-sua/08-quan-tai-c-ngang.jpg",
+   "anh_doc": "out-anh-sua/08-quan-tai-c-doc.jpg",
+   "luc": 237
+  },
+  {
+   "anh": "09-den-tat",
+   "doan": "Ngọn đèn dầu bỗng tắt phụt",
+   "anh_ngang": "out-anh/09-den-tat-ngang.jpg",
+   "anh_doc": "out-anh/09-den-tat-doc.jpg",
+   "luc": 256
+  },
+  {
+   "anh": "10-tieu-sanh",
+   "doan": "Cái tiểu sành",
+   "anh_ngang": "out-anh/10-tieu-sanh-ngang.jpg",
+   "anh_doc": "out-anh/10-tieu-sanh-doc.jpg",
+   "luc": 305
+  },
+  {
+   "anh": "11-bong-ong-c",
+   "doan": "Cạnh mộ có một bóng người gầy, lưng hơi còng",
+   "anh_ngang": "out-anh-sua/11-bong-ong-c-ngang.jpg",
+   "anh_doc": "out-anh-sua/11-bong-ong-c-doc.jpg",
+   "luc": 409
+  },
+  {
+   "anh": "12-duong-ve",
+   "doan": "Ngọn đèn dầu cứ ngả về phía sau",
+   "anh_ngang": "out-anh/12-duong-ve-ngang.jpg",
+   "anh_doc": "out-anh/12-duong-ve-doc.jpg",
+   "luc": 463
+  },
+  {
+   "anh": "13-cua-a",
+   "doan": "Gần ba giờ sáng, có người gõ cửa",
+   "anh_ngang": "out-anh-sua/13-cua-a-ngang.jpg",
+   "anh_doc": "out-anh-sua/13-cua-a-doc.jpg",
+   "luc": 482
+  },
+  {
+   "anh": "06-la-ban-a",
+   "doan": "Thầy Lực đặt la bàn lên mộ mới",
+   "anh_ngang": "out-anh-sua/06-la-ban-a-ngang.jpg",
+   "anh_doc": "out-anh-sua/06-la-ban-a-doc.jpg",
+   "luc": 350
+  }
+ ]
+}
