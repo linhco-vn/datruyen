@@ -52,7 +52,7 @@
 [ke] Chiều, tôi ra bến đò. Ông lái đò đã già, chèo bến này mấy chục năm. Ra đến giữa sông, đò bỗng chìm xuống phía đuôi, như có người vừa bước lên. Ông lái nhíu mày nhìn tôi:
 [vai:lai-do] Cậu đi một mình mà đò nặng như chở hai người.
 [ke] Sau lưng tôi, trên ván đò, có tiếng nước nhỏ giọt.
-[sfx:nuoc-nho-giot|0.5||]
+[sfx:nuoc-nho-giot-that|0.6|0-6|]
 [ke] Tí tách. Tí tách. Tôi không dám quay lại cho đến khi đò cập bờ.
 [nen:het]
 

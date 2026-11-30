@@ -1,2 +1,3 @@
 tts-thu/kich-ban/ngoi-mo-huong-bac-tap-03.txt
 tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+# lần 2: tiếng nước nhỏ giọt thật
