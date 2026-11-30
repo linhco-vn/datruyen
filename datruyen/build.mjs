@@ -9,7 +9,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } fr
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { todayVN, videoId, validate, plan, arrange, shortDate, nextLabel, SITE, CATEGORY_DEFS, UNCLASSIFIED_CATEGORY, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel } from "./lib.mjs";
-import { esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml } from "./render.mjs";
+import { esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml, asideHtml } from "./render.mjs";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const OUT = join(ROOT, "dist");
@@ -64,11 +64,40 @@ const logo = existsSync(join(ROOT, "public", "logo.png"))
   : '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3c2 3 3 4.5 3 6.5A3 3 0 0 1 12 12.5 3 3 0 0 1 9 9.5C9 8 10 7 10.5 5.5 11.2 6.8 11.6 7.4 12 3zM10 14h4v7h-4z" fill="currentColor"/></svg>';
 
 const css = `
-:root{color-scheme:dark;--bg:#0f0d0c;--panel:#181412;--line:#2e2620;--gold:#e0a54a;--gold-dim:#6b5530;--ink:#efe4cc;--soft:#b5a588;--muted:#7e7058;--serif:Georgia,"Times New Roman",serif}
+:root{color-scheme:dark;--bg:#0f0d0c;--panel:#181412;--line:#2e2620;--gold:#e0a54a;--gold-dim:#6b5530;--ink:#efe4cc;--soft:#b5a588;--muted:#7e7058;--serif:"Lora",Georgia,"Times New Roman",serif}
+@font-face{font-family:"Lora";src:url(/font/lora.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
 *{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 a{color:var(--gold)}
 .wrap{max-width:780px;margin:0 auto;padding:0 16px}
+.layout{display:block}
+aside{margin-top:28px;display:grid;gap:14px}
+.box{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
+.box h3{font:700 1rem var(--serif);color:var(--gold);margin:0 0 6px}
+.box p{margin:0}
+.mut{color:var(--soft);font-size:.88rem}
+.nx-t{font:700 1.05rem/1.35 var(--serif);color:#f2e6cc}
+.nx-c{color:var(--soft);font-size:.9rem;margin-top:4px!important}
+.nx-c b{color:var(--gold);font-variant-numeric:tabular-nums}
+.sb{display:grid;gap:2px;padding:8px 0;border-top:1px solid var(--line)}
+.sb:first-of-type{border-top:0;padding-top:0}
+.sb b{font:700 1rem var(--serif);color:#f2e6cc}
+.sb span{color:var(--muted);font-size:.84rem}
+.sb-go{justify-self:start;margin-top:4px;padding:6px 14px;border-radius:999px;background:#b3261e;color:#fff4e0;text-decoration:none;font-size:.88rem;font-weight:600}
+.sb-go:hover{background:#c9352c}
+.fl{display:flex;gap:8px;margin-top:10px}
+.follow.big{flex:1;justify-content:center;padding:9px 12px}
+.lc:hover{border-color:var(--gold-dim)}
+.lc-go{display:inline-block;margin-top:8px;color:var(--gold);font-weight:600;font-size:.9rem}
+@media (min-width:1100px){
+  .wrap{max-width:1240px}
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}
+  aside{margin-top:8px;position:sticky;top:16px}
+  .cap-v{max-width:440px}
+  .cap-t{font-size:1.8rem}
+  main .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr))}
+  main .grid .card{width:auto}
+}
 header{border-bottom:1px solid var(--line);background:#120f0e}
 header .wrap{display:flex;align-items:center;gap:12px;padding-top:14px;padding-bottom:12px}
 .logo{width:40px;height:40px;border-radius:50%;background:#1e1915;border:1px solid var(--gold-dim);display:flex;align-items:center;justify-content:center;color:var(--gold);overflow:hidden;flex:none}
@@ -139,7 +168,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:8px 16px;justify-content:space-betw
 `;
 
 // Mã chạy trong trình duyệt: chép nguyên các hàm dùng chung rồi tính lại theo ngày của người xem.
-const shared = [todayVN, videoId, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel, plan, arrange, shortDate, nextLabel, esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml]
+const shared = [todayVN, videoId, foldTitle, normaliseCategoryIds, categoryIdsFor, categoryLabel, plan, arrange, shortDate, nextLabel, esc, pad2, ddmm, thumbOf, coverHtml, cardHtml, lockCardHtml, featuredCaption, seriesHtml, standaloneHtml, progressHtml, categoriesHtml, asideHtml]
   .map((f) => f.toString()).join("\n");
 const client = `
 var CATEGORY_DEFS=${JSON.stringify(CATEGORY_DEFS)};
@@ -147,6 +176,7 @@ var UNCLASSIFIED_CATEGORY=${JSON.stringify(UNCLASSIFIED_CATEGORY)};
 ${shared}
 var DATA=${JSON.stringify({ tap, tong: data.tong }).replace(/</g, "\\u003c")};
 var KENH=${JSON.stringify(kenh)};
+var TIKTOK=${JSON.stringify(data.tiktok || "")};
 (function(){
   var a=arrange(DATA);
   var $=function(id){return document.getElementById(id)};
@@ -157,7 +187,17 @@ var KENH=${JSON.stringify(kenh)};
     $("categories").innerHTML=categoriesHtml(a.categories);
     $("bo").innerHTML=seriesHtml(a.series);
     $("le").innerHTML=standaloneHtml(a.standalone,a.nextLe,a.nextLe?nextLabel(a.nextLe.ngay):"",a.featured?a.featured.so:null);
+    $("aside").innerHTML=asideHtml(a,function(d){return nextLabel(d)},KENH,TIKTOK);
   }
+  // Đếm ngược tới 0 giờ (giờ Việt Nam) của ngày mở phần/tập kế tiếp.
+  function demNguoc(){
+    var el=$("dem-nguoc");if(!el)return;
+    var ms=Date.parse(el.getAttribute("data-ngay")+"T00:00:00+07:00")-Date.now();
+    if(ms<=0){a=arrange(DATA);render();return}
+    var s=Math.floor(ms/1000),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60),x=s%60;
+    el.textContent=(d?d+" ngày ":"")+pad2(h)+":"+pad2(m)+":"+pad2(x);
+  }
+  setInterval(demNguoc,1000);
   function openModal(t){
     var m=$("modal"), id=videoId(t.youtube);
     var player=(!id&&t.video)?'<div class="m-p"><video src="'+esc(t.video)+'" controls autoplay playsinline preload="metadata" controlslist="nodownload" oncontextmenu="return false"'+(t.anh?' poster="'+esc(t.anh)+'"':"")+' title="'+esc(t.ten)+'"></video></div>':id?'<div class="m-p"><iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&playsinline=1&rel=0&modestbranding=1" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen title="'+esc(t.ten)+'"></iframe></div>':"";
@@ -178,7 +218,7 @@ var KENH=${JSON.stringify(kenh)};
     if(!sessionStorage.getItem("lc.phien")){sessionStorage.setItem("lc.phien","1");var rh="";try{rh=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
       dem("nguon:"+(!rh?"truc-tiep":/google\./.test(rh)?"google":/facebook|fb\./.test(rh)?"facebook":/tiktok/.test(rh)?"tiktok":/youtube|youtu\.be/.test(rh)?"youtube":/zalo/.test(rh)?"zalo":/linhco\.(id\.)?vn/.test(rh)?"linh-co":"trang-khac"))}
   }catch(e){}
-  render();
+  render();demNguoc();
   var h=/^#tap-(\\d+)$/.exec(location.hash), start=h&&find(Number(h[1]));
   if(start)openModal(start);
   document.addEventListener("click",function(e){
@@ -223,12 +263,15 @@ const html = `<!doctype html>
 <span class="brand"><b>Dạ Truyện</b><small>Đêm xuống, nghe một chuyện lạ.</small></span>
 ${follow}
 </div></header>
-<main class="wrap">
+<main class="wrap layout">
+<div class="content">
 <div id="cap">${featuredCaption(a.featured)}</div>
 <div id="prog">${progressHtml(a.releasedCount, a.total)}</div>
 <div id="categories">${categoriesHtml(a.categories)}</div>
 <div id="bo">${seriesHtml(a.series)}</div>
 <div id="le">${standaloneHtml(a.standalone, a.nextLe, a.nextLe ? nextLabel(a.nextLe.ngay, today) : "", a.featured ? a.featured.so : null)}</div>
+</div>
+<aside id="aside">${asideHtml(a, (d) => nextLabel(d, today), kenh, data.tiktok || "")}</aside>
 </main>
 <footer><div class="wrap">
 <span>Truyện hư cấu · Không dành cho trẻ em</span>

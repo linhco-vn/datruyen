@@ -100,3 +100,30 @@ export function categoriesHtml(categories) {
 }
 
 
+
+/** Cột phải (chỉ hiện rõ trên máy tính): đêm mai có gì, truyện bộ đang ra, theo dõi kênh, ô Linh Cơ. */
+export function asideHtml(a, nextText, kenh, tiktok) {
+  let next = a.nextLe;
+  for (const s of a.series) if (s.next && (!next || s.next.ngay < next.ngay)) next = s.next;
+  let h = "";
+  if (next) {
+    h += '<section class="box"><h3>' + esc(nextText(next.ngay)) + ' có gì</h3>' +
+      '<p class="nx-t">' + esc(next.bo ? next.bo + " · Phần " + (next.phan ?? next.so) : "Một truyện lẻ mới") + "</p>" +
+      '<p class="nx-c">Mở lúc 0 giờ · còn <b id="dem-nguoc" data-ngay="' + esc(next.ngay) + '">…</b></p></section>';
+  }
+  if (a.series.length) {
+    h += '<section class="box"><h3>Truyện bộ đang ra</h3>';
+    for (const s of a.series) {
+      h += '<div class="sb"><b>' + esc(s.bo) + "</b><span>" + s.parts.length + " phần đã ra" + (s.next ? " · còn tiếp" : "") + "</span>" +
+        '<a class="sb-go" href="#tap-' + s.newest.so + '" data-play="' + s.newest.so + '">▶ Nghe Phần ' + (s.newest.phan ?? s.newest.so) + "</a></div>";
+    }
+    h += "</section>";
+  }
+  if (kenh || tiktok) {
+    h += '<section class="box"><h3>Theo dõi Dạ Truyện</h3><p class="mut">Mỗi đêm một truyện mới.</p><div class="fl">' +
+      (kenh ? '<a class="follow big" href="' + esc(kenh) + '" rel="noopener" target="_blank">YouTube</a>' : "") +
+      (tiktok ? '<a class="follow big" href="' + esc(tiktok) + '" rel="noopener" target="_blank">TikTok</a>' : "") + "</div></section>";
+  }
+  h += '<a class="box lc" href="https://linhco.vn/" rel="noopener"><h3>Lịch âm hôm nay</h3><p class="mut">Ngày âm, giờ hoàng đạo, việc nên làm và nên tránh, văn khấn.</p><span class="lc-go">Xem tại Linh Cơ →</span></a>';
+  return h;
+}
