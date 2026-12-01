@@ -1,4 +1,6 @@
-# Dạ Truyện – việc đang chờ (cập nhật 30/11/2026)
+# Dạ Truyện – việc đang chờ (cập nhật 01/12/2026)
+
+> Xem BAN-GIAO.md để biết toàn bộ dự án và việc tiếp theo.
 
 ## 1. AdSense (CHƯA BẬT – chờ đủ điều kiện)
 - Dùng CHUNG tài khoản AdSense với Linh Cơ và mebe (cả 3 trang của chủ dự án).
