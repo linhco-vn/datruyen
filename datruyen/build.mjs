@@ -344,13 +344,28 @@ var HN=${JSON.stringify(homNayDs).replace(/</g, "\\u003c")};
   // Bộ đếm Linh Cơ (xem linhco.vn/thong-ke/): chỉ cộng số lượt, không cookie, không lưu ai xem.
   // Chủ dự án mở datruyen.linhco.vn/#chu một lần trên mỗi máy để máy đó không bị đếm.
   try{if(location.hash==="#chu"){localStorage.setItem("lc.chu","1");history.replaceState(null,"",location.pathname)}}catch(e){}
-  function dem(ev){try{if(!/(^|\.)linhco\.(id\.)?vn$/.test(location.hostname)||localStorage.getItem("lc.chu")==="1"||navigator.webdriver)return;navigator.sendBeacon("https://linhco.vn/api/dem",JSON.stringify({ev:ev,src:"datruyen"}))}catch(e){}}
+  // Gửi gộp tối đa 8 sự kiện một lần (linhco.vn/api/dem nhận {"evs":[…]}).
+  var dq=[];
+  function demGui(){if(!dq.length)return;try{if(!/(^|\\.)linhco\\.(id\\.)?vn$/.test(location.hostname)||localStorage.getItem("lc.chu")==="1"||navigator.webdriver){dq=[];return}navigator.sendBeacon("https://linhco.vn/api/dem",JSON.stringify({evs:dq.splice(0,8),src:"datruyen"}))}catch(e){dq=[]}if(dq.length)demGui()}
+  function dem(ev){dq.push(ev);demGui()}
+  // Mỗi lượt xem: trang, trang theo thiết bị, thứ tự trang trong phiên. Mỗi phiên: nguồn, nguồn × thiết bị, trang vào đầu.
+  // Mỗi trình duyệt/ngày: khách, thiết bị, khách mới/quay lại, hệ điều hành, trình duyệt (giống bộ đếm của linhco.vn).
   try{
-    dem("xem:/datruyen");
+    var ua=navigator.userAgent,tb=/Mobi|Android|iPhone|iPad/i.test(ua)?"dt":"pc",pg="/datruyen";
+    dq.push("xem:"+pg,"tbx:"+tb+":"+pg);
     var dn=new Date(Date.now()+252e5).toISOString().slice(0,10);
-    if(localStorage.getItem("lc.ngay")!==dn){localStorage.setItem("lc.ngay",dn);dem("khach");dem("tb:"+(/Mobi|Android|iPhone|iPad/i.test(navigator.userAgent)?"dt":"pc"))}
-    if(!sessionStorage.getItem("lc.phien")){sessionStorage.setItem("lc.phien","1");var rh="";try{rh=document.referrer?new URL(document.referrer).hostname:""}catch(e){}
-      dem("nguon:"+(!rh?"truc-tiep":/google\./.test(rh)?"google":/facebook|fb\./.test(rh)?"facebook":/tiktok/.test(rh)?"tiktok":/youtube|youtu\.be/.test(rh)?"youtube":/zalo/.test(rh)?"zalo":/linhco\.(id\.)?vn/.test(rh)?"linh-co":"trang-khac"))}
+    if(localStorage.getItem("lc.ngay")!==dn){localStorage.setItem("lc.ngay",dn);dq.push("khach","tb:"+tb);
+      if(localStorage.getItem("lc.dau")){dq.push("khach-cu")}else{localStorage.setItem("lc.dau",dn);dq.push("khach-moi")}
+      dq.push("he:"+(/Android/.test(ua)?"android":/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1)?"ios":/Windows/.test(ua)?"windows":/CrOS/.test(ua)?"chromeos":/Mac OS X/.test(ua)?"mac":/Linux/.test(ua)?"linux":"khac"));
+      dq.push("tr:"+(/Zalo/i.test(ua)?"zalo":/FBAN|FBAV|FB_IAB|Messenger/.test(ua)?"facebook":/musical_ly|TikTok|Bytedance/i.test(ua)?"tiktok":/Instagram/.test(ua)?"instagram":/coc_coc|CocCoc/i.test(ua)?"coccoc":/SamsungBrowser/.test(ua)?"samsung":/Edg\\//.test(ua)?"edge":/OPR\\/|Opera/.test(ua)?"opera":/Firefox|FxiOS/.test(ua)?"firefox":/CriOS|Chrome/.test(ua)?"chrome":/Safari/.test(ua)?"safari":"khac"))}
+    var k=Number(sessionStorage.getItem("lc.phien")||0);
+    if(!k){var rh="";try{rh=document.referrer?new URL(document.referrer).hostname.toLowerCase():""}catch(e){}
+      var ng=!rh?"truc-tiep":/google\\./.test(rh)?"google":/facebook|fb\\./.test(rh)?"facebook":/tiktok/.test(rh)?"tiktok":/youtube|youtu\\.be/.test(rh)?"youtube":/zalo/.test(rh)?"zalo":/linhco\\.(id\\.)?vn/.test(rh)?"linh-co":"trang-khac";
+      var um=(new URLSearchParams(location.search).get("utm_source")||"").toLowerCase().replace(/[^a-z0-9\\-]/g,"").slice(0,20);
+      if(um)ng="utm-"+um;
+      dq.push("nguon:"+ng,"vao:"+ng+":"+tb,"dau:"+ng+":"+pg);if(ng==="trang-khac")dq.push("ref:"+rh.replace(/[^a-z0-9\\-.]/g,"").slice(0,50))}
+    k=Math.min(k+1,10);sessionStorage.setItem("lc.phien",String(k));dq.push("sau:"+k);
+    demGui();
   }catch(e){}
   render();demNguoc();docLc();
   var h=/^#tap-(\\d+)$/.exec(location.hash), start=h&&find(Number(h[1]));
