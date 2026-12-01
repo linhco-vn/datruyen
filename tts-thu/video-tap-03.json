@@ -1,0 +1,172 @@
+{
+ "ten": "ngoi-mo-huong-bac-tap-03",
+ "thu_muc_ra": "/tmp/video-tap-03",
+ "am_thanh": "out/ngoi-mo-huong-bac-tap-03.mp3",
+ "phu_de": "out/ngoi-mo-huong-bac-tap-03.srt",
+ "tieu_de": "NGÔI MỘ HƯỚNG BẮC",
+ "phu_tieu_de": "Tập 3 · Ông thầy bên kia sông",
+ "the_ket": [
+  [
+   "Hết tập 3",
+   "Tieu"
+  ],
+  [
+   "Tập 4: Đêm thứ bảy",
+   "Phu"
+  ],
+  [
+   "Nghe trọn bộ tại",
+   "Phu"
+  ],
+  [
+   "datruyen.linhco.vn",
+   "Phu"
+  ]
+ ],
+ "canh": [
+  {
+   "anh": "01-thay-luc-den",
+   "doan": "",
+   "anh_ngang": "out-anh-tap-03/01-thay-luc-den-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/01-thay-luc-den-doc.jpg",
+   "tim": null,
+   "luc": 0.0
+  },
+  {
+   "anh": "02-mo-khong-huong",
+   "doan": "nén hương nào",
+   "anh_ngang": "out-anh-tap-03/02-mo-khong-huong-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/02-mo-khong-huong-doc.jpg",
+   "tim": "nén hương nào",
+   "luc": 50.84
+  },
+  {
+   "anh": "03-me-cho-hien",
+   "doan": "ngồi chờ ở hiên",
+   "anh_ngang": "out-anh-tap-03/03-me-cho-hien-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/03-me-cho-hien-doc.jpg",
+   "tim": "ngồi chờ ở hiên",
+   "luc": 53.36
+  },
+  {
+   "anh": "04-cu-tao-quet-la",
+   "doan": "đến nhà cụ Tạo",
+   "anh_ngang": "out-anh-tap-03/04-cu-tao-quet-la-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/04-cu-tao-quet-la-doc.jpg",
+   "tim": "đến nhà cụ Tạo",
+   "luc": 60.01
+  },
+  {
+   "anh": "05-can-nhua",
+   "doan": "hai can nhựa",
+   "anh_ngang": "out-anh-tap-03/05-can-nhua-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/05-can-nhua-doc.jpg",
+   "tim": "hai can nhựa",
+   "luc": 81.16
+  },
+  {
+   "anh": "04-chen-tra",
+   "doan": "hôm ngã xe",
+   "anh_ngang": "out-anh-tap-02/04-chen-tra-ngang.jpg",
+   "anh_doc": "out-anh-tap-02/04-chen-tra-doc.jpg",
+   "tim": "hôm ngã xe",
+   "luc": 115.97
+  },
+  {
+   "anh": "07-thim-ba-bep",
+   "doan": "trả thím Ba",
+   "anh_ngang": "out-anh-tap-03/07-thim-ba-bep-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/07-thim-ba-bep-doc.jpg",
+   "tim": "trả thím Ba",
+   "luc": 149.2
+  },
+  {
+   "anh": "09-ben-do",
+   "doan": "ra bến đò",
+   "anh_ngang": "out-anh-tap-03/09-ben-do-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/09-ben-do-doc.jpg",
+   "tim": "ra bến đò",
+   "luc": 221.29
+  },
+  {
+   "anh": "10-van-do-nuoc",
+   "doan": "trên ván đò",
+   "anh_ngang": "out-anh-tap-03/10-van-do-nuoc-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/10-van-do-nuoc-doc.jpg",
+   "tim": "trên ván đò",
+   "luc": 237.04
+  },
+  {
+   "anh": "11-cong-cu-cu",
+   "doan": "nhà gỗ thấp",
+   "anh_ngang": "out-anh-tap-03/11-cong-cu-cu-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/11-cong-cu-cu-doc.jpg",
+   "tim": "nhà gỗ thấp",
+   "luc": 252.28
+  },
+  {
+   "anh": "12-cu-cu-pha-tra",
+   "doan": "ngồi trên phản",
+   "anh_ngang": "out-anh-tap-03/12-cu-cu-pha-tra-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/12-cu-cu-pha-tra-doc.jpg",
+   "tim": "ngồi trên phản",
+   "luc": 272.51
+  },
+  {
+   "anh": "11-cong-cu-cu",
+   "doan": "Sáng nào ông cũng gõ",
+   "anh_ngang": "out-anh-tap-03/11-cong-cu-cu-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/11-cong-cu-cu-doc.jpg",
+   "tim": "Sáng nào ông cũng gõ",
+   "luc": 310.49
+  },
+  {
+   "anh": "01-thay-luc-den",
+   "doan": "cụ nhắm mắt lại",
+   "anh_ngang": "out-anh-tap-03/01-thay-luc-den-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/01-thay-luc-den-doc.jpg",
+   "tim": "cụ nhắm mắt lại",
+   "luc": 316.44
+  },
+  {
+   "anh": "12-cu-cu-pha-tra",
+   "doan": "Tôi hỏi phải làm gì",
+   "anh_ngang": "out-anh-tap-03/12-cu-cu-pha-tra-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/12-cu-cu-pha-tra-doc.jpg",
+   "tim": "Tôi hỏi phải làm gì",
+   "luc": 377.27
+  },
+  {
+   "anh": "13-dinh-chan-mo",
+   "doan": "đóng đinh ở chân mộ",
+   "anh_ngang": "out-anh-tap-03/13-dinh-chan-mo-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/13-dinh-chan-mo-doc.jpg",
+   "tim": "đóng đinh ở chân mộ",
+   "luc": 384.12
+  },
+  {
+   "anh": "14-ao-ba-gio",
+   "doan": "nhìn ra ao thì",
+   "anh_ngang": "out-anh-tap-03/14-ao-ba-gio-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/14-ao-ba-gio-doc.jpg",
+   "tim": "nhìn ra ao thì",
+   "luc": 388.82
+  },
+  {
+   "anh": "15-xe-bien-tinh",
+   "doan": "xe biển tỉnh",
+   "anh_ngang": "out-anh-tap-03/15-xe-bien-tinh-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/15-xe-bien-tinh-doc.jpg",
+   "tim": "xe biển tỉnh",
+   "luc": 437.09
+  },
+  {
+   "anh": "16-cua-so",
+   "doan": "phong bì dày",
+   "anh_ngang": "out-anh-tap-03/16-cua-so-ngang.jpg",
+   "anh_doc": "out-anh-tap-03/16-cua-so-doc.jpg",
+   "tim": "phong bì dày",
+   "luc": 448.11
+  }
+ ]
+}
