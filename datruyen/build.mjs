@@ -436,6 +436,13 @@ ${follow}
 <span class="legal"><a href="/dieu-khoan/">Điều khoản sử dụng</a> · <a href="/chinh-sach-bao-mat/">Chính sách quyền riêng tư</a></span>
 <a href="https://linhco.vn/">Về Linh Cơ – lịch âm, văn khấn →</a>
 </div></footer>
+<section id="lc-ga4-consent" hidden class="wrap" aria-label="Tùy chọn thống kê Google Analytics" style="padding-block:12px">
+<p id="lc-ga4-message"></p>
+<button type="button" id="lc-ga4-accept">Đồng ý thống kê</button>
+<button type="button" id="lc-ga4-decline">Tắt / Từ chối</button>
+<a href="/chinh-sach-bao-mat/">Quyền riêng tư</a>
+</section>
+<script>${readFileSync(join(ROOT, "ga4-consent.js"), "utf8")}</script>
 <div id="modal"></div>
 <script>${client.trim()}</script>
 </body>
