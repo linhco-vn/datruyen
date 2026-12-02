@@ -221,3 +221,23 @@ test("có YouTube thì bỏ video tạm", () => {
   assert.equal(data.tap[0].video, undefined);
   assert.equal(data.tap[1].video, "/video/a-02.mp4");
 });
+
+const vm = await import("node:vm");
+const script = readFileSync(new URL("./ga4-consent.js", import.meta.url),"utf8");
+function run({host="datruyen.linhco.vn",path="/",search="",hash="",choice=null,embedded=false,gpc=false}={}){
+ const nodes=new Map(), loaded=[],stored=new Map(choice?[["dt.ga4-consent.v1",choice]]:[]);
+ const node=id=>{if(!nodes.has(id))nodes.set(id,{hidden:true,addEventListener(k,f){this[k]=f;}});return nodes.get(id);};
+ const win={};win.self=win;win.top=embedded?{}:win;
+ const ctx={window:win,location:{protocol:"https:",hostname:host,origin:"https://"+host,pathname:path,search,hash,reload(){}},navigator:{globalPrivacyControl:gpc},localStorage:{getItem:k=>stored.get(k)||null,setItem:(k,v)=>stored.set(k,v)},document:{referrer:"https://example.com/private?birth=123",getElementById:node,createElement:()=>({}),head:{appendChild:s=>loaded.push(s)}},URL};
+ vm.runInNewContext(script,ctx);
+ return {nodes,loaded,win};
+}
+test("GA4 waits for consent; sends fixed clean URLs and no advertising signals",()=>{
+ const r=run();assert.equal(r.loaded.length,0);r.nodes.get("lc-ga4-accept").click();assert.equal(r.loaded.length,1);assert.match(r.loaded[0].src,/G-CHH5D8QTN5/);
+ const config=Array.from(r.win.dataLayer.find(x=>x[0]==="config"));assert.equal(config[2].send_page_view,false);assert.equal(config[2].page_referrer,"https://example.com/");assert.equal(config[2].allow_google_signals,false);assert.equal(config[2].allow_ad_personalization_signals,false);
+ assert.equal(r.win.dataLayer.filter(x=>x[0]==="event"&&x[1]==="page_view").length,1);
+});
+test("GA4 skips tool URLs, private parameters, iframe, preview and denied consent",()=>{
+ for(const opts of [{path:"/tu-vi/"},{path:"/ca-nhan/"},{search:"?name=private"},{hash:"#ls=private"},{embedded:true},{host:"datruyen.pages.dev"},{gpc:true},{choice:"no"}])assert.equal(run({...opts,choice:opts.choice??"yes"}).loaded.length,0);
+ assert.equal(run({choice:"yes"}).loaded.length,1);
+});
