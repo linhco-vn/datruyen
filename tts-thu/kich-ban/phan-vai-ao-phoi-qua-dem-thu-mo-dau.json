@@ -1,0 +1,13 @@
+{
+  "ba-ngoai": {
+    "mau": "mau-ba",
+    "tempo": 0.95,
+    "temperature": 0.5,
+    "denoise": false
+  },
+  "vy": {
+    "vieneu": "Mỹ Duyên",
+    "tempo": 1,
+    "temperature": 0.5
+  }
+}

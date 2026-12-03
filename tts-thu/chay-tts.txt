@@ -1,4 +1,2 @@
-# 30/11: đọc lại cả 3 tập bằng tiếng động thật + rút khoảng lặng dài (lần 2)
-tts-thu/kich-ban/ngoi-mo-huong-bac-tap-01.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
-tts-thu/kich-ban/ngoi-mo-huong-bac-tap-02.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
-tts-thu/kich-ban/ngoi-mo-huong-bac-tap-03.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+# Chỉ chạy mẫu mở đầu Áo phơi qua đêm. Các tập cũ giữ trong lịch sử nhánh.
+tts-thu/kich-ban/ao-phoi-qua-dem-thu-mo-dau.txt tts-thu/kich-ban/phan-vai-ao-phoi-qua-dem-thu-mo-dau.json
