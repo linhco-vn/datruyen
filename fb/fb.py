@@ -13,12 +13,19 @@
   reels  <đường dẫn file mp4 trong repo>  |  <mô tả>
       Đăng thước phim (video dọc).
 
+  lich  <file json>
+      Đăng/hẹn giờ nhiều video theo danh sách [{"file","tieu_de","mo_ta","gio"}].
+
+Đường dẫn file dạng git:<commit>:<đường dẫn> lấy file từ lịch sử git
+(video tạm đã bị xóa khỏi web sau khi có YouTube).
+
 Kết quả ghi vào fb/ket-qua.txt (không bao giờ ghi mã truy cập).
 Mã lấy từ biến môi trường FB_PAGE_ID, FB_PAGE_TOKEN (GitHub Secrets).
 """
 import datetime as dt
 import json
 import os
+import subprocess
 import sys
 import urllib.error
 import urllib.parse
@@ -84,14 +91,21 @@ def multipart(truong, ten_file, du_lieu_file):
     return b"".join(phan), f"multipart/form-data; boundary={ranh}"
 
 
-def dang_video(duong_dan, tieu_de, mo_ta, hen_gio=""):
+def doc_file(duong_dan):
+    if duong_dan.startswith("git:"):
+        _, rev, p = duong_dan.split(":", 2)
+        return subprocess.run(["git", "show", f"{rev}:{p}"], check=True, capture_output=True).stdout
     with open(duong_dan, "rb") as f:
-        du_lieu = f.read()
+        return f.read()
+
+
+def dang_video(duong_dan, tieu_de, mo_ta, hen_gio=""):
+    du_lieu = doc_file(duong_dan)
     truong = {"access_token": TOKEN, "title": tieu_de, "description": mo_ta + DUOI_BAI}
     ts = gio_dang(hen_gio)
     if ts:
         truong.update({"published": "false", "scheduled_publish_time": str(ts)})
-    than, loai = multipart(truong, os.path.basename(duong_dan), du_lieu)
+    than, loai = multipart(truong, os.path.basename(duong_dan.split(":")[-1]), du_lieu)
     kq = goi(f"{GRAPH_VIDEO}/{PAGE_ID}/videos", tieu_de={"Content-Type": loai}, than=than)
     hen = f", hẹn giờ {hen_gio} (giờ VN)" if ts else ", đăng ngay"
     return f"Đã gửi video '{tieu_de}' (id {kq.get('id')}){hen}."
@@ -101,8 +115,7 @@ def dang_reels(duong_dan, mo_ta):
     bat_dau = goi(f"{GRAPH}/{PAGE_ID}/video_reels",
                   du_lieu={"upload_phase": "start", "access_token": TOKEN})
     vid = bat_dau["video_id"]
-    with open(duong_dan, "rb") as f:
-        du_lieu = f.read()
+    du_lieu = doc_file(duong_dan)
     goi(f"{RUPLOAD}/{vid}", than=du_lieu, phuong_thuc="POST", tieu_de={
         "Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(len(du_lieu))})
     goi(f"{GRAPH}/{PAGE_ID}/video_reels", du_lieu={
@@ -122,6 +135,17 @@ def chay_dong(dong):
     if lenh == "reels":
         duong_dan, mo_ta, *_ = cac_phan + [""]
         return dang_reels(duong_dan, mo_ta)
+    if lenh == "lich":
+        ds = json.load(open(phan_con.strip(), encoding="utf-8"))
+        kq = []
+        for m in ds:
+            try:
+                kq.append(dang_video(m["file"], m["tieu_de"], m["mo_ta"], m.get("gio", "")))
+            except Exception as e:
+                kq.append(f"LỖI '{m['tieu_de']}': {an_ma(str(e))}")
+        if any(k.startswith("LỖI") for k in kq):
+            raise RuntimeError("\n    ".join(kq))
+        return "\n    ".join(kq)
     return f"Không hiểu lệnh: {lenh}"
 
 

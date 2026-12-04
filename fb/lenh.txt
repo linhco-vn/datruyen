@@ -1,2 +1,3 @@
 # Lệnh đăng Facebook (xem cách viết ở đầu fb/fb.py). Sửa file này trên main là máy tự chạy.
-kiemtra
+# Đợt 1: 14 video có sẵn, mỗi tối 20h từ 05/12 đến 18/12/2026.
+lich fb/lich-dot-1.json
