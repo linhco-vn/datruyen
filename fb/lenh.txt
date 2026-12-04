@@ -1,0 +1,2 @@
+# Lệnh đăng Facebook (xem cách viết ở đầu fb/fb.py). Sửa file này trên main là máy tự chạy.
+kiemtra

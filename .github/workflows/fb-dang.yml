@@ -1,0 +1,42 @@
+# Đăng bài lên trang Facebook "Dạ Truyện - Kể Chuyện Đêm".
+# Chạy khi fb/lenh.txt thay đổi trên main (hoặc bấm tay). Cách viết lệnh: xem đầu fb/fb.py.
+# Mã trang lấy từ GitHub Secrets FB_PAGE_ID, FB_PAGE_TOKEN; kết quả ghi vào fb/ket-qua.txt.
+name: Đăng Facebook
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "fb/lenh.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fb-dang
+  cancel-in-progress: false
+
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Chạy lệnh đăng
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python3 fb/fb.py
+      - name: Lưu kết quả
+        if: always()
+        run: |
+          git config user.name "datruyen-bot"
+          git config user.email "applinhco@gmail.com"
+          git add fb/ket-qua.txt || true
+          git diff --cached --quiet && exit 0
+          git commit -m "Kết quả đăng Facebook"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
