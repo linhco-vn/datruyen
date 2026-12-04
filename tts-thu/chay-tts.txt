@@ -1,2 +1,6 @@
-# Chỉ chạy mẫu mở đầu Áo phơi qua đêm. Các tập cũ giữ trong lịch sử nhánh.
-tts-thu/kich-ban/ao-phoi-qua-dem-thu-mo-dau.txt tts-thu/kich-ban/phan-vai-ao-phoi-qua-dem-thu-mo-dau.json
+# 04/12: thử giọng miền Nam cho phim ngắn Áo phơi qua đêm
+tts-thu/kich-ban/ao-phoi/thu-ba-kim-thanh.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
+tts-thu/kich-ban/ao-phoi/thu-ba-thuc-doan.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
+tts-thu/kich-ban/ao-phoi/thu-vy-kim-thanh.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
+tts-thu/kich-ban/ao-phoi/thu-vy-my-duyen.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
+tts-thu/kich-ban/ao-phoi/thu-vy-thuy-dung.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json

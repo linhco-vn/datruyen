@@ -1,0 +1,36 @@
+{
+ "ke": {
+  "mau": "mau-ke",
+  "tempo": 0.87,
+  "temperature": 0.8
+ },
+ "ba-thuc-doan": {
+  "vieneu": "Thục Đoan",
+  "tempo": 0.88,
+  "temperature": 0.5,
+  "fx": "tram",
+  "gap": 0.6
+ },
+ "ba-kim-thanh": {
+  "vieneu": "Kim Thanh",
+  "tempo": 0.88,
+  "temperature": 0.5,
+  "fx": "tram",
+  "gap": 0.6
+ },
+ "vy-my-duyen": {
+  "vieneu": "Mỹ Duyên",
+  "tempo": 0.95,
+  "temperature": 0.5
+ },
+ "vy-kim-thanh": {
+  "vieneu": "Kim Thanh",
+  "tempo": 0.95,
+  "temperature": 0.5
+ },
+ "vy-thuy-dung": {
+  "vieneu": "Thùy Dung",
+  "tempo": 0.95,
+  "temperature": 0.5
+ }
+}
