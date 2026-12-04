@@ -1,3 +1,16 @@
-# Lần chạy 2026-12-05 00:29 (giờ VN)
-OK  | kiemtra
-    Mã trang dùng được. Trang: Dạ Truyện - Kể Chuyện Đêm (id 1513486705173121), người theo dõi: 0, lượt thích: 0, link: https://www.facebook.com/1513486705173121
+# Lần chạy 2026-12-05 06:53 (giờ VN)
+OK  | lich fb/lich-dot-1.json
+    Đã gửi video 'Ngôi mộ hướng Bắc - Phần 1' (id 1457493329696496), hẹn giờ 2026-12-05 20:00 (giờ VN).
+    Đã gửi video 'Tàu đến không có giờ | Lá thư chưa gửi trên sân ga cũ' (id 2952378801803776), hẹn giờ 2026-12-06 20:00 (giờ VN).
+    Đã gửi video 'Ngôi mộ hướng Bắc - Phần 2' (id 1678712023790666), hẹn giờ 2026-12-07 20:00 (giờ VN).
+    Đã gửi video 'Phòng nhìn ra biển đen | Hai cảnh biển sau cùng một ô cửa' (id 1729603532202800), hẹn giờ 2026-12-08 20:00 (giờ VN).
+    Đã gửi video 'Ngôi mộ hướng Bắc - Phần 3' (id 1080033415091123), hẹn giờ 2026-12-09 20:00 (giờ VN).
+    Đã gửi video 'Lưới kéo lên tiếng hát | Giọng người vợ đã mất giữa biển đêm' (id 4333595906938254), hẹn giờ 2026-12-10 20:00 (giờ VN).
+    Đã gửi video 'Cột mốc số bốn mươi | Con đèo khiến hành khách quên người thân' (id 1722904585832693), hẹn giờ 2026-12-11 20:00 (giờ VN).
+    Đã gửi video 'Tiếng mõ trong tháp khóa | Ba tiếng gõ giữa đêm mưa' (id 1160116186618388), hẹn giờ 2026-12-12 20:00 (giờ VN).
+    Đã gửi video 'Người dưới nền gạch | Tiếng hát chèo dưới sân đình' (id 1431608439048251), hẹn giờ 2026-12-13 20:00 (giờ VN).
+    Đã gửi video 'Đừng múc gàu thứ ba: dưới giếng có giọng anh đã mất' (id 2173637403265568), hẹn giờ 2026-12-14 20:00 (giờ VN).
+    Đã gửi video 'Buộc chỉ đỏ để quên kẻ thù, sáng ra không nhớ mặt con' (id 1703488204699159), hẹn giờ 2026-12-15 20:00 (giờ VN).
+    Đã gửi video 'Lúa không chịu chín, nửa đêm trong ruộng có tiếng đếm tiền' (id 4067712900203989), hẹn giờ 2026-12-16 20:00 (giờ VN).
+    Đã gửi video 'Qua đò gặp người đã chết — con nước đang dâng sau lưng' (id 1629916935028186), hẹn giờ 2026-12-17 20:00 (giờ VN).
+    Đã gửi video 'Tám người bưng tráp, chiếc thứ chín chứa tóc của ai?' (id 946491705214695), hẹn giờ 2026-12-18 20:00 (giờ VN).
