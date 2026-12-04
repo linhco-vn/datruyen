@@ -1,0 +1,4 @@
+# Thử giọng – ba-me-tram
+[vai:ba-me-tram] Vy ơi, lấy đồ vô con. Để ngoài đêm… người ta mượn mặc.
+[z:1.5]
+[vai:ba-me-tram] Người ta mặc rồi… mình đâu có mặc lại được.

@@ -32,5 +32,26 @@
   "vieneu": "Thùy Dung",
   "tempo": 0.95,
   "temperature": 0.5
+ },
+ "ba-me-tram": {
+  "mau": "mau-me-mebe",
+  "tempo": 0.88,
+  "denoise": false,
+  "temperature": 0.5,
+  "fx": "tram",
+  "gap": 0.6
+ },
+ "ba-me-cham": {
+  "mau": "mau-me-mebe",
+  "tempo": 0.9,
+  "denoise": false,
+  "temperature": 0.5,
+  "gap": 0.6
+ },
+ "vy-me": {
+  "mau": "mau-me-mebe",
+  "tempo": 1.0,
+  "denoise": false,
+  "temperature": 0.5
  }
 }

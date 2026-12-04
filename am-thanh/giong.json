@@ -1,203 +1,213 @@
 {
-  "ghi_chu": "Danh sách giọng dùng chung cho mọi truyện Dạ Truyện. 'mau' = giọng nhái từ giọng người nhà (đã đồng ý), file mẫu mã hóa ở am-thanh/giong/*.enc, khóa là secret GIONG_KEY. 'vieneu' = giọng có sẵn của VieNeu-TTS v3 Turbo.",
-  "cach_doc_mac_dinh": {
-    "tach_cau": true,
-    "cham": 0.87,
-    "nghi_giua_cau_giay": 0.38,
-    "ngung_giay": 1.0
+ "ghi_chu": "Danh sách giọng dùng chung cho mọi truyện Dạ Truyện. 'mau' = giọng nhái từ giọng người nhà (đã đồng ý), file mẫu mã hóa ở am-thanh/giong/*.enc, khóa là secret GIONG_KEY. 'vieneu' = giọng có sẵn của VieNeu-TTS v3 Turbo.",
+ "cach_doc_mac_dinh": {
+  "tach_cau": true,
+  "cham": 0.87,
+  "nghi_giua_cau_giay": 0.38,
+  "ngung_giay": 1.0
+ },
+ "mau": {
+  "ke": {
+   "file": "mau-ke.enc",
+   "mo_ta": "Nam trung niên, giọng chú – người kể",
+   "do_dai_mau_giay": 8.3,
+   "hop_vai": [
+    "người kể ngôi thứ nhất",
+    "người kể ngôi thứ ba"
+   ]
   },
-  "mau": {
-    "ke": {
-      "file": "mau-ke.enc",
-      "mo_ta": "Nam trung niên, giọng chú – người kể",
-      "do_dai_mau_giay": 8.3,
-      "hop_vai": [
-        "người kể ngôi thứ nhất",
-        "người kể ngôi thứ ba"
-      ]
-    },
-    "thanh-nien": {
-      "file": "mau-thanh-nien.enc",
-      "mo_ta": "Nam thanh niên",
-      "do_dai_mau_giay": 7.8,
-      "hop_vai": [
-        "con trai, cháu trai 18–35"
-      ]
-    },
-    "ba": {
-      "file": "mau-ba.enc",
-      "mo_ta": "Nữ già (bà)",
-      "do_dai_mau_giay": 3.4,
-      "hop_vai": [
-        "bà cụ, bà hàng xóm",
-        "bà Lài"
-      ]
-    },
-    "tre": {
-      "file": "mau-tre.enc",
-      "mo_ta": "Giọng trẻ, cao",
-      "do_dai_mau_giay": 7.8,
-      "hop_vai": [
-        "con gái, thiếu nữ",
-        "hồn ma nữ trẻ (kèm xử lý duoi-nuoc / thi-tham)"
-      ]
-    },
-    "ong-gia": {
-      "file": "mau-ong-gia.enc",
-      "mo_ta": "Nam già",
-      "do_dai_mau_giay": 7.6,
-      "hop_vai": [
-        "cụ ông, thầy già",
-        "cụ Cử",
-        "ông nội trong mơ (kèm giac-mo)"
-      ]
-    },
-    "nam-60": {
-      "file": "mau-nam-60.enc",
-      "mo_ta": "Nam khoảng 60 tuổi",
-      "do_dai_mau_giay": 2.3,
-      "can_them_mau": "mẫu ngắn hơn 3 giây, nên thu thêm 5–10 giây",
-      "hop_vai": [
-        "bố, ông trưởng họ",
-        "bố Hưng"
-      ],
-      "ghi_chu": "mẫu 2,3 giây – nhái khó ra chữ, không dùng; thay bằng 'bo'"
-    },
-    "nu-60": {
-      "file": "mau-nu-60.enc",
-      "mo_ta": "Nữ khoảng 60 tuổi",
-      "do_dai_mau_giay": 6.2,
-      "hop_vai": [
-        "mẹ, bà trung niên",
-        "mẹ Hưng"
-      ],
-      "ghi_chu": "nhái không giống mẫu (mẫu nhỏ, ồn) – không dùng"
-    },
-    "nam-40": {
-      "file": "mau-nam-40.enc",
-      "mo_ta": "Nam khoảng 40 tuổi",
-      "do_dai_mau_giay": 6.7,
-      "hop_vai": [
-        "đàn ông 35–50",
-        "thầy Lực (thử)"
-      ]
-    },
-    "nam-45": {
-      "file": "mau-nam-45.enc",
-      "mo_ta": "Nam khoảng 45 tuổi",
-      "do_dai_mau_giay": 7.0,
-      "hop_vai": [
-        "đàn ông 40–55",
-        "chú Ba (thử)"
-      ]
-    },
-    "nu-45": {
-      "file": "mau-nu-45.enc",
-      "mo_ta": "Nữ khoảng 45 tuổi",
-      "do_dai_mau_giay": 4.8,
-      "hop_vai": [
-        "phụ nữ 35–50",
-        "thím Ba"
-      ]
-    },
-    "nu-tre-2": {
-      "file": "mau-nu-tre-2.enc",
-      "mo_ta": "Nữ trẻ (mẫu 2)",
-      "do_dai_mau_giay": 6.0,
-      "hop_vai": [
-        "thiếu nữ, cô gái 16–25",
-        "cô gái dưới ao (thử)"
-      ]
-    },
-    "nu-tre": {
-      "file": "mau-nu-tre.enc",
-      "mo_ta": "Nữ trẻ",
-      "do_dai_mau_giay": 1.5,
-      "can_them_mau": "mẫu chỉ 1,5 giây, quá ngắn – cần 5–10 giây",
-      "hop_vai": [
-        "thiếu nữ"
-      ]
-    },
-    "me": {
-      "file": "mau-me.enc",
-      "mo_ta": "Nữ trung niên – giọng mẹ (mẫu thu lại, sạch)",
-      "do_dai_mau_giay": 6.0,
-      "cach_doc": {
-        "tempo": 1.0,
-        "denoise": false,
-        "temperature": 0.5
-      },
-      "hop_vai": [
-        "mẹ",
-        "mẹ Hưng (chốt)"
-      ]
-    },
-    "ong-2": {
-      "file": "mau-ong-2.enc",
-      "mo_ta": "Nam già – giọng ông nội (chốt)",
-      "do_dai_mau_giay": 6.8,
-      "cach_doc": {
-        "tempo": 0.92,
-        "denoise": true,
-        "temperature": 0.5,
-        "gap": 0.6
-      },
-      "hop_vai": [
-        "ông nội",
-        "cụ ông"
-      ]
-    },
-    "bo": {
-      "file": "mau-bo.enc",
-      "mo_ta": "Nam ~60, trầm – giọng bố (chốt)",
-      "do_dai_mau_giay": 10.7,
-      "cach_doc": {
-        "tempo": 0.95,
-        "denoise": false,
-        "temperature": 0.5,
-        "gap": 0.5
-      },
-      "hop_vai": [
-        "bố",
-        "ông trưởng họ"
-      ]
-    }
+  "thanh-nien": {
+   "file": "mau-thanh-nien.enc",
+   "mo_ta": "Nam thanh niên",
+   "do_dai_mau_giay": 7.8,
+   "hop_vai": [
+    "con trai, cháu trai 18–35"
+   ]
   },
-  "vieneu": {
-    "Thiền Tâm Đức": "Nam Bắc, kể chuyện, chậm – người kể dự phòng",
-    "Thiện Minh": "Nam Bắc, kể chuyện",
-    "Thanh Bình": "Nam Bắc, kể chuyện, trầm",
-    "Minh Đức": "Nam Bắc, giọng đọc tin, đều và lạnh – hợp vai phản diện điềm tĩnh (thầy Lực)",
-    "Phạm Tuyên": "Nam Bắc, tự nhiên",
-    "Xuân Vĩnh": "Nam Bắc, tự nhiên",
-    "Quốc Tuấn": "Nam Bắc, tự nhiên",
-    "Hải Đăng": "Nam Bắc, tự nhiên (giọng mặc định)",
-    "Adam bựa": "Nam Bắc, tự nhiên, suồng sã – vai phụ, người làng",
-    "Ngọc Linh": "Nữ Bắc, kể chuyện",
-    "Đoan Trang": "Nữ Bắc, tự nhiên",
-    "Ngọc Huyền": "Nữ Bắc, tự nhiên",
-    "Trúc Ly": "Nữ Bắc, tự nhiên, trẻ",
-    "Quỳnh Anh": "Nữ Bắc, đọc truyện",
-    "Mai Anh": "Nữ Bắc, đọc tin",
-    "Quang Sơn": "Nam Trung, tự nhiên",
-    "Ngọc Trân": "Nữ Trung, tự nhiên",
-    "Thái Sơn": "Nam Nam, kể chuyện",
-    "Đức Trí": "Nam Nam, đọc truyện",
-    "Minh Triết": "Nam Nam, đọc tin",
-    "Adam": "Nam Nam, tự nhiên",
-    "Thùy Dung": "Nữ Nam, đọc tin",
-    "Thục Đoan": "Nữ Nam, kể chuyện",
-    "Mỹ Duyên": "Nữ Nam, đọc truyện",
-    "Kim Thanh": "Nữ Nam, đọc truyện"
+  "ba": {
+   "file": "mau-ba.enc",
+   "mo_ta": "Nữ già (bà)",
+   "do_dai_mau_giay": 3.4,
+   "hop_vai": [
+    "bà cụ, bà hàng xóm",
+    "bà Lài"
+   ]
   },
-  "xu_ly_giong": {
-    "thi-tham": "chậm hơn, nhỏ hơn – lời thì thầm (câu *...*)",
-    "giac-mo": "tiếng vọng xa – lời trong mơ",
-    "duoi-nuoc": "chậm, lọc đục, vọng – hồn ma dưới nước",
-    "gia": "hạ giọng, chậm, run nhẹ – già hóa giọng có sẵn (nghe hơi giả, ưu tiên giọng mẫu)",
-    "gia-nhe": "già hóa nhẹ",
-    "tram": "hạ giọng một chút",
-    "cham": "chậm hơn – người thao túng, điềm tĩnh",
-    "dien-thoai": "lọc mỏng như qua điện thoại (chưa thử)"
+  "tre": {
+   "file": "mau-tre.enc",
+   "mo_ta": "Giọng trẻ, cao",
+   "do_dai_mau_giay": 7.8,
+   "hop_vai": [
+    "con gái, thiếu nữ",
+    "hồn ma nữ trẻ (kèm xử lý duoi-nuoc / thi-tham)"
+   ]
+  },
+  "ong-gia": {
+   "file": "mau-ong-gia.enc",
+   "mo_ta": "Nam già",
+   "do_dai_mau_giay": 7.6,
+   "hop_vai": [
+    "cụ ông, thầy già",
+    "cụ Cử",
+    "ông nội trong mơ (kèm giac-mo)"
+   ]
+  },
+  "nam-60": {
+   "file": "mau-nam-60.enc",
+   "mo_ta": "Nam khoảng 60 tuổi",
+   "do_dai_mau_giay": 2.3,
+   "can_them_mau": "mẫu ngắn hơn 3 giây, nên thu thêm 5–10 giây",
+   "hop_vai": [
+    "bố, ông trưởng họ",
+    "bố Hưng"
+   ],
+   "ghi_chu": "mẫu 2,3 giây – nhái khó ra chữ, không dùng; thay bằng 'bo'"
+  },
+  "nu-60": {
+   "file": "mau-nu-60.enc",
+   "mo_ta": "Nữ khoảng 60 tuổi",
+   "do_dai_mau_giay": 6.2,
+   "hop_vai": [
+    "mẹ, bà trung niên",
+    "mẹ Hưng"
+   ],
+   "ghi_chu": "nhái không giống mẫu (mẫu nhỏ, ồn) – không dùng"
+  },
+  "nam-40": {
+   "file": "mau-nam-40.enc",
+   "mo_ta": "Nam khoảng 40 tuổi",
+   "do_dai_mau_giay": 6.7,
+   "hop_vai": [
+    "đàn ông 35–50",
+    "thầy Lực (thử)"
+   ]
+  },
+  "nam-45": {
+   "file": "mau-nam-45.enc",
+   "mo_ta": "Nam khoảng 45 tuổi",
+   "do_dai_mau_giay": 7.0,
+   "hop_vai": [
+    "đàn ông 40–55",
+    "chú Ba (thử)"
+   ]
+  },
+  "nu-45": {
+   "file": "mau-nu-45.enc",
+   "mo_ta": "Nữ khoảng 45 tuổi",
+   "do_dai_mau_giay": 4.8,
+   "hop_vai": [
+    "phụ nữ 35–50",
+    "thím Ba"
+   ]
+  },
+  "nu-tre-2": {
+   "file": "mau-nu-tre-2.enc",
+   "mo_ta": "Nữ trẻ (mẫu 2)",
+   "do_dai_mau_giay": 6.0,
+   "hop_vai": [
+    "thiếu nữ, cô gái 16–25",
+    "cô gái dưới ao (thử)"
+   ]
+  },
+  "nu-tre": {
+   "file": "mau-nu-tre.enc",
+   "mo_ta": "Nữ trẻ",
+   "do_dai_mau_giay": 1.5,
+   "can_them_mau": "mẫu chỉ 1,5 giây, quá ngắn – cần 5–10 giây",
+   "hop_vai": [
+    "thiếu nữ"
+   ]
+  },
+  "me": {
+   "file": "mau-me.enc",
+   "mo_ta": "Nữ trung niên – giọng mẹ (mẫu thu lại, sạch)",
+   "do_dai_mau_giay": 6.0,
+   "cach_doc": {
+    "tempo": 1.0,
+    "denoise": false,
+    "temperature": 0.5
+   },
+   "hop_vai": [
+    "mẹ",
+    "mẹ Hưng (chốt)"
+   ]
+  },
+  "ong-2": {
+   "file": "mau-ong-2.enc",
+   "mo_ta": "Nam già – giọng ông nội (chốt)",
+   "do_dai_mau_giay": 6.8,
+   "cach_doc": {
+    "tempo": 0.92,
+    "denoise": true,
+    "temperature": 0.5,
+    "gap": 0.6
+   },
+   "hop_vai": [
+    "ông nội",
+    "cụ ông"
+   ]
+  },
+  "bo": {
+   "file": "mau-bo.enc",
+   "mo_ta": "Nam ~60, trầm – giọng bố (chốt)",
+   "do_dai_mau_giay": 10.7,
+   "cach_doc": {
+    "tempo": 0.95,
+    "denoise": false,
+    "temperature": 0.5,
+    "gap": 0.5
+   },
+   "hop_vai": [
+    "bố",
+    "ông trưởng họ"
+   ]
+  },
+  "me-mebe": {
+   "file": "mau-me-mebe.enc",
+   "mo_ta": "Nữ – 'Giọng mẹ' của dự án Mẹ & Bé (repo thuhal-mebe/mebe, video/giong/giong-me.wav)",
+   "do_dai_mau_giay": 5.3,
+   "hop_vai": [
+    "bà ngoại miền Nam (hạ trầm, chậm) – thử",
+    "phụ nữ trẻ/trung niên"
+   ],
+   "nguon": "Anh Đức gửi 04/12/2026, giọng của dự án Mẹ & Bé, dùng cho Dạ Truyện theo đồng ý của chủ dự án"
   }
+ },
+ "vieneu": {
+  "Thiền Tâm Đức": "Nam Bắc, kể chuyện, chậm – người kể dự phòng",
+  "Thiện Minh": "Nam Bắc, kể chuyện",
+  "Thanh Bình": "Nam Bắc, kể chuyện, trầm",
+  "Minh Đức": "Nam Bắc, giọng đọc tin, đều và lạnh – hợp vai phản diện điềm tĩnh (thầy Lực)",
+  "Phạm Tuyên": "Nam Bắc, tự nhiên",
+  "Xuân Vĩnh": "Nam Bắc, tự nhiên",
+  "Quốc Tuấn": "Nam Bắc, tự nhiên",
+  "Hải Đăng": "Nam Bắc, tự nhiên (giọng mặc định)",
+  "Adam bựa": "Nam Bắc, tự nhiên, suồng sã – vai phụ, người làng",
+  "Ngọc Linh": "Nữ Bắc, kể chuyện",
+  "Đoan Trang": "Nữ Bắc, tự nhiên",
+  "Ngọc Huyền": "Nữ Bắc, tự nhiên",
+  "Trúc Ly": "Nữ Bắc, tự nhiên, trẻ",
+  "Quỳnh Anh": "Nữ Bắc, đọc truyện",
+  "Mai Anh": "Nữ Bắc, đọc tin",
+  "Quang Sơn": "Nam Trung, tự nhiên",
+  "Ngọc Trân": "Nữ Trung, tự nhiên",
+  "Thái Sơn": "Nam Nam, kể chuyện",
+  "Đức Trí": "Nam Nam, đọc truyện",
+  "Minh Triết": "Nam Nam, đọc tin",
+  "Adam": "Nam Nam, tự nhiên",
+  "Thùy Dung": "Nữ Nam, đọc tin",
+  "Thục Đoan": "Nữ Nam, kể chuyện",
+  "Mỹ Duyên": "Nữ Nam, đọc truyện",
+  "Kim Thanh": "Nữ Nam, đọc truyện"
+ },
+ "xu_ly_giong": {
+  "thi-tham": "chậm hơn, nhỏ hơn – lời thì thầm (câu *...*)",
+  "giac-mo": "tiếng vọng xa – lời trong mơ",
+  "duoi-nuoc": "chậm, lọc đục, vọng – hồn ma dưới nước",
+  "gia": "hạ giọng, chậm, run nhẹ – già hóa giọng có sẵn (nghe hơi giả, ưu tiên giọng mẫu)",
+  "gia-nhe": "già hóa nhẹ",
+  "tram": "hạ giọng một chút",
+  "cham": "chậm hơn – người thao túng, điềm tĩnh",
+  "dien-thoai": "lọc mỏng như qua điện thoại (chưa thử)"
+ }
 }
