@@ -39,8 +39,10 @@ Chủ dự án: anh Trần Minh Đức (nói tiếng Việt, hay dùng điện t
 ## 4. Truyện bộ "Ngôi mộ hướng Bắc" (5 phần)
 - Phần 1 (web 30/11, YouTube đã đăng), Phần 2 (web 30/11), Phần 3 (web 01/12). Audio 1–3 đã làm lại bằng tiếng động thật (30/11).
 - Video + file txt tiêu đề/mô tả YouTube/TikTok đã gửi anh Đức cho cả 3 phần (mẫu: tiêu đề YouTube `Ngôi mộ hướng Bắc - Phần N | <tên phần>`).
-- CÒN LẠI: Phần 4 "Đêm thứ bảy", Phần 5 – cần: kịch bản audio (theo mẫu `kich-ban/ngoi-mo-huong-bac-tap-03.txt`, từ `ban-3-1/tap-0N.txt`),
-  danh sách cảnh `anh/canh-tap-0N.json` (16 cảnh), đọc giọng, vẽ ảnh (sau 9h30), `video-tap-0N.json`, dựng, đưa bản ngang lên web, viết txt đăng bài.
+- Phần 4 "Đêm thứ bảy", Phần 5 "Quay mặt về phương Nam" XONG (05/12): kịch bản audio tap-04/05, ảnh out-anh-tap-04/05, video-tap-04/05.json (nhánh tts-thu),
+  web 05/12 (tap.json so 29, 30). Truyện bộ đã ĐỦ 5 phần. Còn: anh Đức tự đăng YouTube/TikTok (txt đã gửi).
+- Facebook: trang "Dạ Truyện - Kể Chuyện Đêm" (id 1513486705173121). Công cụ `fb/fb.py` + `.github/workflows/fb-dang.yml` (main): sửa `fb/lenh.txt` là chạy;
+  mã ở Secrets FB_PAGE_ID/FB_PAGE_TOKEN; kết quả `fb/ket-qua.txt`. Đợt 1 đã hẹn giờ 20h mỗi tối 06–18/12 (`fb/lich-dot-1.json`).
 
 ## 5. Truyện lẻ (truyện ngắn)
 - Web có truyện lẻ 1–13 (từ YouTube) + DT0015–DT0025 (đưa lên web 30/11, video tạm `/video/dt00NN.mp4`) + "Suất chiếu cuối cùng" (từ YouTube).
