@@ -13,6 +13,9 @@
   reels  <đường dẫn file mp4 trong repo>  |  <mô tả>
       Đăng thước phim (video dọc).
 
+  xoa  <id video>
+      Xóa một video đã đăng hoặc đã hẹn giờ.
+
   lich  <file json>
       Đăng/hẹn giờ nhiều video theo danh sách [{"file","tieu_de","mo_ta","gio"}].
 
@@ -108,6 +111,13 @@ def dang_video(duong_dan, tieu_de, mo_ta, hen_gio=""):
     than, loai = multipart(truong, os.path.basename(duong_dan.split(":")[-1]), du_lieu)
     kq = goi(f"{GRAPH_VIDEO}/{PAGE_ID}/videos", tieu_de={"Content-Type": loai}, than=than)
     hen = f", hẹn giờ {hen_gio} (giờ VN)" if ts else ", đăng ngay"
+    if not ts:
+        try:
+            pl = goi(f"{GRAPH}/{kq.get('id')}?" + urllib.parse.urlencode(
+                {"fields": "permalink_url", "access_token": TOKEN})).get("permalink_url", "")
+            hen += f": https://www.facebook.com{pl}" if pl.startswith("/") else f": {pl}"
+        except Exception:
+            pass
     return f"Đã gửi video '{tieu_de}' (id {kq.get('id')}){hen}."
 
 
@@ -135,6 +145,10 @@ def chay_dong(dong):
     if lenh == "reels":
         duong_dan, mo_ta, *_ = cac_phan + [""]
         return dang_reels(duong_dan, mo_ta)
+    if lenh == "xoa":
+        vid = phan_con.strip()
+        goi(f"{GRAPH}/{vid}?" + urllib.parse.urlencode({"access_token": TOKEN}), phuong_thuc="DELETE")
+        return f"Đã xóa bài/video id {vid}."
     if lenh == "lich":
         ds = json.load(open(phan_con.strip(), encoding="utf-8"))
         kq = []

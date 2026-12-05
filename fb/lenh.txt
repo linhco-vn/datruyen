@@ -1,3 +1,4 @@
 # Lệnh đăng Facebook (xem cách viết ở đầu fb/fb.py). Sửa file này trên main là máy tự chạy.
-# Đợt 1: 14 video có sẵn, mỗi tối 20h từ 05/12 đến 18/12/2026.
-lich fb/lich-dot-1.json
+# Đăng thử ngay Phần 1 (bỏ lịch 20h hôm nay của nó để không bị đăng trùng).
+xoa 1457493329696496
+lich fb/dang-ngay.json
