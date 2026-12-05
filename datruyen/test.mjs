@@ -221,3 +221,14 @@ test("có YouTube thì bỏ video tạm", () => {
   assert.equal(data.tap[0].video, undefined);
   assert.equal(data.tap[1].video, "/video/a-02.mp4");
 });
+
+test("mergeFeed bỏ qua video gộp trọn bộ / tổng hợp", () => {
+  const data = { tong: 100, tap: [{ so: 1, ten: "Ngôi mộ hướng Bắc - Phần 1", ngay: "2026-11-30", bo: "Ngôi mộ hướng Bắc", phan: 1 }] };
+  const r = mergeFeed(data, [
+    { id: "aaaaaaaaaaa", title: "Ngôi mộ hướng Bắc - Trọn bộ 5 phần | Dạ Truyện", published: "2026-12-06T00:00:00Z" },
+    { id: "bbbbbbbbbbb", title: "Tổng hợp truyện ma nghe trước khi ngủ #1 | Dạ Truyện", published: "2026-12-06T00:00:00Z" },
+  ]);
+  assert.equal(r.added, 0);
+  assert.equal(r.linked, 0);
+  assert.equal(r.data.tap.length, 1);
+});

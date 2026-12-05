@@ -120,6 +120,8 @@ export function mergeFeed(data, entries) {
   let added = 0, linked = 0;
   for (const v of entries) {
     if (known.has(v.id)) continue;
+    // Video gộp (trọn bộ, tổng hợp nhiều truyện) chỉ để tích giờ xem trên YouTube, không thành một tập trên web.
+    if (/\b(tron bo|tong hop)\b/.test(foldTitle(v.title || ""))) continue;
     const info = parseTitle(v.title);
     if (!info.ten) continue;
     const key = foldTitle(info.ten);
