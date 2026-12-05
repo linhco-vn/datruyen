@@ -28,4 +28,6 @@
 ## Trạng thái
 - Phần 1: duyệt có điều kiện (8,6/10), đã chỉnh nhẹ → `phan-1.txt` (bản chính thức).
 - Phần 2: đã sửa theo phản biện (8,4/10) → `phan-2.txt`. Quạt nan đã bị Khải bẻ đốt (phần 4 có thể cho nó xuất hiện lại nguyên vẹn).
-- Phần 3: bản nháp gửi nghiệm thu → `phan-3.txt`.
+- Phần 2: duyệt 9/10, đã chỉnh nhẹ (ô, công an xã, lời Tí).
+- Phần 3: duyệt có điều kiện 8,5/10, đã chỉnh (giao kèo nhà ông Tư, sổ 6 nhà, cửa sau, câu kết).
+- Phần 4: bản nháp gửi nghiệm thu → `phan-4.txt`. Còn nợ lộc 2 (bà Thoa chưa nhận) và lộc 1 (bằng người).
