@@ -1,4 +1,3 @@
-# 04/12: thử giọng mẹ (Mẹ & Bé) cho Áo phơi qua đêm
-tts-thu/kich-ban/ao-phoi/thu-ba-me-tram.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
-tts-thu/kich-ban/ao-phoi/thu-ba-me-cham.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
-tts-thu/kich-ban/ao-phoi/thu-vy-me.txt tts-thu/kich-ban/ao-phoi/phan-vai-thu.json
+# 05/12: Ngôi mộ hướng Bắc phần 4, 5
+tts-thu/kich-ban/ngoi-mo-huong-bac-tap-04.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+tts-thu/kich-ban/ngoi-mo-huong-bac-tap-05.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json

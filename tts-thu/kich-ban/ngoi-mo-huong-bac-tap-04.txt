@@ -1,0 +1,113 @@
+# Kịch bản audio – Ngôi mộ hướng Bắc, Tập 4 (từ bản 3.1). Cú pháp: am-thanh/README.md
+[sfx:dao-dau-kinh-di|0.6|0-6|]
+[ke] Ngôi mộ hướng Bắc. Tập bốn: Đêm thứ bảy.
+[z:1.2]
+[nen:gio-dem-that|0.06]
+[ke] Tôi lùi khỏi bụi chuối, chân giẫm phải một cành khô. Rắc. Ngoài cổng, một gã xăm trổ đứng bật dậy. Trong nhà, giọng thầy Lực vẫn bình thản đến lạ:
+[vai:luc|thi-tham] Kệ nó. Nó chạy đằng trời.
+[ke] Rồi tôi chạy.
+[sfx:buoc-chan-that|0.5|0-5|]
+(ngừng)
+
+[ke] Tôi băng qua vườn sau, lội qua con mương cạn, chạy một mạch về nhà. Suốt quãng đường, sau lưng tôi có tiếng nước nhỏ giọt.
+[sfx:nuoc-nho-giot-that|0.6|0-5|]
+[ke] Tí tách. Tí tách. Tôi dừng, tiếng ấy dừng. Tôi chạy, tiếng ấy lại theo, không nhanh không chậm.
+[nen:het]
+
+[ke] Về đến nhà, đèn bật sáng trưng. Mẹ nằm trên giường, sốt cao, người run lẩy bẩy. Bố ngồi cạnh, tay lành chườm khăn. Mẹ cứ lẩm bẩm một câu, lặp đi lặp lại:
+[vai:me|thi-tham] Mở cửa cho ông... ông lạnh...
+[z:0.6]
+[vai:me|thi-tham] Mở cửa cho ông... ông lạnh...
+
+[ke] Tôi gọi xe đưa mẹ lên trạm xá. Mẹ được khám, được cho thuốc, nằm lại theo dõi đến sáng. Gần trưa thì cơn sốt lui, bác sĩ cho về nhưng dặn phải nằm nghỉ. Ngồi bên giường mẹ, tôi đếm. Đêm bốc mộ là đêm thứ nhất. Đêm qua là đêm thứ năm. Còn đêm nay. Và đêm mai.
+(ngừng)
+
+[ke] Đưa mẹ về xong, tôi sang nhà chú Ba. Chú ngồi một mình ở hiên, ấm trà nguội ngắt, mắt đỏ ngầu như cả đêm không ngủ. Tôi không vòng vo. Tôi kể những gì tôi nghe được qua cửa sổ, đưa chú xem tấm ảnh chụp giấy vay.
+[ke] Cháu biết thầy Lực là chủ nợ của chú. Cụ Cử bảo phải rút cái đinh ở chân mộ ông. Và người phải rút là chú.
+[ke] Mặt chú tái đi, rồi đỏ lên.
+[vai:chu-ba] Mày đi lục nhà tao?
+[ke] Thím đưa cháu xem.
+[ke] Chú đứng bật dậy, giọng lạc hẳn.
+[vai:chu-ba] Mày thì biết cái gì! Tao trở mặt với nó là mất nhà. Vợ con tao ra đường. Mày ở Hà Nội, có phải sống ở cái làng này đâu!
+[ke] Thím chạy ra kéo tay chú. Chú gạt đi, đẩy tôi ra khỏi cổng, đóng sầm lại. Qua khe cổng, tôi thấy chú đứng sững giữa sân, hai tay ôm lấy đầu.
+(ngừng)
+
+[nen:gio-dem-that|0.05]
+[ke] Đêm thứ sáu, bố bảo bố thức canh tôi, như lời cụ Cử dặn. Năm đêm rồi tôi chưa có lấy một giấc trọn. Tôi nằm ở gian ngoài, bố ngồi ghế tựa cạnh cửa, cánh tay bó bột gác lên đùi. Tôi nhớ tiếng gió lùa qua khe cửa, nhớ đốm thuốc lá của bố lập lòe. Rồi tôi không nhớ gì nữa.
+[nen:het]
+[z:1.0]
+[nen:ech-nhai-that|0.05]
+[ke] Tôi tỉnh vì lạnh. Cái lạnh ngấm từ hai bàn chân lên, như có ai lấy nước đá xoa dần lên người. Trên đầu là trời đêm, không phải trần nhà. Dưới chân là bùn. Tôi đang đứng trong ao đìa, cách bờ chừng bốn năm bước, nước ngập tới đầu gối.
+[ke] Tôi không nhớ mình đã ra khỏi nhà, đã đi qua cánh đồng thế nào.
+(ngừng)
+[ke] Từ giữa ao vọng lại một giọng rất khẽ. Không phải giọng ông. Giọng một đứa con gái.
+[z:0.6]
+[vai:co-gai|duoi-nuoc] Xuống đây... dưới này ấm lắm...
+[z:0.8]
+[sfx:loi-nuoc-that|0.5|0-4|]
+[ke] Chân tôi bước thêm một bước. Rồi một bước nữa. Nước lên tới bụng. Đầu tôi bảo dừng lại, mà hai chân cứ như của ai khác, cứ bước về chỗ sâu. Bùn dưới đáy mềm và ấm, như đang mời.
+[sfx:tim-dap-that|0.3||]
+[ke] Rồi cổ áo tôi bị túm chặt. Một bàn tay lạnh buốt. Qua lớp vải, tôi cảm thấy rõ từng đốt xương. Nó giật tôi ngược lại.
+[sfx:loi-nuoc-that|0.7|0-3|]
+[ke] Tôi ngã ngửa xuống nước, sặc, bị lôi giật lùi từng đoạn, gót chân cày trong bùn, cho đến khi lưng tôi đập vào bờ đất.
+(ngừng)
+[ke] Tôi bò lên, quay lại. Không có ai. Chỉ có tiếng nước tí tách nhỏ dần về phía cánh đồng, phía gò mộ.
+[sfx:nuoc-nho-giot-that|0.4|0-4|]
+[nen:het]
+
+[ke] Một lúc sau thì có đèn pin chạy tới. Sau này mẹ kể, con chó vàng cào cửa buồng, sủa váng lên.
+[sfx:cho-sua-that|0.35|0-3|]
+[ke] Mẹ chạy ra thì thấy bố ngủ gục trên ghế, cửa mở toang, then đã bị rút như đêm thứ hai, giường tôi trống trơn. Con chó cứ chạy ra đồng rồi lại quay về sủa, như dẫn đường. Mẹ, mới từ trạm xá về được nửa ngày, khoác vội cái áo bông, chạy theo nó. Đến bờ ao, thấy tôi, mẹ khuỵu xuống, ôm chặt lấy tôi, không khóc thành tiếng được.
+[ke] Bố đến sau, thở dốc. Bố quỳ xuống bùn, bàn tay lành sờ khắp mặt tôi, như để chắc là tôi vẫn còn đây.
+(ngừng)
+
+[ke] Chiều ngày thứ bảy, chú Ba tự sang.
+[ke] Chú đứng ở cổng rất lâu. Áo chú vẫn là cái áo hôm qua, nhàu nát, như cả đêm không cởi ra. Rồi chú vào, quỳ sụp xuống trước mặt bố.
+[vai:chu-ba] Em sai rồi anh ơi.
+[z:0.8]
+[ke] Đêm qua, ba giờ, cổng nhà chú cũng vang ba tiếng gõ.
+[sfx:go-cua-that|0.45||lowpass=f=2500]
+[ke] Rồi chú mơ thấy ông. Ông không mắng. Ông chỉ hỏi:
+[vai:ong|giac-mo] Con có lạnh không?
+[ke] Chú tỉnh dậy, ngồi đến sáng.
+(ngừng)
+
+[ke] Chú kể hết. Làm ăn thua lỗ, chú vay của thầy Lực, lãi mẹ đẻ lãi con. Thầy bày cho chú cách lấy mảnh đất mặt đường: bịa chuyện kỵ nhánh trưởng, rồi làm mộ cho chắc ăn. Chính chú trả tiền để thợ của thầy đổ hai can nước vào mộ cũ. Mộ cũ chỉ là mộ đất, nghĩa địa lại xa nhà. Thợ ra từ tờ mờ sáng, lúc nghĩa địa vắng người. Chú đã ký giấy cam kết, đất về tên chú thì sang ngay cho thầy để trừ nợ.
+[vai:chu-ba] Thầy bảo chỉ cho anh sợ thôi. Em cứ nghĩ là chuyện mê tín vớ vẩn.
+[ke] Bố nhìn em trai rất lâu. Bố không đỡ chú dậy. Bố chỉ nói:
+[vai:bo] Đêm nay chú ra mộ. Tha hay không, để sau.
+(ngừng)
+
+[ke] Chiều, tôi chở xẻng, đá cuội, than và đất khô ra để sẵn ở đầu bờ ruộng. Chạng vạng, tôi qua đò đón cụ Cử. Cụ không để tôi nói hết.
+[vai:cu-cu] Ta đi. Năm lũ ấy ông cháu cõng ta qua dòng nước. Lần này ta không im nữa.
+[ke] Trên đò, cụ dặn thêm một điều:
+[vai:cu-cu] Trong gói ấy có gì thuộc về ai, thì người ấy giữ. Đừng để lọt tay.
+(ngừng)
+
+[nen:gio-thoi-that|0.07]
+[ke] Mười một giờ đêm, chúng tôi ra đồng. Tôi dìu cụ Cử đi trên bờ ruộng trơn. Chú Ba vác xẻng và mấy bao đồ từ đầu bờ vào gò, đi lại hai chuyến. Bố đi sau cùng, tay lành xách đèn dầu, nách kẹp bó hương. Gió mỗi lúc một to. Mây đen kéo kín mặt trăng.
+[ke] Cụ Cử thắp hương, khấn rất khẽ, rồi bảo:
+[vai:cu-cu] Đào ở chân mộ. Chỗ đất bị xới.
+[sfx:cuoc-dat-that|0.5|0-4|]
+[ke] Tôi và chú Ba đào. Mỗi nhát xẻng, chú lại ngẩng lên nhìn về phía đường cái, như sợ có ánh đèn xe. Gần một giờ sáng, hố đã sâu ngang khuỷu tay. Thì từ phía bờ ruộng, một luồng đèn pin rọi thẳng vào chúng tôi.
+[sfx:tim-dap-that|0.3||]
+[ke] Thầy Lực bước tới, lần này không còn giọng ôn tồn.
+[vai:luc] Ba! Mày đứng lên. Mày quên tờ giấy mày ký rồi à? Mày động vào đây, sáng mai người của tao đến nhà mày.
+[ke] Chú Ba đứng lên thật. Nhưng chú bước tới, đứng chắn giữa thầy Lực và cái hố, chỗ tôi đang quỳ.
+[vai:chu-ba] Thầy về đi.
+[ke] Thầy Lực định vòng qua. Chú Ba túm lấy cổ tay ông ta. Hai người giằng nhau trên mép gò, cái đèn pin văng xuống ruộng. Cụ Cử không nhúc nhích, chỉ nói, giọng không to mà lạnh như nước giếng:
+[vai:cu-cu] Lực. Ba mươi năm trước, ở làng Vân, mày cũng đứng thế này.
+[ke] Thầy Lực khựng lại. Chỉ một nhịp. Nhưng đủ để chú Ba đẩy ông ta ngã ngồi xuống bùn.
+(ngừng)
+
+[sfx:cuoc-dat-that|0.45|0-2|]
+[ke] Lưỡi xẻng của tôi chạm vào một vật cứng. Tôi bới bằng tay. Một gói vải đỏ đã thâm đen, buộc chỉ. Xuyên qua giữa gói là một cái đinh sắt dài, gỉ sét, cắm sâu xuống đất về phía chân tiểu.
+[ke] Cái đinh. Ông đã nói về nó trong mơ.
+[ke] Chú Ba quỳ xuống, hai tay nắm đầu đinh, nghiến răng kéo. Đất như níu lại. Chú kéo lần thứ hai, gân cổ nổi lên. Lần thứ ba, cái đinh bật ra, kéo theo một vệt nước đen từ dưới lỗ trào lên.
+[sfx:vut-ma|0.3||]
+[ke] Tôi cởi nút chỉ, mở lớp vải. Bên trong là một tấm ảnh, ướt nhèo, nhưng vẫn nhìn rõ.
+[nen:het]
+[z:1.2]
+[sfx:tim-dap-that|0.35||]
+[ke] Đó là ảnh của tôi.
+[z:2.5]

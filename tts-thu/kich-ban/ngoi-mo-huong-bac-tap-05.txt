@@ -1,0 +1,108 @@
+# Kịch bản audio – Ngôi mộ hướng Bắc, Tập 5 (từ bản 3.1). Cú pháp: am-thanh/README.md
+[sfx:dao-dau-kinh-di|0.6|0-6|]
+[ke] Ngôi mộ hướng Bắc. Tập năm: Quay mặt về phương Nam.
+[z:1.2]
+[nen:gio-thoi-that|0.06]
+[ke] Tấm ảnh chụp tôi ở đám cưới đứa em họ hồi đầu năm. Tôi đang cười. Ngay giữa ngực tôi là một lỗ thủng, chỗ cái đinh vừa xuyên qua.
+(ngừng)
+[ke] Chú Ba nhìn tấm ảnh, kêu lên một tiếng như bị ai đấm vào bụng.
+[vai:chu-ba] Ảnh này... ảnh trong máy tôi. Hôm ấy thầy mượn máy, bảo để xem ngày giờ...
+[ke] Chú quay sang thầy Lực.
+[vai:chu-ba] Thầy bảo chỉ cho anh tôi sợ thôi cơ mà! Sao lại là thằng Hưng?
+[ke] Đất kỵ nhánh trưởng, ai giữ thì nhà có tang. Đến lúc ấy tôi mới hiểu, cái tang ấy đã được chọn sẵn tên người.
+(ngừng)
+
+[ke] Thầy Lực ngồi dưới bùn, phủi tay, rồi cười. Tiếng cười bình thản như đêm bốc mộ.
+[vai:luc] Cậu là người có học. Cậu tin một tấm ảnh với một cái đinh giết được người à?
+[ke] Ông ta quay sang chú Ba.
+[vai:luc] Còn mày, nghĩ cho kỹ. Sáng mai mày lấy gì trả tao? Thằng cháu mày thì có đất. Mày có gì?
+[ke] Tôi nhìn thẳng vào ông ta. Cháu không cần tin. Cháu chỉ cần biết thầy muốn gì. Và cháu biết rồi.
+[sfx:vut-bay-that|0.4||]
+[ke] Thầy Lực bỗng chồm dậy, lao vào tôi, chộp lấy tấm ảnh. Tôi nhớ lời cụ Cử dặn trên đò. Tôi nắm chặt. Góc ảnh rách toạc trong tay ông ta. Tôi nhét phần còn lại vào túi áo ngực, cài khuy. Chú Ba từ phía sau quật ông ta ngã sấp xuống bùn, đè lên lưng.
+[vai:chu-ba] Nhà tôi, ông cứ lấy. Cháu tôi thì không.
+[ke] Chú nói, thở hồng hộc.
+(ngừng)
+
+[ke] Cụ Cử nghiêng đầu về phía tôi.
+[vai:cu-cu] Mấy giờ rồi?
+[ke] Một giờ năm mươi ạ.
+[vai:cu-cu] Đinh rút rồi, ông cháu được thả. Nhưng mộ còn nhìn ra ao thì đường còn mở. Đến ba giờ, có thằng Lực hay không, nước vẫn lên. Mà ảnh cháu đã bị đóng vào đó rồi. Còn hơn một tiếng.
+[nen:het]
+(ngừng)
+
+[nen:mua-roi-that|0.06]
+[ke] Chú Ba lấy sợi dây gai buộc bao than, trói hai tay thầy Lực lại. Bố cầm đèn đứng canh. Ông ta ngồi im, không nói, mắt cứ nhìn về phía Bắc. Tôi và chú Ba đào xuống huyệt. Mưa bắt đầu lắc rắc, rồi nặng hạt dần. Đất mới đắp tuần trước còn tơi, nhưng càng xuống sâu càng quánh lại, mỗi xẻng nặng như một tảng.
+[sfx:cuoc-dat-that|0.5|0-4|]
+[ke] Hai giờ hai mươi, lưỡi xẻng chạm vào nắp tiểu sành. Tôi nhảy xuống, ôm tiểu lên. Tiểu lạnh như vừa vớt dưới nước. Chú Ba đỡ lấy, đặt lên mép huyệt. Tôi ở lại dưới, xếp đá cuội, rải than, phủ đất khô.
+(ngừng)
+[ke] Rồi tôi thấy chân mình ướt.
+[sfx:nuoc-nho-giot-that|0.5|0-4|]
+[ke] Nước rỉ ra từ vách huyệt phía Bắc. Không phải nước mưa trên miệng hố chảy xuống, mà từ trong lòng đất thấm ra, đen và buốt. Ba vách kia vẫn khô. Đêm bốc mộ, nước nằm trong quan tài vì có người đổ. Nước này không ai đổ cả. Nó tự rỉ ra từ trong đất.
+[ke] Nước lên tới mắt cá, rồi tới bắp chân. Từ phía ao, qua tiếng mưa, có một giọng rất khẽ:
+[z:0.5]
+[vai:co-gai|duoi-nuoc] Xuống đây...
+[z:0.8]
+[sfx:tim-dap-that|0.3||]
+[ke] Hai chân tôi tê dại, như bị ai nắm cổ chân kéo xuống. Tôi áp tay lên ngực. Tấm ảnh vẫn nằm trong túi áo, lạnh ngắt. Cụ Cử quỳ ở mép huyệt, gọi to:
+[vai:cu-cu] Đặt tiểu xuống, quay cho đúng rồi hẵng lên!
+[ke] Cụ chìa cái la bàn cho tôi.
+[vai:cu-cu] Mắt ta không thấy kim nữa. Cháu đọc.
+[ke] Bố quỳ xuống, giơ đèn sát mặt la bàn. Mưa quất vào mặt kính. Cái kim run lên, chao qua chao lại. Chú Ba hạ tiểu xuống tay tôi. Tôi ôm lấy nó, nước đã lên tới đầu gối, cố giữ mắt trên cái kim.
+[vai:cu-cu] Đầu tiểu về Bắc. Mặt nhìn về Nam.
+[ke] Kim run một lúc, rồi đứng yên. Tôi xoay tiểu theo kim, từng chút một, cho đến khi mặt tiểu quay đúng về phía làng.
+(ngừng)
+[ke] Nước ngừng dâng. Rồi nó rút. Không chảy đi đâu cả, chỉ thấm ngược vào vách đất, như chưa từng có.
+(ngừng)
+
+[ke] Từ lúc tôi xuống huyệt, không ai nhìn đến ông ta nữa. Cả bố cũng đã quay đèn xuống, soi cho tôi. Rồi sau lưng tôi có tiếng dây gai tuột. Thầy Lực đã đứng dậy. Ông ta không nhìn chúng tôi. Ông ta nhìn về phía ao.
+[sfx:sam-gan|0.5||]
+[ke] Một tia chớp lóe lên, rọi trắng cả cánh đồng. Trong khoảnh khắc ấy, tôi thấy, hoặc tưởng là mình thấy, một bóng người gầy, lưng còng, đứng giữa gò mộ và cái ao, quay lưng về phía chúng tôi. Xa hơn, ở mép ao, có một bóng nhỏ hơn, như một đứa con gái. Rồi tối sầm. Tiếng sấm ầm ầm lăn tới sau đó.
+[sfx:sam-xa|0.45||]
+[ke] Thầy Lực bật ra một tiếng kêu, nghẹn lại trong cổ. Rồi ông ta đi về phía ao. Không phải bỏ chạy. Ông ta đi như tôi đã đi đêm qua, hai tay buông thõng, từng bước một.
+[ke] Chú Ba định đuổi theo. Cụ Cử nắm lấy ống quần chú.
+[vai:cu-cu] Đường ấy giờ là đường của nó. Ai bước theo là bước vào. Đắp mộ cho xong đã.
+(ngừng)
+
+[ke] Chúng tôi đắp đất trong mưa. Ba giờ kém năm, ngôi mộ đã liền. Không ai bảo ai, cả bốn người cùng đứng im. Tôi nhìn màn hình điện thoại. Ba giờ.
+[nen:het]
+[z:1.0]
+[ke] Tôi quỳ xuống, áp tai vào mặt đất ướt. Tôi chờ.
+[z:2.0]
+[ke] Lần này không có tiếng gõ nào. Chỉ có một sự yên lặng rất ấm.
+(ngừng)
+[ke] Chú Ba quỳ xuống bên cạnh, dập đầu ba cái xuống bùn, khóc như đứa trẻ. Bố đứng nhìn rất lâu, rồi đặt bàn tay lành lên vai em trai. Chỉ một lúc, rồi bố rút tay về.
+[ke] Sau đó, chú Ba và tôi cầm đèn ra bờ ao. Chúng tôi gọi tên thầy Lực, soi khắp mặt nước, không ai trả lời. Mưa to, đèn pin chỉ rọi được vài bước. Chú Ba chạy đi đánh thức mấy nhà gần ao, nhờ người tìm giúp.
+[ke] Gần năm giờ chúng tôi mới về đến nhà. Mẹ ngồi ở hiên, áo bông trùm kín người, mắt nhìn ra cổng. Thấy tôi, mẹ chỉ nói một câu:
+[vai:me] Đêm nay không ai gõ cửa.
+(ngừng)
+
+[ke] Trời vừa hửng, mấy người đi tìm thấy thầy Lực bám vào gốc cây gáo bên bờ ao, nước ngập ngang ngực. Tôi chạy ra đến nơi thì người ta vừa kéo được ông ta lên. Mặt ông ta tím tái, hàm răng va vào nhau lập cập. Ông ta nhìn tôi như không nhận ra tôi là ai. Miệng ông ta chỉ lặp đi lặp lại:
+[vai:luc|thi-tham] Lạnh... nó kéo chân tôi... lạnh...
+(ngừng)
+
+[ke] Mấy hôm sau, chú Ba cùng thím mang tờ giấy vay và tờ cam kết lên công an huyện trình báo. Tôi đi cùng. Nghe nói về sau có thêm bốn nhà ở mấy làng quanh đấy cũng tìm đến. Nhà nào từng được thầy Lực xem đất, cũng từng vay tiền của ông ta. Chuyện ấy vẫn đang được giải quyết. Tôi không biết rồi sẽ ra sao.
+[ke] Bố lên xã rút hồ sơ. Mảnh đất mặt đường vẫn là đất của nhánh trưởng. Chú Ba bán mảnh vườn của chính mình để lo khoản tiền gốc.
+[ke] Cụ Cử mang tấm ảnh lên đền, đốt trước mặt tôi. Còn cái đinh, cụ bọc vào một mảnh vải mới, chôn dưới gốc đa sau đền.
+[ke] Còn mẹ, khỏe lại được ít hôm, mẹ thay bát hương mới trên ban thờ. Rồi một buổi chiều, tôi thấy mẹ ra bờ ao đìa, thắp ba nén hương, đặt một đĩa xôi. Tôi hỏi mẹ cúng ai. Mẹ bảo:
+[vai:me] Đứa con gái ấy cũng là con nhà người ta.
+(ngừng)
+
+[nen:de-keu-that|0.04]
+[ke] Tròn bốn mươi chín ngày sau đêm ấy, tôi mơ thấy ông lần cuối.
+[ke] Trời nắng. Ông đi trên bờ đê, quần áo khô ráo, vác cái cuốc trên vai như những ngày còn đi làm đồng. Ông quay lại, cười, vẫy tay.
+[vai:ong|giac-mo] Ông đi đây. Cháu về đi. Nhớ thắp hương cho ông.
+[z:0.8]
+[ke] Tôi tỉnh dậy, nước mắt ướt gối, hai bàn chân ấm như vừa được ủ trong vạt áo bông. Lúc ấy là ba giờ sáng. Không có tiếng gõ nào.
+[nen:het]
+(ngừng)
+
+[ke] Đến Tết, cả họ về đông đủ. Chú Ba đứng trước cả họ, kể lại hết, không giấu một chữ. Tối hôm ấy, bố mới sang nhà chú, mang theo chai rượu, ngồi đến khuya.
+[nen:ech-nhai-that|0.04]
+[ke] Giờ tháng nào tôi cũng về quê. Ao đìa nhà ông Khoát, người ta đã lấp đi một nửa. Nhưng có những tối đi ngang qua đó, tôi vẫn nghe dưới mặt nước có tiếng ai gọi rất khẽ. Gọi một cái tên.
+[z:1.2]
+[ke] Không phải tên tôi nữa.
+[nen:het]
+[z:1.5]
+[sfx:chuong-chua|0.4||]
+[ke] Ngôi mộ hướng Bắc. Hết.
+[z:2.5]
