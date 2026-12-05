@@ -1,0 +1,156 @@
+{
+ "ten": "ngoi-mo-huong-bac-tap-05",
+ "thu_muc_ra": "/tmp/video-tap-05",
+ "am_thanh": "out/ngoi-mo-huong-bac-tap-05.mp3",
+ "phu_de": "out/ngoi-mo-huong-bac-tap-05.srt",
+ "tieu_de": "NGÔI MỘ HƯỚNG BẮC",
+ "phu_tieu_de": "Tập 5 · Quay mặt về phương Nam",
+ "the_ket": [
+  [
+   "Hết tập 5",
+   "Tieu"
+  ],
+  [
+   "Hết truyện",
+   "Phu"
+  ],
+  [
+   "Nghe trọn bộ tại",
+   "Phu"
+  ],
+  [
+   "datruyen.linhco.vn",
+   "Phu"
+  ]
+ ],
+ "canh": [
+  {
+   "anh": "01-anh-thung",
+   "doan": "",
+   "anh_ngang": "out-anh-tap-05/01-anh-thung-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/01-anh-thung-doc.jpg",
+   "tim": null,
+   "luc": 0.0
+  },
+  {
+   "anh": "02-luc-ngoi-bun",
+   "doan": "Thầy Lực ngồi dưới bùn",
+   "anh_ngang": "out-anh-tap-05/02-luc-ngoi-bun-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/02-luc-ngoi-bun-doc.jpg",
+   "tim": "Thầy Lực ngồi dưới bùn",
+   "luc": 44.28
+  },
+  {
+   "anh": "03-giang-anh",
+   "doan": "chộp lấy tấm ảnh",
+   "anh_ngang": "out-anh-tap-05/03-giang-anh-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/03-giang-anh-doc.jpg",
+   "tim": "chộp lấy tấm ảnh",
+   "luc": 80.87
+  },
+  {
+   "anh": "04-troi-tay",
+   "doan": "trói hai tay thầy Lực",
+   "anh_ngang": "out-anh-tap-05/04-troi-tay-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/04-troi-tay-doc.jpg",
+   "tim": "trói hai tay thầy Lực",
+   "luc": 124.8
+  },
+  {
+   "anh": "05-dao-huyet-mua",
+   "doan": "đào xuống huyệt",
+   "anh_ngang": "out-anh-tap-05/05-dao-huyet-mua-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/05-dao-huyet-mua-doc.jpg",
+   "tim": "đào xuống huyệt",
+   "luc": 135.94
+  },
+  {
+   "anh": "06-tieu-sanh",
+   "doan": "nắp tiểu sành",
+   "anh_ngang": "out-anh-tap-05/06-tieu-sanh-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/06-tieu-sanh-doc.jpg",
+   "tim": "nắp tiểu sành",
+   "luc": 152.13
+  },
+  {
+   "anh": "07-nuoc-ri-vach",
+   "doan": "Nước rỉ ra từ vách huyệt",
+   "anh_ngang": "out-anh-tap-05/07-nuoc-ri-vach-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/07-nuoc-ri-vach-doc.jpg",
+   "tim": "Nước rỉ ra từ vách huyệt",
+   "luc": 174.71
+  },
+  {
+   "anh": "08-la-ban",
+   "doan": "Cụ chìa cái la bàn",
+   "anh_ngang": "out-anh-tap-05/08-la-ban-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/08-la-ban-doc.jpg",
+   "tim": "Cụ chìa cái la bàn",
+   "luc": 223.11
+  },
+  {
+   "anh": "09-tia-chop",
+   "doan": "Một tia chớp lóe lên",
+   "anh_ngang": "out-anh-tap-05/09-tia-chop-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/09-tia-chop-doc.jpg",
+   "tim": "Một tia chớp lóe lên",
+   "luc": 283.05
+  },
+  {
+   "anh": "10-luc-di-ve-ao",
+   "doan": "ông ta đi về phía ao",
+   "anh_ngang": "out-anh-tap-05/10-luc-di-ve-ao-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/10-luc-di-ve-ao-doc.jpg",
+   "tim": "ông ta đi về phía ao",
+   "luc": 315.27
+  },
+  {
+   "anh": "11-mo-da-lien",
+   "doan": "ngôi mộ đã liền",
+   "anh_ngang": "out-anh-tap-05/11-mo-da-lien-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/11-mo-da-lien-doc.jpg",
+   "tim": "ngôi mộ đã liền",
+   "luc": 336.7
+  },
+  {
+   "anh": "12-me-hien-sang",
+   "doan": "Mẹ ngồi ở hiên",
+   "anh_ngang": "out-anh-tap-05/12-me-hien-sang-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/12-me-hien-sang-doc.jpg",
+   "tim": "Mẹ ngồi ở hiên",
+   "luc": 390.63
+  },
+  {
+   "anh": "13-goc-cay-gao",
+   "doan": "gốc cây gáo bên bờ ao",
+   "anh_ngang": "out-anh-tap-05/13-goc-cay-gao-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/13-goc-cay-gao-doc.jpg",
+   "tim": "gốc cây gáo bên bờ ao",
+   "luc": 400.78
+  },
+  {
+   "anh": "14-cung-ao",
+   "doan": "đặt một đĩa xôi",
+   "anh_ngang": "out-anh-tap-05/14-cung-ao-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/14-cung-ao-doc.jpg",
+   "tim": "đặt một đĩa xôi",
+   "luc": 471.72
+  },
+  {
+   "anh": "15-ong-tren-de",
+   "doan": "Ông đi trên bờ đê",
+   "anh_ngang": "out-anh-tap-05/15-ong-tren-de-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/15-ong-tren-de-doc.jpg",
+   "tim": "Ông đi trên bờ đê",
+   "luc": 489.91
+  },
+  {
+   "anh": "16-ao-lap-nua",
+   "doan": "Ao đìa nhà ông Khoát",
+   "anh_ngang": "out-anh-tap-05/16-ao-lap-nua-ngang.jpg",
+   "anh_doc": "out-anh-tap-05/16-ao-lap-nua-doc.jpg",
+   "tim": "Ao đìa nhà ông Khoát",
+   "luc": 530.98
+  }
+ ]
+}

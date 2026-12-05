@@ -1,0 +1,156 @@
+{
+ "ten": "ngoi-mo-huong-bac-tap-04",
+ "thu_muc_ra": "/tmp/video-tap-04",
+ "am_thanh": "out/ngoi-mo-huong-bac-tap-04.mp3",
+ "phu_de": "out/ngoi-mo-huong-bac-tap-04.srt",
+ "tieu_de": "NGÔI MỘ HƯỚNG BẮC",
+ "phu_tieu_de": "Tập 4 · Đêm thứ bảy",
+ "the_ket": [
+  [
+   "Hết tập 4",
+   "Tieu"
+  ],
+  [
+   "Tập 5: Quay mặt về phương Nam",
+   "Phu"
+  ],
+  [
+   "Nghe trọn bộ tại",
+   "Phu"
+  ],
+  [
+   "datruyen.linhco.vn",
+   "Phu"
+  ]
+ ],
+ "canh": [
+  {
+   "anh": "01-bui-chuoi",
+   "doan": "",
+   "anh_ngang": "out-anh-tap-04/01-bui-chuoi-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/01-bui-chuoi-doc.jpg",
+   "tim": null,
+   "luc": 0.0
+  },
+  {
+   "anh": "02-chay-qua-muong",
+   "doan": "lội qua con mương cạn",
+   "anh_ngang": "out-anh-tap-04/02-chay-qua-muong-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/02-chay-qua-muong-doc.jpg",
+   "tim": "lội qua con mương cạn",
+   "luc": 30.71
+  },
+  {
+   "anh": "03-me-sot",
+   "doan": "Mẹ nằm trên giường, sốt cao",
+   "anh_ngang": "out-anh-tap-04/03-me-sot-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/03-me-sot-doc.jpg",
+   "tim": "Mẹ nằm trên giường, sốt cao",
+   "luc": 54.68
+  },
+  {
+   "anh": "04-tram-xa",
+   "doan": "đưa mẹ lên trạm xá",
+   "anh_ngang": "out-anh-tap-04/04-tram-xa-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/04-tram-xa-doc.jpg",
+   "tim": "đưa mẹ lên trạm xá",
+   "luc": 69.55
+  },
+  {
+   "anh": "05-chu-ba-hien",
+   "doan": "Chú ngồi một mình ở hiên",
+   "anh_ngang": "out-anh-tap-04/05-chu-ba-hien-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/05-chu-ba-hien-doc.jpg",
+   "tim": "Chú ngồi một mình ở hiên",
+   "luc": 96.0
+  },
+  {
+   "anh": "06-cong-dong-sam",
+   "doan": "đóng sầm lại",
+   "anh_ngang": "out-anh-tap-04/06-cong-dong-sam-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/06-cong-dong-sam-doc.jpg",
+   "tim": "đóng sầm lại",
+   "luc": 134.12
+  },
+  {
+   "anh": "07-bo-thuc-canh",
+   "doan": "Đêm thứ sáu",
+   "anh_ngang": "out-anh-tap-04/07-bo-thuc-canh-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/07-bo-thuc-canh-doc.jpg",
+   "tim": "Đêm thứ sáu",
+   "luc": 144.65
+  },
+  {
+   "anh": "08-dung-trong-ao",
+   "doan": "đứng trong ao đìa",
+   "anh_ngang": "out-anh-tap-04/08-dung-trong-ao-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/08-dung-trong-ao-doc.jpg",
+   "tim": "đứng trong ao đìa",
+   "luc": 179.79
+  },
+  {
+   "anh": "09-ban-tay-co-ao",
+   "doan": "cổ áo tôi bị túm chặt",
+   "anh_ngang": "out-anh-tap-04/09-ban-tay-co-ao-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/09-ban-tay-co-ao-doc.jpg",
+   "tim": "cổ áo tôi bị túm chặt",
+   "luc": 224.57
+  },
+  {
+   "anh": "10-cho-vang",
+   "doan": "con chó vàng cào cửa",
+   "anh_ngang": "out-anh-tap-04/10-cho-vang-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/10-cho-vang-doc.jpg",
+   "tim": "con chó vàng cào cửa",
+   "luc": 262.12
+  },
+  {
+   "anh": "11-me-om-bo-ao",
+   "doan": "mẹ khuỵu xuống",
+   "anh_ngang": "out-anh-tap-04/11-me-om-bo-ao-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/11-me-om-bo-ao-doc.jpg",
+   "tim": "mẹ khuỵu xuống",
+   "luc": 288.82
+  },
+  {
+   "anh": "12-chu-ba-quy",
+   "doan": "quỳ sụp xuống",
+   "anh_ngang": "out-anh-tap-04/12-chu-ba-quy-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/12-chu-ba-quy-doc.jpg",
+   "tim": "quỳ sụp xuống",
+   "luc": 314.81
+  },
+  {
+   "anh": "13-qua-do-don-cu",
+   "doan": "tôi qua đò đón cụ Cử",
+   "anh_ngang": "out-anh-tap-04/13-qua-do-don-cu-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/13-qua-do-don-cu-doc.jpg",
+   "tim": "tôi qua đò đón cụ Cử",
+   "luc": 390.75
+  },
+  {
+   "anh": "14-ra-dong-den-dau",
+   "doan": "Mười một giờ đêm",
+   "anh_ngang": "out-anh-tap-04/14-ra-dong-den-dau-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/14-ra-dong-den-dau-doc.jpg",
+   "tim": "Mười một giờ đêm",
+   "luc": 409.48
+  },
+  {
+   "anh": "15-den-pin-roi",
+   "doan": "một luồng đèn pin",
+   "anh_ngang": "out-anh-tap-04/15-den-pin-roi-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/15-den-pin-roi-doc.jpg",
+   "tim": "một luồng đèn pin",
+   "luc": 449.56
+  },
+  {
+   "anh": "16-goi-vai-do-dinh",
+   "doan": "Một gói vải đỏ",
+   "anh_ngang": "out-anh-tap-04/16-goi-vai-do-dinh-ngang.jpg",
+   "anh_doc": "out-anh-tap-04/16-goi-vai-do-dinh-doc.jpg",
+   "tim": "Một gói vải đỏ",
+   "luc": 509.76
+  }
+ ]
+}
