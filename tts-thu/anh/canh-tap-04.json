@@ -1,0 +1,85 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "01-bui-chuoi",
+   "doan": "Tôi lùi khỏi bụi chuối",
+   "prompt": "night, a young man crouching behind large banana leaves next to a lit window of a rural village house, warm light through wooden shutters, two silhouettes of men smoking by a gate in the background"
+  },
+  {
+   "ma": "02-chay-qua-muong",
+   "doan": "lội qua con mương cạn",
+   "prompt": "night, a young man seen from behind running through a shallow muddy irrigation ditch across dark rice fields, water splashing, distant village lights, mist"
+  },
+  {
+   "ma": "03-me-sot",
+   "doan": "Mẹ nằm trên giường, sốt cao",
+   "prompt": "a woman lying under a thick blanket on a wooden bed in a dim rural bedroom at night, only her hair visible, a man's hand with a plaster cast on his arm placing a wet towel, oil lamp glow"
+  },
+  {
+   "ma": "04-tram-xa",
+   "doan": "đưa mẹ lên trạm xá",
+   "prompt": "a simple rural commune clinic room in Vietnam at dawn, an iron hospital bed with a thin blanket, an IV drip stand, pale window light, empty chair beside it"
+  },
+  {
+   "ma": "05-chu-ba-hien",
+   "doan": "Chú ngồi một mình ở hiên",
+   "prompt": "a middle-aged man sitting alone on the porch of an old village house, head lowered, a cold clay teapot and cups on a low table, grey afternoon"
+  },
+  {
+   "ma": "06-cong-dong-sam",
+   "doan": "đóng sầm lại",
+   "prompt": "view through the narrow gap of a closed old metal gate of a village house, inside the yard a man stands holding his head with both hands, dusk"
+  },
+  {
+   "ma": "07-bo-thuc-canh",
+   "doan": "Đêm thứ sáu, bố thức canh",
+   "prompt": "night inside a rural house, a man seen from behind sitting on a wooden chair by the door with one arm in a plaster cast resting on his lap, the tiny orange ember of a cigarette, a bamboo bed in the dark"
+  },
+  {
+   "ma": "08-dung-trong-ao",
+   "doan": "đứng trong ao đìa",
+   "prompt": "night, a young man seen from behind standing knee deep in a dark still pond, mist over the water, fields and a distant grave hill under a cloudy sky, cold blue tones"
+  },
+  {
+   "ma": "09-ban-tay-co-ao",
+   "doan": "cổ áo tôi bị túm chặt",
+   "prompt": "close-up at night of a pale bony wet hand gripping the back collar of a young man's shirt, dark pond water around him, splashes, eerie cold light"
+  },
+  {
+   "ma": "10-cho-vang",
+   "doan": "con chó vàng cào cửa",
+   "prompt": "night, a yellow village dog barking in front of a wide open wooden door of a rural house, an empty chair and a sleeping man in the dim interior, moonlight"
+  },
+  {
+   "ma": "11-me-om-bo-ao",
+   "doan": "mẹ khuỵu xuống, ôm chặt lấy tôi",
+   "prompt": "night at the edge of a pond, a woman in a quilted cotton coat kneeling in the mud hugging a soaked young man, a flashlight lying on the ground, seen from behind, mist"
+  },
+  {
+   "ma": "12-chu-ba-quy",
+   "doan": "quỳ sụp xuống trước mặt bố",
+   "prompt": "a middle-aged man kneeling on the brick courtyard of a village house in front of an older man with an arm in a plaster cast, seen from a distance, late afternoon, heavy mood"
+  },
+  {
+   "ma": "13-qua-do-don-cu",
+   "doan": "tôi qua đò đón cụ Cử",
+   "prompt": "dusk, an old wooden ferry boat crossing a wide misty river, a very old man with a walking stick sitting at the bow and a young man beside him, both seen from behind"
+  },
+  {
+   "ma": "14-ra-dong-den-dau",
+   "doan": "Mười một giờ đêm, chúng tôi ra đồng",
+   "prompt": "night, four figures seen from behind walking in a line on a narrow paddy dike toward a grave hill, one carrying a small oil lamp, another a shovel, strong wind, dark clouds covering the moon"
+  },
+  {
+   "ma": "15-den-pin-roi",
+   "doan": "một luồng đèn pin rọi thẳng",
+   "prompt": "night on a grave hill, two men digging a hole at the foot of an earth grave, an oil lamp on the ground, a harsh flashlight beam coming from the dark fields toward them"
+  },
+  {
+   "ma": "16-goi-vai-do-dinh",
+   "doan": "Một gói vải đỏ đã thâm đen",
+   "prompt": "close-up in wet dark soil at night of a small blackened red cloth bundle tied with string, a long rusty iron nail pierced through its center into the ground, oil lamp light"
+  }
+ ]
+}

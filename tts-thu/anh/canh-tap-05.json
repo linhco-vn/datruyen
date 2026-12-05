@@ -1,0 +1,85 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "01-anh-thung",
+   "doan": "Tấm ảnh chụp tôi ở đám cưới",
+   "prompt": "close-up of a wet crumpled old printed photograph lying open on dark muddy cloth, the photo too blurred to see any face, a small hole punched through the middle, lamp light"
+  },
+  {
+   "ma": "02-luc-ngoi-bun",
+   "doan": "Thầy Lực ngồi dưới bùn",
+   "prompt": "night, a thin man in a long black traditional coat sitting in the mud beside a grave hole, face hidden in shadow, a flashlight lying in a rice field nearby, wind"
+  },
+  {
+   "ma": "03-giang-anh",
+   "doan": "chộp lấy tấm ảnh",
+   "prompt": "night, close-up of two hands struggling over a torn photograph in the dark, mud on the fingers, rain drops, motion blur"
+  },
+  {
+   "ma": "04-troi-tay",
+   "doan": "trói hai tay thầy Lực",
+   "prompt": "night, close-up of a man's wrists tied with rough jute rope behind his back, long black coat sleeve, sitting on wet grass near a lit oil lamp"
+  },
+  {
+   "ma": "05-dao-huyet-mua",
+   "doan": "đào xuống huyệt",
+   "prompt": "night in rain, two men digging deep into a grave pit with shovels, an oil lamp on the edge, heavy mud, seen from above, drizzle streaks"
+  },
+  {
+   "ma": "06-tieu-sanh",
+   "doan": "nắp tiểu sành",
+   "prompt": "night in rain, an old glazed brown ceramic burial urn placed on the muddy edge of a grave pit, a lamp beside it, water droplets on its surface"
+  },
+  {
+   "ma": "07-nuoc-ri-vach",
+   "doan": "Nước rỉ ra từ vách huyệt",
+   "prompt": "inside a grave pit at night, black water seeping out of one earthen wall and rising around a young man's legs and rubber boots, lamp light from above, cold"
+  },
+  {
+   "ma": "08-la-ban",
+   "doan": "Cụ chìa cái la bàn",
+   "prompt": "close-up of an old brass compass held in wrinkled hands, raindrops on its glass, the needle trembling, warm oil lamp light, dark background"
+  },
+  {
+   "ma": "09-tia-chop",
+   "doan": "Một tia chớp lóe lên",
+   "prompt": "a flash of lightning lighting up wide flat rice fields at night in rain, a thin hunched silhouette standing between a grave mound and a pond, a small silhouette of a girl at the far pond edge, both seen from behind"
+  },
+  {
+   "ma": "10-luc-di-ve-ao",
+   "doan": "ông ta đi về phía ao",
+   "prompt": "night in rain, a thin man in a long black coat seen from behind walking slowly toward a dark pond, arms hanging loose, flooded field reflections"
+  },
+  {
+   "ma": "11-mo-da-lien",
+   "doan": "ngôi mộ đã liền",
+   "prompt": "night in rain, a freshly rebuilt earth grave mound with three incense sticks glowing, four people standing silently around it seen from behind, an oil lamp"
+  },
+  {
+   "ma": "12-me-hien-sang",
+   "doan": "Mẹ ngồi ở hiên",
+   "prompt": "dawn, a woman wrapped in a quilted blanket sitting on the porch of a village house looking toward the gate, seen from behind, soft grey light after rain"
+  },
+  {
+   "ma": "13-goc-cay-gao",
+   "doan": "gốc cây gáo bên bờ ao",
+   "prompt": "early morning mist, villagers at the edge of a pond pulling a man out of chest-deep water next to the trunk of a large old tree, seen from a distance"
+  },
+  {
+   "ma": "14-cung-ao",
+   "doan": "đặt một đĩa xôi",
+   "prompt": "afternoon, three burning incense sticks and a small plate of sticky rice on the grassy edge of a quiet pond, gentle golden light, peaceful"
+  },
+  {
+   "ma": "15-ong-tren-de",
+   "doan": "Ông đi trên bờ đê",
+   "prompt": "bright sunny day, an old farmer seen from behind walking on a green river dike carrying a hoe on his shoulder, raising one hand to wave, warm peaceful light"
+  },
+  {
+   "ma": "16-ao-lap-nua",
+   "doan": "Ao đìa đã lấp đi một nửa",
+   "prompt": "dusk, a half filled pond at the edge of a Vietnamese village, calm dark water reflecting the sky, reeds, a distant grave hill, melancholy"
+  }
+ ]
+}
