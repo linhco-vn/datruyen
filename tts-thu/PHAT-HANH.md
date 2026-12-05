@@ -24,3 +24,7 @@ Lưu ý: tài khoản Cloudflare đang dùng chung với Linh Cơ (10.000 neuron
 ## Web luôn đi trước (chốt 30/11/2026)
 - Tập xong lúc nào thì lên web ngay lúc đó (ngày "ngay" = ngày dựng xong), không chờ 0h.
 - YouTube/TikTok đăng SAU web (thường hôm sau). Lý do: web phải nhanh hơn YouTube thì người xem mới có nhu cầu vào web.
+
+## Đăng web một lệnh (05/12/2026)
+Dựng xong video ngang thì chạy `tts-thu/dang_web.py` (xem đầu file): tự nén bản web ≤ 23,5 MiB, cắt bìa, thêm tập vào `datruyen/tap.json` của repo main, viết txt đăng YouTube/TikTok. Sau đó chỉ cần commit + push main.
+Video gộp trọn bộ đặt tiêu đề có chữ "Trọn bộ" hoặc "Tổng hợp" thì web tự bỏ qua, không tạo tập mới.
