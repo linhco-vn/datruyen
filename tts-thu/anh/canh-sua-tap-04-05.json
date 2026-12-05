@@ -1,0 +1,15 @@
+{
+ "phong_cach": "cinematic film still, rural northern Vietnam in winter (cold, grey, no snow), traditional 1990s countryside, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore, no visible faces",
+ "canh": [
+  {
+   "ma": "14-ra-dong-den-dau",
+   "doan": "Mười một giờ đêm",
+   "prompt": "night, four Vietnamese villagers seen from behind walking in a line on a narrow muddy paddy dike between flooded rice fields, one carrying a small oil lamp, another a shovel on his shoulder, strong wind bending the grass, dark clouds covering the moon, a low earth burial mound far ahead, no crosses, no religious symbols"
+  },
+  {
+   "ma": "07-nuoc-ri-vach",
+   "doan": "Nước rỉ ra từ vách huyệt",
+   "prompt": "close-up inside a deep muddy grave pit at night in the rain, black water seeping from one earthen wall and rising around an adult man's legs in rolled-up trousers and rubber boots, his hands holding an old brown ceramic urn, oil lamp light from above, cold, no faces"
+  }
+ ]
+}
