@@ -27,4 +27,5 @@
 
 ## Trạng thái
 - Phần 1: duyệt có điều kiện (8,6/10), đã chỉnh nhẹ → `phan-1.txt` (bản chính thức).
-- Phần 2: bản nháp gửi nghiệm thu → `phan-2.txt`.
+- Phần 2: đã sửa theo phản biện (8,4/10) → `phan-2.txt`. Quạt nan đã bị Khải bẻ đốt (phần 4 có thể cho nó xuất hiện lại nguyên vẹn).
+- Phần 3: bản nháp gửi nghiệm thu → `phan-3.txt`.
