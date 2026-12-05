@@ -126,7 +126,7 @@ export function asideHtml(a, nextText, kenh, tiktok, hn) {
       (kenh ? '<a class="follow big" href="' + esc(kenh) + '" rel="noopener" target="_blank">YouTube</a>' : "") +
       (tiktok ? '<a class="follow big" href="' + esc(tiktok) + '" rel="noopener" target="_blank">TikTok</a>' : "") + "</div></section>";
   }
-  h += hn ? homNayHtml(hn) : '<a class="box lc" href="https://linhco.vn/" rel="noopener" target="_blank"><h3>Lịch âm hôm nay</h3><p class="mut">Ngày âm, giờ hoàng đạo, việc nên làm và nên tránh, văn khấn.</p><span class="lc-go">Xem tại Linh Cơ →</span></a>';
+  h += hn ? homNayHtml(hn) : '<a class="box lc" href="' + lienKetLc("https://linhco.vn/") + '" rel="noopener" target="_blank"><h3>Lịch âm hôm nay</h3><p class="mut">Ngày âm, giờ hoàng đạo, việc nên làm và nên tránh, văn khấn.</p><span class="lc-go">Xem tại Linh Cơ →</span></a>';
   return h;
 }
 
@@ -151,15 +151,24 @@ export function rowLeHtml(standalone, nextLe, nextText, newestSo) {
   return h + "</div></section>";
 }
 
-/** Danh sách tiện ích Linh Cơ (cột trái / hàng trên điện thoại). */
+/** Đường dẫn sang linhco.vn: bỏ chế độ nhúng, gắn mã nguồn ?tu=datruyen để Linh Cơ đo lượt người từ Dạ Truyện sang. */
+export function lienKetLc(url) {
+  let u;
+  try { u = new URL(url || "https://linhco.vn/"); } catch { u = new URL("https://linhco.vn/"); }
+  u.searchParams.delete("nhung");
+  u.searchParams.set("tu", "datruyen");
+  return u.toString();
+}
+
+/** Danh sách tiện ích Linh Cơ (cột trái / hàng trên điện thoại): bấm là mở linhco.vn ở thẻ mới. */
 export function lcNavHtml(ds, homNay) {
   if (!ds || !ds.length) return "";
   let h = '<div class="lc-h"><b>Tiện ích Linh Cơ</b>' + (homNay && homNay.am ? "<span>Hôm nay " + esc(homNay.am) + (homNay.loai ? " · " + esc(homNay.loai) : "") + "</span>" : "") + "</div><div class=\"lc-list\">";
   for (const t of ds) {
-    h += '<a class="lc-i" href="#lc/' + esc(t.id) + '" data-lc="' + esc(t.id) + '"><span class="lc-ic" aria-hidden="true">' + esc(t.bieuTuong || "•") +
+    h += '<a class="lc-i" href="' + esc(lienKetLc(t.url)) + '" data-lc="' + esc(t.id) + '" rel="noopener" target="_blank"><span class="lc-ic" aria-hidden="true">' + esc(t.bieuTuong || "•") +
       '</span><span class="lc-tx"><b>' + esc(t.ten) + "</b>" + (t.moTa ? "<small>" + esc(t.moTa) + "</small>" : "") + "</span></a>";
   }
-  return h + '</div><a class="lc-more" href="https://linhco.vn/" rel="noopener" target="_blank">Mở linhco.vn ↗</a>';
+  return h + '</div><a class="lc-more" href="' + lienKetLc("https://linhco.vn/") + '" rel="noopener" target="_blank">Mở linhco.vn ↗</a>';
 }
 
 /** Ô "Lịch âm hôm nay" (dữ liệu hom-nay.json của Linh Cơ). */
@@ -173,5 +182,5 @@ export function homNayHtml(d) {
     (d.gioTot && d.gioTot.length ? '<p class="hn-k">Giờ tốt</p><p class="mut">' + esc(d.gioTot.join(", ")) + "</p>" : "") +
     (d.nen && d.nen.length ? '<p class="hn-k">Nên</p><ul>' + li(d.nen) + "</ul>" : "") +
     (d.tranh && d.tranh.length ? '<p class="hn-k">Tránh</p><ul>' + li(d.tranh) + "</ul>" : "") +
-    '<a class="lc-go" href="' + esc(d.link || "https://linhco.vn/") + '" rel="noopener" target="_blank">Xem chi tiết tại Linh Cơ →</a></section>';
+    '<a class="lc-go" href="' + esc(lienKetLc(d.link)) + '" rel="noopener" target="_blank">Xem chi tiết tại Linh Cơ →</a></section>';
 }

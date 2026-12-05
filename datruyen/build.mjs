@@ -143,11 +143,6 @@ main .cap-btn{margin-top:6px;padding:6px 14px;font-size:.9rem}
 .lc-tx b{display:block;font-weight:600;font-size:.88rem;line-height:1.25}
 .lc-tx small{display:block;color:var(--muted);font-size:.74rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lc-more{display:block;margin-top:8px;font-size:.85rem;text-decoration:none}
-#v-lc{position:relative}
-.lc-bar{display:flex;align-items:center;gap:12px;padding:8px 0}
-.lc-bar a{text-decoration:none;font-size:.9rem}
-.lc-bar b{font:700 1.05rem var(--serif);color:#f2e6cc;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#lc-f{display:block;width:100%;height:calc(100vh - 140px);min-height:520px;border:1px solid var(--line);border-radius:12px;background:#fff}
 .hn ul{margin:2px 0 0;padding-left:1.1em;color:var(--ink);font-size:.88rem}
 .hn-d{font:700 1.05rem var(--serif);color:#f2e6cc}
 .hn-l{font-size:.88rem;margin-top:4px!important}
@@ -163,9 +158,7 @@ main .cap-btn{margin-top:6px;padding:6px 14px;font-size:.9rem}
   .lc-col.m .lc-more{display:none}
 }
 @media (max-width:1099px){
-  #v-lc{position:fixed;inset:0;z-index:90;background:var(--bg);padding:0 10px 10px}
-  #lc-f{height:calc(100vh - 56px);min-height:0}
-}
+    }
 @media (min-width:1100px){
   .wrap{max-width:1600px;padding:0 28px}
   .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:32px;align-items:start}
@@ -294,31 +287,13 @@ var HN=${JSON.stringify(homNayDs).replace(/</g, "\\u003c")};
     var hn=hnNay();
     $("aside").innerHTML=asideHtml(a,function(d){return nextLabel(d)},KENH,TIKTOK,hn);
     var nav=lcNavHtml(TI,hn);$("lc-nav").innerHTML=nav;$("lc-nav-m").innerHTML=nav;
-    danhDau();
   }
-  // Tiện ích Linh Cơ: bấm ở cột trái → mở trang Linh Cơ (chế độ nhúng) ở cột giữa. Địa chỉ #lc/<id>.
-  var NHUNG=false; // chỉ nhúng khi Linh Cơ đã bật chế độ nhúng (đọc được dữ liệu công khai của Linh Cơ)
-  function tim(id){for(var i=0;i<TI.length;i++)if(TI[i].id===id)return TI[i];return null}
-  function goc(u){return String(u||"").replace(/([?&])nhung=1&?/,"$1").replace(/[?&](#|$)/,"$1")}
-  function danhDau(){var m=/^#lc\\/(.+)$/.exec(location.hash),id=m&&m[1];var els=document.querySelectorAll("[data-lc]");for(var i=0;i<els.length;i++)els[i].classList.toggle("on",els[i].getAttribute("data-lc")===id)}
-  function moLc(id,them){
-    var t=tim(id);if(!t)return;
-    if(!NHUNG){window.open(goc(t.url),"_blank","noopener");return}
-    $("lc-ten").textContent=t.ten;$("lc-mo").href=goc(t.url);
-    var f=$("lc-f");if(f.getAttribute("src")!==t.url)f.setAttribute("src",t.url);
-    $("v-truyen").hidden=true;$("v-lc").hidden=false;
-    if(them&&location.hash!=="#lc/"+id)history.pushState(null,"","#lc/"+id);
-    danhDau();dem("dt:lc-"+id);
-    if(window.innerWidth>=1100)window.scrollTo(0,0);else document.body.style.overflow="hidden";
-  }
-  function veTruyen(){$("v-lc").hidden=true;$("v-truyen").hidden=false;document.body.style.overflow="";danhDau()}
-  function theoHash(){var m=/^#lc\\/(.+)$/.exec(location.hash);if(m&&NHUNG)moLc(m[1],false);else if(!$("v-lc").hidden)veTruyen()}
-  window.addEventListener("popstate",theoHash);
+  // Tiện ích Linh Cơ: chỉ là đường dẫn sang linhco.vn (thẻ mới, có ?tu=datruyen). Đọc lại danh sách mới nhất của Linh Cơ.
   function docLc(){
     if(!window.fetch)return;
     var u="https://linhco.vn/data/";
     Promise.all([fetch(u+"tien-ich.json").then(function(r){if(!r.ok)throw 0;return r.json()}),fetch(u+"hom-nay.json").then(function(r){return r.ok?r.json():null}).catch(function(){return null})])
-      .then(function(x){if(x[0]&&x[0].tienIch&&x[0].tienIch.length){TI=x[0].tienIch;NHUNG=true}if(x[1]&&x[1].danhSach)HN=x[1].danhSach;renderLc();theoHash()})
+      .then(function(x){if(x[0]&&x[0].tienIch&&x[0].tienIch.length)TI=x[0].tienIch;if(x[1]&&x[1].danhSach)HN=x[1].danhSach;renderLc()})
       .catch(function(){});
   }
   // Mỗi phút: qua 0 giờ thì tự đổi ô lịch sang ngày mới.
@@ -372,8 +347,7 @@ var HN=${JSON.stringify(homNayDs).replace(/</g, "\\u003c")};
   if(start)openModal(start);
   document.addEventListener("click",function(e){
     var lc=e.target.closest&&e.target.closest("[data-lc]");
-    if(lc){e.preventDefault();moLc(lc.getAttribute("data-lc"),true);return}
-    if(e.target.id==="lc-ve"){e.preventDefault();if(/^#lc\\//.test(location.hash))history.pushState(null,"",location.pathname);veTruyen();return}
+    if(lc){dem("dt:lc-"+lc.getAttribute("data-lc"));return}
     var el=e.target.closest&&e.target.closest("[data-play]");
     if(el){e.preventDefault();var t=find(Number(el.getAttribute("data-play")));if(t){dem("dt:xem-tap-"+t.so);openModal(t)}return}
     var f=e.target.closest&&e.target.closest(".follow");
@@ -427,14 +401,13 @@ ${follow}
 <div id="bo">${seriesHtml(a.series)}</div>
 <div id="le">${standaloneHtml(a.standalone, a.nextLe, a.nextLe ? nextLabel(a.nextLe.ngay, today) : "", a.featured ? a.featured.so : null)}</div>
 </div>
-<div id="v-lc" hidden><div class="lc-bar"><a href="#" id="lc-ve">← Về truyện</a><b id="lc-ten"></b><a id="lc-mo" href="https://linhco.vn/" rel="noopener" target="_blank">Mở linhco.vn ↗</a></div><iframe id="lc-f" title="Tiện ích Linh Cơ" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
 </div>
 <aside id="aside">${asideHtml(a, (d) => nextLabel(d, today), kenh, data.tiktok || "", hn)}</aside>
 </main>
 <footer><div class="wrap">
 <span>Truyện hư cấu · Không dành cho trẻ em</span>
 <span class="legal"><a href="/dieu-khoan/">Điều khoản sử dụng</a> · <a href="/chinh-sach-bao-mat/">Chính sách quyền riêng tư</a></span>
-<a href="https://linhco.vn/">Về Linh Cơ – lịch âm, văn khấn →</a>
+<a href="https://linhco.vn/?tu=datruyen">Về Linh Cơ – lịch âm, văn khấn →</a>
 </div></footer>
 <div id="modal"></div>
 <script>${client.trim()}</script>
