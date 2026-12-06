@@ -31,4 +31,4 @@
 - Phần 2: duyệt 9/10, đã chỉnh nhẹ (ô, công an xã, lời Tí).
 - Phần 3: duyệt có điều kiện 8,5/10, đã chỉnh (giao kèo nhà ông Tư, sổ 6 nhà, cửa sau, câu kết).
 - Phần 4: duyệt có điều kiện 8,7/10, đã chỉnh (Tí với bà Thoa, cầm túi ≠ nhận, xác nhận cuộc gọi, chiều nay, nạn nhân đúng luật cầm cố, gom tiền 2 ngày).
-- Phần 5: bản nháp gửi nghiệm thu → `phan-5.txt`. Bà Thoa nhận tiền trước (mất mảnh mùng 2), Khải trả lộc 1 (mất ký ức Ngân, bà Thoa mất mảnh mùng 1, bỏ "tên con"). Kết mùng 8 gặp Ngân + nhẫn.
+- Phần 5: duyệt 9/10, đã chỉnh 11 điểm + rà soát cả bộ → `ban-cuoi/` (chờ ChatGPT kiểm định lần cuối, chưa TTS).
