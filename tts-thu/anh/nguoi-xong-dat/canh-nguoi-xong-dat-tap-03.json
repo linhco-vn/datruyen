@@ -1,0 +1,95 @@
+{
+  "phong_cach": "cinematic film still, rural northern Vietnam village during Lunar New Year in the present day, late winter, cold damp air, drizzle or mist, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no calligraphy, no watermark, no gore, no visible faces",
+  "canh": [
+    {
+      "ma": "01-bang-chung",
+      "doan": "",
+      "prompt": "A thin middle-aged man in an old khaki jacket sits beside his young son at a courtyard tea table, both viewed from behind, holding a centered smartphone showing a dim dinner table and a shadowed black-robed seated guest, no interface text."
+    },
+    {
+      "ma": "02-ghe-cuoi-mam",
+      "doan": "Rồi đến phút thứ bảy",
+      "prompt": "A close centered view of the phone replay: man in black silk ao the and black khan xep seated perfectly upright at the far chair of a family dinner table, shadow obscuring his face, hands on thighs, three diners backs visible."
+    },
+    {
+      "ma": "03-bo-quyet-dinh",
+      "doan": "Bà đang ngồi trong buồng kia",
+      "prompt": "A thin middle-aged father in an old khaki jacket sits facing a closed inner bedroom door, an open notebook with unreadable pages and teacup centered on the table; his young son in a dark puffer jacket stands beside him."
+    },
+    {
+      "ma": "04-tu-choi-giai",
+      "doan": "Ở đại lý điện máy",
+      "prompt": "Centered close view of a man's hand passing a white form turned away from the camera across a modern appliance store counter, rice cookers and an unbranded motorbike out of focus, faces outside frame and no legible signs."
+    },
+    {
+      "ma": "05-me-cam-choi",
+      "doan": "mẹ đang đứng giữa sân",
+      "prompt": "A middle-aged woman in a cardigan with tied-back hair stands centrally in a rural courtyard clutching an upright straw broom, her back to camera, half-open bedroom door in front of her, cold morning daylight."
+    },
+    {
+      "ma": "06-cong-an-xa",
+      "doan": "anh Toàn công an xã dắt xe máy",
+      "prompt": "A young adult police officer viewed strictly from behind guides an unmarked motorbike into a rural courtyard, facing a thin middle-aged man and a woman near a half-open bedroom door; centered figures, no insignia or writing."
+    },
+    {
+      "ma": "07-loi-toan",
+      "doan": "Anh Toàn kéo tôi ra đầu ngõ",
+      "prompt": "Two adult men seen from behind at the mouth of a quiet rural lane, one in a dark puffer jacket with backpack, the other holding a cigarette low at his side; centered silhouettes under pale winter afternoon light."
+    },
+    {
+      "ma": "08-hoi-tham",
+      "doan": "Trên đường sang nhà ông Tư",
+      "prompt": "A young man about 28 with short black hair, dark puffer jacket and backpack pauses alone on a village road holding a smartphone to his ear, seen from behind, centered against bare fields and distant tiled roofs."
+    },
+    {
+      "ma": "09-nha-ong-tu",
+      "doan": "Bà Tư ra mở cổng",
+      "prompt": "A slender older woman with white hair seen from behind opens a modest two-storey village house gate, young man in dark puffer jacket waiting beyond; centered gateway, gray winter afternoon, no signs or house numbers."
+    },
+    {
+      "ma": "10-loi-ong-tu",
+      "doan": "Năm ấy u ông nằm liệt giường",
+      "prompt": "A recollected winter bedroom with an old woman resting beneath a quilt, her head turned away, a man in black silk ao the and black khan xep sitting quietly beside the bed; centered bed and visitor in shadow."
+    },
+    {
+      "ma": "11-ky-uc-vo",
+      "doan": "Ông chấp nhận",
+      "prompt": "An intimate still life of two cups of tea on a wooden table, the hands of an older husband receiving a cup from his wife's hands with formal distance, both bodies cropped below the shoulders, centered composition."
+    },
+    {
+      "ma": "12-ve-luc-toi",
+      "doan": "Tôi về nhà an toàn",
+      "prompt": "Rear view of a young man in dark puffer jacket and backpack walking alone toward a village gate at dusk, centered figure, cold mist gathering on the brick lane and the last faint light in the sky."
+    },
+    {
+      "ma": "13-ban-tho-ti",
+      "doan": "Trong buồng bà Thoa có",
+      "prompt": "A small household altar behind a faded floral curtain, centered incense bowl and worn oversized adult foam slippers below a framed photo angled away so its subject is invisible; dim night lighting, no inscriptions or religious symbols."
+    },
+    {
+      "ma": "14-so-bia-xanh",
+      "doan": "Cạnh bát hương là một",
+      "prompt": "Centered close view of a blue-covered notebook opened beside an incense bowl and floral curtain, the young man's dark puffer sleeve and one hand lifting a page, all pages blurred into indistinct pale paper with no legible marks."
+    },
+    {
+      "ma": "15-sau-rem",
+      "doan": "Tôi giơ điện thoại chụp vội",
+      "prompt": "A young man with short black hair in dark puffer jacket hiding behind a faded floral curtain, clutching a smartphone with its display turned inward; blue-covered notebook on the altar centered through the narrow gap, dim interior."
+    },
+    {
+      "ma": "16-xin-lai",
+      "doan": "Phần của bà",
+      "prompt": "A man in black silk ao the and black khan xep stands perfectly still under a fluorescent tube, hands clasped, facing a woman about 60 in a felt coat; both seen from behind or in shadow, centered confrontation."
+    },
+    {
+      "ma": "17-bi-phat-hien",
+      "doan": "Người đàn ông áo the vẫn đứng",
+      "prompt": "View from behind a floral curtain toward a perfectly calm man in black silk ao the and black khan xep, slightly bowed with clasped hands, turning toward the hidden observer; face obscured in darkness, centered doorway and curtain gap."
+    },
+    {
+      "ma": "18-no-cuoi",
+      "doan": "Về đến nhà",
+      "prompt": "A young man in dark puffer jacket sits alone at night, shoulders hunched, smartphone lying beside an open notebook with pages completely blurred; in the background the elderly woman rests on a bed facing away, centered table and blue shadows."
+    }
+  ]
+}

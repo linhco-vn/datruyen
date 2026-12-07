@@ -1,0 +1,95 @@
+{
+  "phong_cach": "cinematic film still, rural northern Vietnam village during Lunar New Year in the present day, late winter, cold damp air, drizzle or mist, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no calligraphy, no watermark, no gore, no visible faces",
+  "canh": [
+    {
+      "ma": "01-ben-xe",
+      "doan": "",
+      "prompt": "A crowded modern coach station at late afternoon, seen behind a young man about 28 with short black hair, dark puffer jacket and backpack; centered among passengers carrying wrapped peach branches and square green rice cakes, all facing away."
+    },
+    {
+      "ma": "02-nhan-cuoi",
+      "doan": "Trong hộp là chiếc nhẫn",
+      "prompt": "Close overhead view of the young man's hands holding a small velvet box containing a plain engagement ring, centered against his dark puffer jacket, blurred holiday coach station and wrapped peach blossoms behind him."
+    },
+    {
+      "ma": "03-xe-hong",
+      "doan": "Gió đồng thổi buốt",
+      "prompt": "A stranded modern passenger coach beside an empty rural highway near midnight, centered in cold blue mist; the young man in a dark puffer jacket and backpack stands facing the fields with a smartphone turned away."
+    },
+    {
+      "ma": "04-lo-chuyen",
+      "doan": "Tôi lùi xuống để nghe cho rõ",
+      "prompt": "Rear view of the young man in a dark puffer jacket stepping down from the open door of a replacement coach, holding a smartphone against his ear, bright interior lamps and misty roadside framing his centered silhouette."
+    },
+    {
+      "ma": "05-xe-roi-di",
+      "doan": "Tôi đứng nhìn đèn hậu",
+      "prompt": "A young man with short black hair, dark puffer jacket and backpack stands centrally on a deserted road, seen from behind, watching the red tail lights of a modern coach disappear along a dark embankment."
+    },
+    {
+      "ma": "06-khach-cuoi-chao",
+      "doan": "ông ta lùi sang một bên",
+      "prompt": "A perfectly calm man in black silk ao the and black khan xep bows slightly with hands clasped before a brightly lit rural gateway at 1:30 in the morning; the young man's back faces him, both silhouettes centered, faces hidden."
+    },
+    {
+      "ma": "07-ve-nha",
+      "doan": "Bố ngồi ở ghế bên cạnh",
+      "prompt": "A thin middle-aged father in a white shirt pours tea for his returning son in a dark puffer jacket at a wooden tea table, a middle-aged woman with tied-back hair beside them; rear and shoulder views, centered steaming cups."
+    },
+    {
+      "ma": "08-no-ho",
+      "doan": "Bà Thoa là chủ họ",
+      "prompt": "Centered still life of an unmarked folded debt paper, a few indistinct banknotes and a medicine packet turned blank-side upward beside a ceramic teacup on a rural family table, peach blossoms blurred in warm indoor light."
+    },
+    {
+      "ma": "09-loi-moi",
+      "doan": "đúng giao thừa có ba tiếng",
+      "prompt": "Retrospective view from inside a rural gateway at midnight: a middle-aged woman in a cardigan with tied-back hair invites a man in black silk ao the and black khan xep inside; his hands clasped, heads turned away, centered doorway."
+    },
+    {
+      "ma": "10-ba-dieu",
+      "doan": "Ông ấy vừa ra đến sân",
+      "prompt": "A middle-aged woman in a cardigan stands with her back to the camera near the family tea table, holding a smartphone to her ear; an inverted teacup on its saucer centered in foreground, open courtyard doorway behind."
+    },
+    {
+      "ma": "11-loi-ba",
+      "doan": "Xông đất thì phải người quen",
+      "prompt": "An 83-year-old woman with hair in a small bun and thin bony hands sits beneath a thick quilt in a dim bedroom, speaking to her grandson seen from behind in a dark puffer jacket; their clasped hands centered."
+    },
+    {
+      "ma": "12-quat-dem",
+      "doan": "tôi nghe trong buồng bà",
+      "prompt": "A cold dark rural corridor before dawn, young man with short black hair viewed from behind approaching the closed wooden bedroom door barefoot, faint warm light beneath the centered door, an unsettling stillness in the house."
+    },
+    {
+      "ma": "13-quat-dung-dua",
+      "doan": "Chiếc quạt nan cũ vẫn treo",
+      "prompt": "A bamboo hand fan against the bedroom wall, visibly tilted mid-swing, centered above a sleeping elderly woman beneath a quilt; her head turned away, cold blue darkness and weak doorway light."
+    },
+    {
+      "ma": "14-xe-lat",
+      "doan": "một xe khách lật xuống ruộng",
+      "prompt": "A distant modern coach leaning sideways in a misty field beside a rural embankment at dawn, tiny ambulance lights far away, empty foreground and no people or injuries visible; the tilted coach centered, all markings obscured."
+    },
+    {
+      "ma": "15-cuoc-goi-sang",
+      "doan": "Tôi ghi lại tên bệnh viện",
+      "prompt": "Young man with short black hair and dark puffer jacket sitting on the edge of a wooden sleeping platform, shoulders hunched over his smartphone, screen turned away, pale morning light from a window, centered composition."
+    },
+    {
+      "ma": "16-mam-co",
+      "doan": "Bà nội chống gậy đi ra",
+      "prompt": "An 83-year-old woman with a small bun, purple velvet traditional jacket and wooden walking stick stands centrally at the threshold facing a Lunar New Year feast with square rice cakes and red sticky rice; family members seen from behind."
+    },
+    {
+      "ma": "17-chen-nuoc",
+      "doan": "Mẹ vội rót chén nước",
+      "prompt": "A middle-aged woman in a cardigan with tied-back hair presents a ceramic tea cup with both hands to an 83-year-old woman in purple velvet with a small bun, both seen from behind shoulders, centered cup and uneasy formal distance."
+    },
+    {
+      "ma": "18-li-xi",
+      "doan": "Rồi bố rút trong túi áo",
+      "prompt": "Close centered view of a middle-aged man's hands politely offering a plain red envelope to the thin bony hands of an elderly woman wearing purple velvet, her walking stick leaning beside her, festive meal softly blurred behind."
+    }
+  ]
+}

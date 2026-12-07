@@ -1,0 +1,95 @@
+{
+  "phong_cach": "cinematic film still, rural northern Vietnam village during Lunar New Year in the present day, late winter, cold damp air, drizzle or mist, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no calligraphy, no watermark, no gore, no visible faces",
+  "canh": [
+    {
+      "ma": "01-album",
+      "doan": "",
+      "prompt": "A faded family wedding album spread across a wooden tea table, old photographs deliberately defocused with faces indistinguishable, an elderly woman's thin bony hand resting beside the album; pale winter noon and an out-of-focus peach branch behind."
+    },
+    {
+      "ma": "02-album-gap-lai",
+      "doan": "Hình như ngày ấy bà sang",
+      "prompt": "A middle-aged woman in a cardigan with tied-back hair closes a faded wedding album while an 83-year-old woman in purple velvet sits quietly across the centered table, seen from behind; a cold domestic room in soft noon light."
+    },
+    {
+      "ma": "03-ao-len",
+      "doan": "bà lục rương gỗ trong buồng",
+      "prompt": "An 83-year-old woman with a small bun and purple velvet traditional jacket leans over an open wooden chest, lifting a small heavily mended oatmeal-colored child's knitted sweater, centered in the frame, her face turned completely away."
+    },
+    {
+      "ma": "04-nhat-ky",
+      "doan": "tôi lấy một cuốn sổ",
+      "prompt": "Overhead centered view of a young man's hands at a wooden table with an open notebook, pencil and smartphone facing down, paper deliberately blank or blurred, dark puffer sleeves visible under a single warm lamp at night."
+    },
+    {
+      "ma": "05-thoa-den",
+      "doan": "bà Thoa sang chúc Tết",
+      "prompt": "A woman about 60 in a red felt coat carrying a bag of oranges enters a rural courtyard, greeted by a middle-aged woman in a cardigan with tied-back hair; rear views, centered gateway and winter morning light."
+    },
+    {
+      "ma": "06-xoa-no",
+      "doan": "Tôi nhìn tờ giấy cháy thành tro",
+      "prompt": "Centered close view of torn blank paper curling into glowing charcoal in a small brazier, the lower sleeves of a red felt coat and a cardigan beside it, no readable marks, subdued indoor daylight."
+    },
+    {
+      "ma": "07-ba-ngoai-cong",
+      "doan": "Cái ô đen của bố",
+      "prompt": "An 83-year-old woman with a small bun, purple velvet traditional jacket and wooden walking stick stands centrally outside a locked wooden gate in fine drizzle, holding a plain red envelope; black umbrella propped against the gate, rear view."
+    },
+    {
+      "ma": "08-bo-mo-cong",
+      "doan": "Tôi đập cổng",
+      "prompt": "A thin middle-aged man in an old khaki jacket stands just inside the opened wooden gate holding a phone, his back toward the camera; the elderly woman in purple velvet and her walking stick stand outside, centered in drizzle."
+    },
+    {
+      "ma": "09-khong-nhan-ra",
+      "doan": "Bà tôi đứng im",
+      "prompt": "Centered close view of the elderly woman's thin bony hand gripping her wooden walking stick and plain red envelope, a thin middle-aged man in an old khaki jacket turned away beyond the open gate, rain beads on purple velvet."
+    },
+    {
+      "ma": "10-khan-uot",
+      "doan": "Bà ngồi xuống mép giường",
+      "prompt": "Rear view of an 83-year-old woman with a small bun and damp purple velvet traditional jacket seated on a bed, folding a wet headscarf with thin bony hands, grandson in dark puffer jacket beside her, centered quiet scene."
+    },
+    {
+      "ma": "11-quay-mam-com",
+      "doan": "Tôi đặt điện thoại dựa vào lọ tăm",
+      "prompt": "A smartphone propped against a toothpick holder on a low dinner table filming three adults eating, a vacant chair centered at the far end; all heads turned away or cropped out, ordinary warm household lighting, no interface text."
+    },
+    {
+      "ma": "12-khach-trong-video",
+      "doan": "Đến phút thứ bảy",
+      "prompt": "Close view of a smartphone replaying a dinner scene with a perfectly calm man in black silk ao the and black khan xep sitting at the far chair, head turned away or lost in shadow, hands folded on lap; centered screen without interface."
+    },
+    {
+      "ma": "13-trung-giai",
+      "doan": "điện thoại nhà reo",
+      "prompt": "A middle-aged woman with tied-back hair and a cardigan holds a household telephone handset, young man in dark puffer jacket reaching toward it, centered hands and telephone, viewed from behind shoulders in pale afternoon light."
+    },
+    {
+      "ma": "14-ngan-loc",
+      "doan": "Lộc vào nhà mà con đẩy ra",
+      "prompt": "A household telephone rests on a wooden table between a middle-aged woman in a cardigan standing rigidly and a young man in dark puffer jacket turning toward the inner room; rear views, centered telephone and tense distance."
+    },
+    {
+      "ma": "15-ba-bi-bo-qua",
+      "doan": "Mẹ bày ra ba cái bát",
+      "prompt": "A low dinner table set with exactly three bowls and three pairs of chopsticks; an elderly woman in purple velvet occupies the centered fourth chair, ignored by three adults seen from behind, one arm reaching past her toward fish sauce."
+    },
+    {
+      "ma": "16-ba-con-o-day",
+      "doan": "Bà nắm chặt lấy cổ tay tôi",
+      "prompt": "A young man's dark puffer sleeves support the thin shoulders of an 83-year-old woman in purple velvet beside a heavy wooden door, her bony hand gripping his wrist; close centered composition, faces entirely out of frame."
+    },
+    {
+      "ma": "17-quat-tren-nguc",
+      "doan": "giờ nằm trên ngực bà",
+      "prompt": "Overhead close view of a sleeping elderly woman beneath a thick quilt, a bamboo hand fan resting on her chest held by thin bony hands; head cropped out, centered fan and harsh flashlight beam in cold darkness."
+    },
+    {
+      "ma": "18-tieng-dep",
+      "doan": "Phía cuối ngõ",
+      "prompt": "A deserted narrow village lane in pale predawn mist, centered vanishing point with the faint back silhouette of a small boy about seven walking away in oversized adult foam slippers, no visible face, no threatening figure or danger."
+    }
+  ]
+}
