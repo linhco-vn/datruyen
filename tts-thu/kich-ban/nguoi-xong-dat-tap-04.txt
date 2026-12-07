@@ -1,0 +1,132 @@
+# Người xông đất – Tập 4 – bản khóa 03. Nguồn: tap-04.txt.
+[sfx:dao-dau-kinh-di|0.6|0-6|]
+[ke] Người xông đất. Tập bốn: Người dẫn đường.
+[z:1.2]
+
+[ke] Còn hai ngày. Nhà tôi còn nợ hai món.
+[ke] Một món trả được bằng tiền, nếu có người chịu nhận. Một món chỉ trả được bằng người.
+
+[ke] Sáng mùng Năm, tôi sang nhà bà Thoa, lần này đi cổng trước, giữa ban ngày.
+[ke] Bà Thoa đang quét sân. Thấy tôi, bà dựng cái chổi vào gốc cau, mời tôi vào nhà, rót nước, như mời một đứa cháu sang chúc Tết. Mắt bà sưng húp.
+[ke] Tôi đặt điện thoại lên bàn, mở tấm ảnh chụp trang cuối cuốn sổ.
+[ke] Bà nhìn tấm ảnh, rồi nhìn tôi. Bà không chối.
+[vai:thoa] Cháu muốn hỏi gì thì hỏi đi.
+[ke] Tôi đọc to ba dòng của nhà tôi trong tấm ảnh. Rồi tôi hỏi bà về bốn trang có dấu nhân mà đêm qua tôi kịp nhìn thấy.
+[ke] Bà đưa tay nhấc chén nước, nhưng không uống.
+[ke] Cụ Bằng bên kia sông, năm ấy tám mươi hai tuổi, ra Giêng thì "đi biệt", con cháu bảo cụ lẫn, bỏ nhà đi. Bà Hiên xóm Đình, mẹ chồng chị Mận, người ta bảo bà về quê con gái rồi ở luôn trên ấy. Ông Lự trên đê. Đến tên cuối cùng, bà đặt chén xuống. Nước sánh ra mặt bàn. Thằng Cường con bà Sợi, mười chín tuổi. Nhà bà Sợi chỉ có hai mẹ con, bà Sợi ra mở cửa. Người ta bảo thằng Cường đi làm ăn xa.
+[ke] Bốn nhà. Bà Thoa bảo, ông ta luôn chọn người lớn tuổi nhất có mặt trong nhà lúc được mời vào, trừ người mời. Những người còn lại trong nhà lần lượt quên người ấy.
+[ke] Bà biết họ đi đâu.
+[vai:thoa] Tôi biết.
+[ke] Bà biết mà bà vẫn dẫn ông ta đến nhà tiếp theo.
+[ke] Bà Thoa lấy vạt áo lau chỗ nước sánh trên mặt bàn.
+[vai:thoa] Cháu tưởng tôi không biết mình làm gì à? Tôi nhớ tên từng người. Tôi nhớ cái áo cụ Bằng mặc hôm cụ đi. Mấy thứ ấy tôi không quên được. Còn con tôi thì tôi không nhớ nổi mặt.
+[ke] Bà ngừng một lúc.
+[vai:thoa] Tôi không xin cháu thương tôi. Tôi cũng không xin ai tha cho tôi.
+[ke] Tôi hỏi bà về Tí. Sáng nay, tôi đã hỏi anh Toàn về đứa bé trong ảnh. Anh bảo con bà Thoa tên là Tí, biến mất từ hai mươi năm trước.
+[ke] Bà Thoa giật mình khi nghe cái tên ấy từ miệng tôi. Rồi bà gật đầu, rất khẽ.
+[vai:thoa] Năm ấy nó lên bảy. Ông ấy đưa nó đi lúc tắt nắng chiều mùng Bảy.
+[ke] Tôi kể. Tiếng dép lẹp xẹp ngoài ngõ. Tiếng gọi ở cửa sau. Câu nó nói với tôi đêm mùng Ba: ngày xưa mẹ em cũng mở cửa, em ngủ quên, sáng ra không ai gọi em dậy nữa. Câu nó nói về bà: mẹ em chỉ nhặt được từng mẩu thôi.
+[ke] Bà Thoa ngồi im. Tay bà bấu chặt vào thành ghế.
+[vai:thoa] Nó nói với cháu à? Nó không nói với tôi bao giờ.
+[ke] Cháu nghĩ là Tí không muốn bà làm thế nữa. Nó dẫn cháu đến tận bàn thờ nhà bà.
+[ke] Bà Thoa đứng phắt dậy.
+[vai:thoa] Cháu về đi.
+[ke] Tôi bảo bà, nhà tôi sẽ trả lại đúng số tiền bà đã xóa nợ. Đủ cả gốc lẫn lãi.
+[ke] Bà nhìn thẳng vào tôi.
+[vai:thoa] Tiền nhà cháu mang đến, tôi nhận hay không là quyền của tôi. Còn giao kèo thì tôi không đổi được, ông ấy cũng không đổi. Tôi không cản nhà cháu. Tôi chỉ không nhận.
+[ke] Bà quay lưng vào trong. Lúc tôi ra đến cổng, tôi ngoái lại. Bà đang đứng trước tấm rèm hoa, một tay vén rèm, nhìn mãi vào tấm ảnh cậu bé.
+
+[ke] Tối mùng Năm, tôi kể hết cho bố mẹ. Kể từ đêm giao thừa đến cuốn sổ bìa xanh.
+[ke] Bố ngồi im. Mẹ nghe đến đoạn trả lại tiền nợ thì đứng bật dậy.
+[vai:me] Con điên à? Nhà mình nợ chị Thoa gần trăm triệu. Chị ấy xé giấy rồi. Con bắt nhà mình gom tiền đem trả cho một món nợ không còn, chỉ vì một bà cụ không biết từ đâu đến?
+[ke] Bà không phải bà cụ không biết từ đâu đến. Bà là u của bố. Là người dạy mẹ nấu ăn.
+[vai:me] Con nói linh tinh gì thế!
+[ke] Tôi không cãi nữa. Tôi đi xuống bếp, lục ngăn tủ, lấy ra cuốn sổ nấu ăn bìa đã sờn của mẹ. Cuốn sổ mẹ viết từ năm mới về làm dâu. Tôi lật trang đầu, đặt trước mặt mẹ.
+[ke] Nét chữ của mẹ, hồi mới về làm dâu, tròn trịa:
+[ke] Món canh u dạy. Nhớ cho thêm gừng.
+[ke] Mẹ đọc dòng chữ, rồi đọc lại một lần nữa, môi mấp máy. Mẹ không nhớ u là ai. Tôi biết mẹ không nhớ. Nhưng tay mẹ cứ vuốt mãi lên chữ u ấy, như vuốt lên một vết sẹo mà mình không nhớ đã bị từ bao giờ.
+[ke] Mẹ khóc. Không thành tiếng.
+[ke] Bố đứng dậy.
+[vai:bo] Con nói sao, bố làm vậy.
+[ke] Bố không nói vì sao. Bố chỉ đi lấy giấy tờ chiếc xe máy cũ.
+[ke] Tôi xuống buồng, kể cho bà nghe chuyện bà Thoa và thằng Tí. Bà nghe hết, rồi hỏi thằng bé đi năm lên mấy. Tôi bảo lên bảy. Bà quay mặt vào vách, không nói gì nữa.
+
+[ke] Tối ấy, tôi mở ứng dụng ngân hàng, tất toán sổ tiết kiệm. Số tiền ấy tôi gửi suốt bốn năm, định để ra Giêng làm đám hỏi. Tôi nhìn con số trên màn hình, nghĩ đến chiếc nhẫn trong túi áo. Rồi tôi bấm xác nhận.
+[ke] Tôi đạp xe ra cây rút tiền ngoài thị trấn, rút đến hết hạn mức trong ngày. Tiền tiết kiệm của tôi đã được hơn nửa khoản nợ.
+[ke] Sáng mùng Sáu, cả nhà đi gom nốt. Tôi rút thêm một lượt. Bố đem xe máy ra hiệu cầm đồ, hiệu mở cửa từ mùng Năm. Mẹ sang nhà dì tôi, vay số tiền dì để dành nhập hàng sau Tết.
+[ke] Gần trưa thì đủ.
+[ke] Trưa, tôi về nhà, đẩy cửa buồng.
+[ke] Bà đang ngồi trên giường, trước mặt là một cái tay nải vải nâu. Bà xếp vào đó chiếc áo nhung tím, cái áo len trẻ con màu cháo lòng, cái phong bao đỏ. Bà buộc nút rất chặt, như người sắp đi xa.
+[ke] Bà làm gì thế?
+[ke] Bà không ngẩng lên.
+[vai:ba] Bà già rồi. Bà đi thì nhà hết nợ, bố mẹ cháu đỡ khổ. Cháu đừng đem tiền cưới vợ ra mà trả cho bà.
+[ke] Bà có biết đi với ông ấy là đi đâu không?
+[vai:ba] Biết. Người ta nói với bà rồi. Đi là không về nữa.
+[ke] Bà vuốt cái nút tay nải cho phẳng.
+[vai:ba] Bà tám mươi ba tuổi rồi, cháu ạ. Đi sớm vài năm thì cũng thế. Còn cháu thì còn cả đời.
+[ke] Ai bảo bà thế?
+[ke] Bà im lặng. Rồi bà chỉ ra phía cửa sổ, ra cái ghế mây ngoài hiên.
+[vai:ba] Sáng nay có người ngồi đấy. Người ta nói chuyện với bà rất tử tế.
+[ke] Tôi cầm lấy cái tay nải. Tôi cởi nút. Tôi lấy từng thứ trả về chỗ cũ, áo nhung tím treo lên mắc, áo len cất vào rương. Bà nhìn tôi làm, không cản.
+[ke] Không ai được đi đâu cả, bà ạ.
+[ke] Bà cầm lấy tay tôi. Tay bà ấm hơn mọi hôm.
+
+[ke] Chiều mùng Sáu, bố và tôi mang tiền sang nhà bà Thoa. Một túi nilon đen, gói ba lớp giấy báo.
+[ke] Bà Thoa ra mở cổng, nhìn cái túi trên tay bố, rồi đóng cổng lại.
+[ke] Bố đứng đó. Bố gọi. Bố đặt cái túi lên mặt trụ cổng, đứng chờ. Trời nhá nhem, rồi tối hẳn.
+[ke] Gần bảy giờ, cửa nhà bà Thoa mở. Bà đi ra, cầm cái túi lên. Bà ôm nó trước ngực rất lâu, lâu đến mức tôi tưởng bà sẽ mang nó vào nhà.
+[ke] Rồi bà đặt nó vào tay bố.
+[vai:thoa] Tôi không nhận.
+[ke] Bà vào nhà, cài then. Cầm cái túi trong tay một lúc, không có nghĩa là nhận.
+
+[ke] Tối hôm ấy, Ngân gửi cho tôi một lời nhắn thoại.
+[ke] Cô ấy kể đã mua vé tàu, ra mùng Tám sẽ xuống nhà tôi, chào bố mẹ, chào bà. Cô ấy hỏi bà thích ăn gì để mua. Cô ấy cười, bảo lần đầu ra mắt nên sợ lắm, đêm qua mơ thấy bị bà chê gầy. Cuối lời nhắn, cô ấy ngân nga mấy câu hát ru, bảo là để tập, sau này hát cho con.
+[ke] Tôi nghe đi nghe lại lời nhắn ấy. Trong cuốn sổ tối hôm đó, tôi ghi lại điều mình sợ nhất.
+[ke] Tôi biết cái giá. Ông Tư đã kể. Ký ức về một trong những người tôi thương nhất. Người nào thì ông ta chọn. Lúc trả, tôi sẽ không tự biết mình vừa quên ai. Tôi chỉ biết mình đã quên.
+[ke] Tôi nghĩ đến Ngân. Tôi nghĩ đến bố, đến mẹ.
+[ke] Rồi tôi nghĩ đến bà. Nếu người ông ta chọn là bà thì sao? Tôi giữ được bà ở lại, rồi sáng ra, tôi nhìn bà như nhìn một bà cụ lạ.
+
+[ke] Đêm mùng Sáu, tôi không nằm dưới đất nữa. Tôi ngồi trên ghế, ngay ngoài cửa buồng bà, lưng dựa vào cánh cửa.
+[nen:gio-dem|0.035]
+[ke] Ông ta không cần gõ cổng nhà tôi nữa. Mẹ đã mời ông ta từ đêm giao thừa. Lời mời ấy còn hiệu lực đến lúc tắt nắng chiều mùng Bảy.
+[ke] Ba giờ sáng.
+[sfx:go-cua-3|0.4]
+[ke] Cốc. Cốc. Cốc.
+[ke] Ba tiếng gõ. Không phải ở cổng. Không phải ở cửa chính.
+[ke] Từ phía trong cánh cửa buồng, ngay sau lưng tôi.
+[ke] Tôi đứng bật dậy, đẩy cửa.
+[ke] Ông ta ngồi ở mép giường, lưng thẳng, áo the phẳng phiu. Trên tay ông ta là nửa cái quạt nan, nửa cái tôi đã bẻ gãy, nhét vào bếp than hôm mùng Ba. Mép quạt cháy đen, nan gãy lởm chởm. Ông ta quạt cho bà, chậm rãi. Xoạt. Xoạt. Tiếng nan gãy cào vào không khí.
+[ke] Bà nằm đó. Bà không ngủ. Bà nhìn lên trần nhà, hai tay đặt trên ngực, bình thản như người đang chờ xe.
+[ke] Người đàn ông nói với bà, rất khẽ:
+[nen:het]
+[z:0.7]
+[vai:khach] Bà ngủ đi. Chiều nay cháu đưa bà đi. Đường xa lắm.
+[ke] Rồi ông ta quay sang tôi, gật đầu chào.
+[vai:khach] Anh Khải.
+[ke] Ông ra khỏi đây.
+[vai:khach] Tôi ra được, anh ạ. Khi nào nhà mình hết nợ.
+[ke] Ông ta vẫn quạt. Xoạt. Xoạt.
+[vai:khach] Nhà mình đã trả một món. Món bằng tiền còn lại, người trao không chịu nhận, tôi cũng không ép được bà ấy. Còn món đầu tiên.
+[ke] Ông ta nhìn tôi, rất lâu, như người cho vay nhìn một món đồ cầm cố.
+[vai:khach] Đêm giao thừa, nhà mình cầu cho anh về bình an. Máy anh mất sóng cả tối. Tôi để mẹ anh gọi được đúng lúc ấy. Chỉ cần anh nghe máy lâu hơn một chút.
+[ke] Ông ta nói như kể một việc vặt.
+[vai:khach] Anh về nhà lành lặn. Đấy là lộc bằng người. Lộc bằng người thì trả bằng người.
+[ke] Trả thế nào?
+[vai:khach] Anh đưa tôi ký ức về một trong những người anh thương nhất. Người nào thì tôi chọn. Khi trả, anh sẽ không tự biết mình vừa quên ai. Người ấy vẫn sống, vẫn ở đó, anh vẫn gặp được. Anh chỉ không còn nhớ những gì đã có với người ta.
+[ke] Ông ta nói chậm, rõ từng chữ, như đọc lại một tờ giao kèo.
+[vai:khach] Không ai ép anh. Đến lúc tắt nắng chiều nay, nếu nhà mình còn nợ dù chỉ một món, bà đi với tôi. Thế thôi.
+[ke] Tôi nhìn bà. Bà quay đầu, nhìn tôi. Bà lắc đầu rất khẽ.
+[ke] Người đàn ông đứng dậy. Ông ta đặt nửa cái quạt cháy lên đầu giường, ngay cạnh gối bà, rồi đi ra. Ông ta lách qua tôi ở cửa buồng, áo the chạm vào tay tôi, lạnh như vải phơi sương.
+[ke] Tôi đứng đó đến sáng.
+
+[ke] Sáng mùng Bảy, tôi lấy cuốn sổ ghi chép ra, mở một trang trắng. Tôi viết tên những người tôi thương. Bà. Bố. Mẹ. Ngân.
+[ke] Tôi đặt bút xuống. Tôi có thể giữ được một cái tên trên giấy, nhưng không giữ được những năm tháng đã sống với người mang tên ấy.
+[ke] Tôi mở điện thoại, bấm ghi âm, nói một lời nhắn cho Ngân. Tôi bảo anh thương em. Tôi bảo nếu có ngày anh nhìn em như người lạ, thì em đừng giận anh.
+[ke] Tôi không gửi.
+[ke] Ngoài ngõ, người ta đang hạ cây nêu, tiếng trẻ con reo hò. Hôm nay là ngày Tết khép lại.
+[ke] Kể cả tôi trả món nợ bằng người, vẫn còn món tiền bà Thoa không chịu nhận. Cái túi nilon đen vẫn nằm trên bàn thờ nhà tôi. Trả ký ức trước mà bà Thoa vẫn không nhận tiền, thì tôi mất một người, và bà vẫn đi.
+[ke] Món tiền phải xong trước.
+[ke] Chiều nay, nếu bà Thoa vẫn không nhận tiền, bà tôi sẽ phải đi. Còn nếu bà Thoa nhận, tôi sẽ phải quên một người.
+[ke] Và tôi không biết người đó là ai.
+[nen:het]
+[z:2.5]

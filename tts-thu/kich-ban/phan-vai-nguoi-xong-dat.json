@@ -1,0 +1,49 @@
+{
+  "ke": {
+    "mau": "mau-thanh-nien",
+    "tempo": 0.94,
+    "denoise": true,
+    "temperature": 0.55,
+    "gap": 0.38
+  },
+  "ba": {
+    "mau": "mau-ba",
+    "tempo": 0.9,
+    "denoise": true,
+    "temperature": 0.5,
+    "gap": 0.5
+  },
+  "me": {
+    "mau": "mau-me",
+    "tempo": 1.0,
+    "denoise": false,
+    "temperature": 0.5
+  },
+  "bo": {
+    "mau": "mau-bo",
+    "tempo": 0.95,
+    "denoise": false,
+    "temperature": 0.5,
+    "gap": 0.5
+  },
+  "thoa": {
+    "mau": "mau-nu-45",
+    "tempo": 0.9,
+    "denoise": true,
+    "temperature": 0.5,
+    "fx": "tram",
+    "gap": 0.45
+  },
+  "khach": {
+    "vieneu": "Minh Đức",
+    "tempo": 0.9,
+    "temperature": 0.5,
+    "gap": 0.5
+  },
+  "ti": {
+    "vieneu": "Trúc Ly",
+    "tempo": 1.0,
+    "temperature": 0.5,
+    "gap": 0.4
+  }
+}

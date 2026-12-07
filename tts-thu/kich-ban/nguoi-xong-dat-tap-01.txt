@@ -1,0 +1,114 @@
+# Người xông đất – Tập 1 – bản khóa 03. Nguồn: tap-01.txt.
+[sfx:dao-dau-kinh-di|0.6|0-6|]
+[ke] Người xông đất. Tập một: Người về muộn.
+[z:1.2]
+
+[ke] Tết năm ấy, nhà tôi có một vị khách rất lịch sự. Ông ta đến đúng giao thừa, uống một chén nước, hỏi mẹ tôi năm mới cầu gì. Rồi ông ta hứa nhà tôi sẽ được như ý.
+[ke] Ông ta đã giữ lời. Từng điều một.
+
+[ke] Chiều ba mươi Tết, bến xe chật như nêm. Người xách bánh chưng, người ôm cành đào bọc giấy báo. Tôi đứng nép vào cột, tay đút túi áo khoác, mấy ngón tay cứ sờ mãi một cái hộp nhung nhỏ.
+[ke] Trong hộp là chiếc nhẫn tôi mua cho Ngân. Tôi định ra Giêng, lên lại Hà Nội, sẽ hỏi cưới cô ấy.
+[ke] Ngân nhắn, dặn tôi về đến nhà thì báo một câu, đường Tết đông, bảo bác tài đi chậm. Tôi nhắn lại, chín giờ tối là về tới nơi, kịp ăn cơm tất niên với bà.
+[ke] Tôi đã không về kịp.
+
+[ke] Xe chạy được nửa đường thì bắt đầu khục khặc. Gần mười một rưỡi đêm, nó ho lên mấy tiếng rồi tắt hẳn bên lề quốc lộ, cách làng tôi chừng mười lăm cây số. Bác tài gọi điện một hồi, rồi bảo cả xe chịu khó chờ, nhà xe sẽ cho chiếc khác đến đón.
+[nen:gio-dem|0.055]
+[ke] Gió đồng thổi buốt. Tôi gọi về nhà để báo. Máy không vào. Gọi lại, vẫn không vào. Chỗ ấy sóng yếu, vạch sóng cứ chập chờn.
+[ke] Mười hai giờ đêm, pháo hoa thị trấn nở trên nền trời phía xa. Cả xe đứng bên lề đường, có người vỗ tay, có người chúc nhau năm mới. Lần đầu tiên trong đời tôi đón giao thừa ở ngoài đường.
+[ke] Hơn hai mươi phút sau, chiếc xe thứ hai mới tới, đèn pha chói lóa. Người ta chen nhau lên. Tôi vừa đặt chân lên bậc thì điện thoại rung. Mẹ gọi.
+[ke] Tôi lùi xuống để nghe cho rõ.
+[vai:me] Khải à? Con đến đâu rồi? Mẹ gọi cả tối không được, cứ sợ làm sao.
+[ke] Tôi bảo xe hỏng, con đang lên xe khác. Mẹ cứ hỏi đi hỏi lại, giọng mừng quýnh. Phụ xe gào lên giục. Sau lưng tôi, một chị bế đứa con nhỏ đang ho trong chăn, chân luống cuống. Tôi vẫy tay bảo chị cứ lên trước.
+[ke] Chị ấy lên. Cửa xe đóng lại. Ghế cuối cùng đã có người.
+[ke] Phụ xe thò đầu ra, bảo xe chật rồi, ai còn lại thì chờ chuyến sau.
+[ke] Tôi đứng nhìn đèn hậu đỏ lịm dần trên con đường đê. Trong điện thoại, mẹ vẫn đang nói.
+[vai:me] Mẹ vừa khấn xong đấy. Mẹ khấn cho con về bình an.
+[ke] Cuối cùng tôi gọi một ông xe ôm, đi đường làng mà về.
+
+[nen:het]
+[ke] Gần một giờ rưỡi sáng, xe ôm thả tôi ở đầu ngõ. Ngõ nhà tôi tối om. Mùi hương trầm, mùi pháo, mùi lá dong đun bánh còn vương trong không khí.
+[ke] Đi được mấy bước thì tôi thấy một người đàn ông đứng ngay trước cổng nhà tôi.
+[ke] Ông ta mặc áo dài the đen, phẳng phiu như vừa là xong. Cổng nhà tôi mở toang, đèn trong nhà sáng trưng, thế mà ông ta vẫn đứng ở bên ngoài, hai tay chắp trước bụng, mặt quay vào trong sân. Sương đêm đọng thành giọt trên vai áo ông ta, như thể ông ta đã đứng đó rất lâu.
+[ke] Thấy tôi, ông ta lùi sang một bên, nhường hết lối đi. Rồi ông ta cúi đầu chào, cúi thấp đến mức tôi nhìn thấy cả đỉnh đầu chải mượt.
+[vai:khach] Anh Khải về muộn.
+[ke] Tôi giật mình. Tôi chưa từng gặp người này.
+[ke] Ông ta ngẩng lên, mỉm cười. Nụ cười rất hiền, rất vừa phải.
+[vai:khach] Nhà mình đủ người rồi.
+[ke] Nói xong, ông ta lùi ba bước, mặt vẫn hướng vào cổng nhà tôi. Ba bước đều nhau, chậm rãi. Rồi ông ta mới quay lưng, đi ra phía đầu ngõ, không vội vàng, không ngoái lại.
+
+[ke] Mẹ ngồi ở bàn nước, mặt mày rạng rỡ. Thấy tôi, mẹ đứng bật dậy, ôm chầm lấy tôi.
+[ke] Bố ngồi ở ghế bên cạnh, rót cho tôi chén nước chè. Bố không nói gì, nhưng tay bố run run. Tôi biết bố đã lo cả tối.
+[ke] Tôi hỏi người đàn ông áo the đứng ngoài cổng là ai.
+[ke] Mẹ cười, hạ giọng như kể một bí mật:
+[vai:me] Người xông đất nhà mình đấy. Chị Thoa giới thiệu. Chị ấy bảo nhà ông Tư cuối xóm, mấy năm trước được ông này xông đất, đang nợ ngập đầu mà ra Giêng trả sạch, cuối năm xây được nhà hai tầng.
+[ke] Bà Thoa là chủ họ trong làng. Năm ngoái mẹ bốc họ để lo tiền thuốc cho bố, rồi làm ăn thua lỗ, không đóng tiếp được. Tiền lãi cứ thế chồng lên. Tôi biết nhà tôi đang nợ bà ấy một khoản không nhỏ.
+[ke] Ông ấy tên gì hả mẹ?
+[ke] Mẹ ngẩn ra.
+[vai:me] Ừ nhỉ. Mẹ quên không hỏi.
+[ke] Rồi mẹ nhíu mày.
+[vai:me] Mà con gặp ông ấy ở cổng à? Ông ấy chào về từ lúc chưa đến mười hai rưỡi cơ mà.
+[ke] Bố nhìn đồng hồ treo tường. Gần một giờ rưỡi. Không ai nói gì nữa.
+
+[sfx:go-cua-3|0.32]
+[ke] Mẹ kể, đúng giao thừa có ba tiếng gõ cổng. Ông ta đứng ngoài, chờ mẹ ra mời đến lần thứ hai mới chịu bước vào, bước chân phải trước. Ông ta ngồi rất thẳng, hỏi han bố mẹ tôi, uống cạn chén nước, rồi úp chén xuống đĩa. Trước khi về, ông ta hỏi nhà mình mấy người. Mẹ bảo trong nhà có ba người, con trai thì còn đi đường chưa về. Ông ta gật đầu, đếm khẽ bằng mấy ngón tay.
+[ke] Rồi ông ta hỏi năm mới nhà mình cầu gì.
+[ke] Mẹ cầu ba điều. Con trai đi đường về bình an. Nhà sạch nợ. Năm mới làm ăn gặp may.
+[ke] Ông ta nghe xong, đứng dậy, cúi chào:
+[vai:khach] Vâng. Nhà mình sẽ được như ý.
+[ke] Mẹ kể tiếp:
+[vai:me] Ông ấy vừa ra đến sân, mẹ cầm máy gọi con. Gọi cả tối không được, thế mà lần này vào ngay. Đấy, con thấy linh chưa.
+[ke] Tôi nhớ lại cái lúc tôi lùi khỏi bậc xe để nghe máy. Tôi không nói gì.
+
+[ke] Tôi đi xuống buồng trong.
+[ke] Bà nội không ngủ. Bà ngồi dựa lưng vào thành giường, chăn bông đắp ngang bụng. Thấy tôi, bà giơ tay ra. Tôi nắm lấy. Tay bà lạnh ngắt.
+[vai:ba] Cháu về rồi à. Đi đường có làm sao không?
+[ke] Cháu không sao. Bà ngủ đi, khuya rồi.
+[ke] Bà không buông tay tôi.
+[vai:ba] Đứa nào mở cửa?
+[ke] Mẹ cháu ạ. Có người xông đất, bà Thoa giới thiệu.
+[ke] Bà không đáp ngay.
+[vai:ba] Hôm hai tám, cái Thoa sang nhà, bà nghe được. Bà đã bảo mẹ cháu rồi. Xông đất thì phải người quen, người trong xóm, người mình biết nhà biết cửa.
+[ke] Bà nhìn ra cửa buồng.
+[vai:ba] Mẹ cháu chờ bà ngủ mới mở cửa. Bà nghe tiếng then cổng lúc nửa đêm.
+[ke] Chắc mẹ cháu lo chuyện nợ quá bà ạ.
+[vai:ba] Ừ. Lo quá thì người ta mở cửa cho cả người lạ.
+[ke] Tôi kéo chăn đắp cho bà, rồi đi ra.
+
+[ke] Đêm ấy tôi nằm ở gian ngoài, không sao ngủ được.
+[nen:gio-dem|0.035]
+[ke] Khoảng ba giờ sáng, tôi nghe trong buồng bà có tiếng quạt nan. Phành phạch. Phành phạch. Đều đều, rất chậm, như có ai ngồi bên giường quạt cho người ốm.
+[ke] Đêm đầu năm, trời rét cắt da. Bà tôi không bao giờ quạt.
+[ke] Tôi trở dậy, đi chân trần trên nền gạch lạnh, đến trước cửa buồng. Tiếng quạt vẫn đều đều ở bên trong. Tôi đẩy cửa.
+[ke] Tiếng quạt tắt ngay lập tức.
+[ke] Bà nằm nghiêng, ngủ say, hơi thở nhẹ. Trong buồng không có ai khác. Chiếc quạt nan cũ vẫn treo trên cái đinh ở vách, chỗ nó vẫn treo từ hồi tôi còn bé.
+[ke] Nó đang đung đưa.
+[ke] Tôi đứng nhìn cho đến khi nó dừng hẳn. Rồi tôi khép cửa lại, ngồi ở gian ngoài đến sáng.
+
+[nen:het]
+[ke] Sáng mùng Một, Ngân gọi cho tôi từ rất sớm. Giọng cô ấy run run. Cô ấy hỏi tôi đi xe nào về, rồi gửi cho tôi một bài báo.
+[ke] Đêm giao thừa, một xe khách lật xuống ruộng ở khúc cua đê, khoảng mười hai giờ bốn mươi. Nhiều người bị thương, được đưa lên bệnh viện tỉnh. Tôi nhìn tên nhà xe trong bài báo. Cùng nhà xe đã đón khách của chuyến tôi đi.
+[ke] Tôi ngồi phịch xuống mép phản. Tôi nghĩ đến chị bế con đã lên cái ghế cuối cùng.
+[ke] Tôi gọi vào số điện thoại của nhà xe, gọi đến lần thứ năm mới có người nghe. Người ta xác nhận đó là chiếc xe đón khách từ chuyến bị hỏng của tôi. Hai mẹ con ngồi cuối xe đang nằm ở bệnh viện tỉnh. Chị bị gãy tay. Đứa bé đang được theo dõi, chưa biết thế nào.
+[ke] Tôi ghi lại tên bệnh viện, tên khoa. Tôi nhắn cho Ngân rằng tôi không sao, tôi lỡ chuyến vì đứng nghe điện thoại của mẹ. Ngân nhắn lại rất ngắn: may quá, em cứ sợ mãi.
+[ke] Tôi muốn nói với cô ấy là tôi cũng sợ. Nhưng tôi không biết mình đang sợ cái gì.
+
+[ke] Ngoài sân, nắng xuân nhạt. Mẹ bày mâm cỗ mùng Một, bánh chưng, giò lụa, đĩa xôi gấc đỏ au. Bố mặc áo sơ mi mới, thắp hương lên bàn thờ ông nội. Cành đào trong góc nhà nở thêm mấy bông.
+[ke] Bà nội chống gậy đi ra từ buồng trong. Bà mặc chiếc áo nhung tím, cái áo chỉ mặc ngày Tết. Tóc bà búi gọn. Bà đứng ở đầu hè, nhìn mâm cỗ, nhìn con trai, con dâu.
+[ke] Mọi năm, sáng mùng Một, bố mẹ tôi đứng trước mặt bà, chắp tay chúc u năm mới sống lâu.
+[ke] Bố quay lại, nhìn bà một thoáng, rồi gật đầu, lịch sự như chào một người hàng xóm sang chơi.
+[ke] Mẹ vội rót chén nước, hai tay đưa ra, giọng niềm nở như đón khách:
+[vai:me] Bà Lành dậy rồi ạ. Bà uống nước. Bà cứ ở đây ăn Tết với nhà cháu cho vui.
+[ke] Bà cầm chén nước. Bà nhìn mẹ tôi.
+[vai:ba] Con nói gì thế. U đây mà.
+[ke] Mẹ cười, hơi ngượng, như nghe một người già nói lẫn.
+[vai:me] Vâng, bà cứ ngồi đây ạ.
+[ke] Tôi nhìn sang bố.
+[ke] Bố, bà chúc Tết bố kìa.
+[ke] Bố cắm nén hương vào bát hương, nhìn tôi rồi nhìn bà, vẻ mặt như cố nhớ ra một điều gì đó mà không nhớ được.
+[vai:bo] Ừ. Bà Lành ở với nhà mình lâu rồi, con nhỉ.
+[ke] Rồi bố rút trong túi áo ra một phong bao đỏ, bước đến, hai tay đưa cho bà.
+[vai:bo] Năm mới, cháu chúc bà Lành mạnh khỏe.
+[ke] Bà đỡ lấy phong bao. Tay bà run run. Bà nhìn con trai mình rất lâu.
+[ke] Rồi bà cúi đầu, cảm ơn. Như cảm ơn một người lạ.
+[nen:het]
+[z:2.5]

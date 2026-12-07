@@ -1,2 +1,2 @@
-# 07/12: thử giọng Người xông đất (so sánh người kể, bà Lành, Tí, tiếng quạt, dép)
-tts-thu/kich-ban/thu-giong-nguoi-xong-dat.txt tts-thu/kich-ban/phan-vai-thu-nguoi-xong-dat.json
+# 07/12 20h: Người xông đất tập 1 (giọng theo đề xuất ChatGPT, bản xem thử)
+tts-thu/kich-ban/nguoi-xong-dat-tap-01.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
