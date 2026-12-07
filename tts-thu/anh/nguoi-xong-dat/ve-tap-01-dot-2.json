@@ -1,0 +1,30 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "03-xe-hong",
+      "doan": "Gió đồng thổi buốt",
+      "prompt": "A stranded Vietnamese long-distance passenger bus on the shoulder of a rural highway near midnight, cold mist over empty fields; the young man in a dark puffer jacket and backpack stands from directly behind, looking toward the road."
+    },
+    {
+      "ma": "08-no-ho",
+      "doan": "Bà Thoa là chủ họ",
+      "prompt": "Still life on a family tea table: a folded debt note shown from the blank back side, a small medicine packet turned to its plain side, and a ceramic teacup, with a blurred peach branch in warm indoor light."
+    },
+    {
+      "ma": "10-ba-dieu",
+      "doan": "Ông ấy vừa ra đến sân",
+      "prompt": "A middle-aged woman in a cardigan stands with her back to the camera beside the tea table, holding a smartphone to her ear; an inverted teacup on its saucer sits centered in the foreground, with the open courtyard doorway behind."
+    },
+    {
+      "ma": "12-quat-dem",
+      "doan": "tôi nghe trong buồng bà",
+      "prompt": "Cold predawn corridor in a rural house, the young man barefoot and seen from directly behind as he approaches a closed wooden bedroom door; a faint strip of warm light leaks beneath the centered door."
+    },
+    {
+      "ma": "14-xe-lat",
+      "doan": "một xe khách lật xuống ruộng",
+      "prompt": "Night accident scene: a Vietnamese long-distance passenger bus lies tilted in a dark field beside a rural embankment around 0:40 a.m., with distant emergency lights and wet ground reflecting faint light, no people in the foreground."
+    }
+  ]
+}

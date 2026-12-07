@@ -1,3 +1,3 @@
-tts-thu/anh/nguoi-xong-dat/ve-thu-v2.json
-tts-thu/out-anh-nxd-thu-v2
-# 07/12 20h: thử 8 cảnh khó theo prompt v2
+tts-thu/anh/nguoi-xong-dat/ve-tap-01-dot-2.json
+tts-thu/out-anh-nxd-tap-01-v2
+# 07/12 20h: tập 1 đợt 2, 5 cảnh ít rủi ro (prompt v2)
