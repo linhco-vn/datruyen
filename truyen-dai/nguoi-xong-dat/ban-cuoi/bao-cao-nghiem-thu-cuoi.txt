@@ -1,15 +1,15 @@
 BÁO CÁO NGHIỆM THU CUỐI – NGƯỜI XÔNG ĐẤT
-Ngày 06/12/2026
+Ngày 07/12/2026 (bản khóa chữ)
 
 I. SỐ LIỆU
 
 Phần            | Số tiếng | Thời lượng ước tính
-Phần 1 – Người về muộn   | 1.827 | ~12 phút
+Phần 1 – Người về muộn   | 1.828 | ~12 phút
 Phần 2 – Lộc vào nhà     | 1.914 | ~12,5 phút
-Phần 3 – Món nợ đầu tiên | 2.052 | ~13 phút
-Phần 4 – Người dẫn đường | 2.036 | ~13 phút
-Phần 5 – Hạ nêu          | 2.186 | ~14 phút
-Tổng                     | 10.015 | ~65 phút
+Phần 3 – Món nợ đầu tiên | 2.091 | ~13,5 phút
+Phần 4 – Người dẫn đường | 2.121 | ~13,5 phút
+Phần 5 – Hạ nêu          | 2.203 | ~14 phút
+Tổng                     | 10.157 | ~65 phút 32 giây
 
 Số tiếng đếm phần lời kể và lời thoại, không tính tên phần.
 Thời lượng ước tính theo nhịp đọc thực tế của bộ Ngôi mộ hướng Bắc trên kênh: khoảng 155 tiếng mỗi phút, đã tính các khoảng ngừng và hiệu ứng. Sai số khoảng 10%.
@@ -125,3 +125,22 @@ VI. TRẠNG THÁI
 
 - Chưa chỉnh lời văn để phục vụ TTS. Chưa dựng audio.
 - Toàn bộ bản truyện chính thức gửi ChatGPT kiểm định lần cuối trước khi sản xuất audio.
+
+VII. SỬA SAU KIỂM ĐỊNH CUỐI (07/12/2026)
+
+1. P5: lời người xông đất đổi thành "Bà Lành đi hay ở, còn tùy anh Khải. Nếu bà Lành ở lại, dòng mùng Bảy bà để trống."
+2. P5: bà Thoa tự nguyện dừng dẫn đường: "Nợ năm xưa, nhà tôi trả bằng thằng Tí rồi. Còn việc dẫn đường, tôi xin dừng ở đây. Từ Tết sau, tôi không dẫn ông đến nhà nào nữa." Khách: "Vâng. Bà thôi dẫn đường, tôi thôi ứng cho bà."
+3. P4: Khải biết tên Tí từ anh Toàn sáng mùng Năm. Bà Thoa xác nhận: "Năm ấy nó lên bảy. Ông ấy đưa nó đi lúc tắt nắng chiều mùng Bảy."
+4. P4: khuya mùng Năm, Khải kể chuyện bà Thoa và Tí cho bà nội nghe.
+5. P5: "tôi dẫn ông ấy đến sáu nhà" thành "trước nhà này, tôi đã dẫn ông ấy đến sáu nhà".
+6. P3: ông Tư biết bà Tư là vợ qua con cái, họ hàng, tờ đăng ký kết hôn, nhưng không nhớ gì về bà. Bỏ "xưng cháu". "Không nhận ra" đổi thành "không còn nhớ gì về".
+7. P5: bà Lành bỏ cách gọi "chị", hỏi thẳng "Cái đêm thằng Tí đi…".
+8. Câu chữ:
+   - "Đêm mùng Một Tết" thành "Đêm đầu năm".
+   - "Bố đặt nén hương xuống" thành "Bố cắm nén hương vào bát hương".
+   - "Bà nhà đang thức chờ anh" thành "Bà nội anh đang thức chờ anh".
+   - "hồi còn con gái" thành "hồi mới về làm dâu".
+   - Bỏ chi tiết điện thoại rung vì tin nhắn cũ, thay bằng "Tôi mở điện thoại".
+   - "lãi đã thu quá" thành "tiền lãi đã thu quá mức".
+
+Tổng mới: 10.157 tiếng (+142), khoảng 65 phút 32 giây ở 155 tiếng/phút.
