@@ -8,10 +8,12 @@
  },
  "ba": {
   "mau": "mau-ba",
-  "tempo": 0.9,
-  "denoise": true,
+  "tempo": 0.95,
+  "denoise": false,
   "temperature": 0.5,
-  "gap": 0.5
+  "gap": 0.5,
+  "chot": true,
+  "ghi_chu": "cấu hình đã chốt ở bà Lài"
  },
  "me": {
   "mau": "mau-me",
@@ -41,9 +43,12 @@
   "gap": 0.5
  },
  "ti": {
-  "vieneu": "Trúc Ly",
+  "mau": "mau-tre",
   "tempo": 1.0,
+  "denoise": true,
   "temperature": 0.5,
-  "gap": 0.4
+  "gap": 0.4,
+  "fx": "tre-con-nhe+ky-uc",
+  "ghi_chu": "phương án B – chờ chủ dự án nghe"
  }
 }

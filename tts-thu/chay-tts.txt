@@ -1,2 +1,2 @@
-# 07/12 20h40: Người xông đất tập 1, người kể = giọng chú (chủ dự án chốt)
-tts-thu/kich-ban/nguoi-xong-dat-tap-01.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+# 07/12 20h45: Người xông đất tập 1 – bản âm thanh đề xuất của Claude (giọng chú, tiếng thật, quạt nan, điện thoại)
+tts-thu/kich-ban/nguoi-xong-dat-tap-01-claude.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
