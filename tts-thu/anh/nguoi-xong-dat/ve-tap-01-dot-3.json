@@ -1,0 +1,45 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "01-ben-xe",
+      "doan": "",
+      "prompt": "Seen from directly behind, a young man in a dark puffer jacket with a backpack joins a dense crowd boarding a Vietnamese long-distance passenger bus (coach) at dusk, passengers holding peach blossom branches wrapped in plain paper."
+    },
+    {
+      "ma": "07-ve-nha",
+      "doan": "Bố ngồi ở ghế bên cạnh",
+      "prompt": "Close overhead view of a father's hands in old khaki jacket sleeves pouring steaming tea into a ceramic cup, his returning son's dark puffer sleeve beside it, warm lamplight on a plain wooden table at half past one at night."
+    },
+    {
+      "ma": "08-no-ho",
+      "doan": "Bà Thoa là chủ họ",
+      "prompt": "A single folded sheet of plain blank paper beside a ceramic teacup and a small plain paper medicine packet, centered on a wooden table, blurred peach branch in warm lamplight."
+    },
+    {
+      "ma": "09-loi-moi",
+      "doan": "đúng giao thừa có ba tiếng",
+      "prompt": "At midnight, close view of a middle-aged woman's cardigan sleeve and hand lifting the wooden gate latch from inside, a distant dark silhouette against the bright courtyard doorway, black silk tunic (ao the) and black turban (khan xep)."
+    },
+    {
+      "ma": "11-loi-ba",
+      "doan": "Xông đất thì phải người quen",
+      "prompt": "Close view of a very old woman's thin bony hand holding her grandson's hand above a thick quilt, a dark puffer sleeve beside her wrist, centered clasped hands in gentle warm bedside lamplight."
+    },
+    {
+      "ma": "12-quat-dem",
+      "doan": "tôi nghe trong buồng bà",
+      "prompt": "Seen from directly behind, a young man wearing a thick sweater and long trousers walks barefoot on cold tiles toward a closed wooden bedroom door, dark corridor lit by a faint line of warm light under the door and soft blue ambient light."
+    },
+    {
+      "ma": "17-chen-nuoc",
+      "doan": "Mẹ vội rót chén nước",
+      "prompt": "Close view of two hands in cardigan sleeves offering a ceramic teacup toward the thin bony hands of an elderly woman in purple velvet sleeves, cup centered between their hands in soft winter morning light."
+    },
+    {
+      "ma": "18-li-xi",
+      "doan": "Rồi bố rút trong túi áo",
+      "prompt": "Close view of a plain red envelope held horizontally between a father's hands in khaki sleeves and an elderly woman's thin bony hands in purple velvet sleeves, wooden walking stick nearby, morning light over the table."
+    }
+  ]
+}
