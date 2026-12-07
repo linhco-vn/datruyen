@@ -1,0 +1,45 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "t1-06-khach-cuoi-chao",
+      "doan": "ông ta lùi sang một bên",
+      "prompt": "Night scene at a plain rural gateway: a perfectly calm man in black silk tunic (ao the) and black turban (khan xep) bows with hands clasped, while the young man is seen from directly behind at the threshold; strong backlight from the house, both figures mostly silhouette."
+    },
+    {
+      "ma": "t1-01-ben-xe",
+      "doan": "",
+      "prompt": "Crowded Vietnamese coach station in late afternoon, seen from behind a young man about 28 in a dark puffer jacket with a backpack; passengers carry wrapped peach branches and square green rice cakes, concrete walls kept plain, busy Tet travel atmosphere."
+    },
+    {
+      "ma": "t1-16-mam-co",
+      "doan": "Bà nội chống gậy đi ra",
+      "prompt": "An elderly woman in a purple velvet jacket, small bun, and wooden walking stick stands at the threshold facing a Tet meal with square rice cakes and red sticky rice; the family are seen only from behind, festive dishes centered."
+    },
+    {
+      "ma": "t2-07-ba-ngoai-cong",
+      "doan": "Cái ô đen của bố",
+      "prompt": "Fine drizzle outside a locked wooden gate: an elderly woman in a purple velvet jacket stands under a plain black umbrella, one hand holding a plain red envelope and the other a walking stick, seen in three-quarter back view."
+    },
+    {
+      "ma": "t2-15-ba-bi-bo-qua",
+      "doan": "Mẹ bày ra ba cái bát",
+      "prompt": "Top-down dinner-table view: exactly three bowls and three pairs of chopsticks are set, while the elderly woman in purple velvet sits at the fourth place; three family members turn away from her, one arm reaching past her toward the fish sauce bowl."
+    },
+    {
+      "ma": "t3-13-ban-tho-ti",
+      "doan": "Trong buồng bà Thoa có",
+      "prompt": "A small wooden altar behind a faded floral curtain, with an incense bowl and a photo frame seen from the side so the image is indistinct; below it rests a pair of worn oversized foam slippers, dim night lighting."
+    },
+    {
+      "ma": "t4-14-quat-chay",
+      "doan": "Ông ta ngồi ở mép giường",
+      "prompt": "Inside the bedroom, a calm man in black silk tunic and black turban sits beside the elderly woman under her quilt, slowly fanning her with half of a scorched broken bamboo fan; the burned fan is centered."
+    },
+    {
+      "ma": "t5-14-ngan-den",
+      "doan": "Một cô gái đứng ngoài",
+      "prompt": "At bright winter noon, a young woman carrying a gift bag stands outside a rural wooden gateway, head turned away and hair stirred by the cold wind; inside the gate, the young man in a dark puffer jacket waits for her, both kept from back or side."
+    }
+  ]
+}

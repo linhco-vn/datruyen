@@ -1,95 +1,95 @@
 {
-  "phong_cach": "cinematic film still, rural northern Vietnam village during Lunar New Year in the present day, late winter, cold damp air, drizzle or mist, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no calligraphy, no watermark, no gore, no visible faces",
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
   "canh": [
     {
       "ma": "01-ha-neu",
       "doan": "",
-      "prompt": "A tall plain bamboo New Year pole being lowered in a misty rural courtyard by distant adults seen from behind, a young man in dark puffer jacket seated centrally on a brick doorstep with a black plastic money bag."
+      "prompt": "A plain bamboo New Year pole with no hanging papers is being lowered in a misty rural courtyard by distant adults shown from behind; on the brick doorstep a young man in a dark puffer jacket sits with a black plastic money bag."
     },
     {
       "ma": "02-loi-ti",
       "doan": "Tí chỉ đến được với người",
-      "prompt": "A young man in dark puffer jacket sitting on a doorstep, seen from behind, looking toward the centered open gate and an empty misty lane; a black plastic money bag near his knees, no child visible."
+      "prompt": "A young man in a dark puffer jacket sits on the doorstep, seen from behind, looking toward the centered open gate and an empty misty lane; the black plastic money bag rests near his knees."
     },
     {
       "ma": "03-loi-nhan-thoa",
       "doan": "tôi sang nhà bà Thoa lần cuối",
-      "prompt": "A young man with short black hair in dark puffer jacket stands centrally outside a closed rural wooden gate, speaking through the narrow gap, his back to camera; cold clear morning, empty lane, no visible people inside."
+      "prompt": "A young man in a dark puffer jacket stands outside a closed rural wooden gate speaking through the narrow gap, his back to the camera; cold clear morning and empty lane around him."
     },
     {
       "ma": "04-tay-nai-nang-tat",
       "doan": "Tay nải lại nằm trên giường",
-      "prompt": "A tightly tied brown cloth bundle centered on a bed beside an 83-year-old woman in purple velvet traditional jacket with wooden walking stick, her face turned away, the last golden afternoon light stretching across the quilt."
+      "prompt": "A tightly tied brown cloth bundle lies centered on a bed beside the elderly woman in her purple velvet jacket and walking stick; she sits nearby turned partly away as the last golden light crosses the quilt."
     },
     {
       "ma": "05-thoa-toi",
       "doan": "Có tiếng chân ngoài cổng",
-      "prompt": "A woman about 60 with messy hair and felt coat thrown on in a hurry stands centered at a rural gate clutching a blue-covered notebook; beyond her a black silk robed guest and elderly woman in purple stand in fading sunlight, faces hidden."
+      "prompt": "A woman about 60 in a red felt coat with messy hair clutches a blue-covered notebook at the centered gate; farther inside the fading courtyard stand the black-clad guest and the elderly woman with her bundle, all arranged in layered back or side view."
     },
     {
       "ma": "06-quay-lung",
       "doan": "Bà Thoa nhìn xuống cuốn sổ",
-      "prompt": "Rear view of a woman about 60 in a felt coat holding a blue-covered notebook against her chest, pausing at the centered gate as she starts to leave; elderly woman in purple velvet behind her, last sunlight on roof tiles."
+      "prompt": "Rear view of the older woman in her red felt coat holding the blue-covered notebook to her chest as she pauses near the gate; behind her, the elderly woman in purple velvet waits in the last light."
     },
     {
       "ma": "07-tra-tien",
       "doan": "Bà quay sang bố tôi",
-      "prompt": "Centered close view of a thin middle-aged father's hands offering a black plastic money bag wrapped in newspaper to a woman's hands in felt coat sleeves; blue-covered notebook tucked under her arm, golden dusk light, no faces."
+      "prompt": "Close centered view of the father's hands offering a black plastic money bag to the hands of the older woman in red felt coat, the blue-covered notebook tucked under her arm, golden dusk light on their sleeves."
     },
     {
       "ma": "08-me-nhan-mat",
       "doan": "có tiếng mẹ hít vào một hơi",
-      "prompt": "A middle-aged woman in a cardigan with tied-back hair stands facing an 83-year-old woman in purple velvet with a wooden walking stick, both seen from behind and side with faces fully obscured; centered hesitant reunion in fading sunlight."
+      "prompt": "Over the shoulder of the middle-aged mother in a cardigan, the elderly woman in purple velvet stands in soft sunset backlight holding her walking stick; the older woman's silhouette is clearer than her features, recognition arriving in the posture."
     },
     {
       "ma": "09-khi-tra-no",
       "doan": "Anh tự nguyện chứ",
-      "prompt": "A young man in dark puffer jacket stands opposite a perfectly calm man in black silk ao the and black khan xep, hands clasped, centered silhouettes on a brick courtyard; elderly woman in purple velvet behind, sunset almost gone."
+      "prompt": "In the brick courtyard at near sunset, a young man in a dark puffer jacket stands opposite the calm guest in black silk tunic and black turban, hands clasped; the elderly woman waits behind them with her bundle."
     },
     {
       "ma": "10-u-cho-duoc",
       "doan": "mẹ khuỵu xuống bậc thềm",
-      "prompt": "An 83-year-old woman in purple velvet rests her thin bony hand on the bowed head of a kneeling middle-aged man in old khaki jacket; a middle-aged woman embraces her knees beside a brown cloth bundle, centered, faces hidden."
+      "prompt": "The elderly woman in purple velvet rests her thin hand on the bowed head of a kneeling middle-aged man in an old khaki jacket while a middle-aged woman clings to her knees beside the brown cloth bundle; composition centered, all heads lowered or turned away."
     },
     {
       "ma": "11-khach-ra-cong",
       "doan": "Ông ta cúi chào cả nhà tôi",
-      "prompt": "Rear view of a man in black silk ao the and black khan xep at the centered rural gateway, hands clasped as he turns slightly toward the house, dusk sky and final gold light fading beyond the tiled roof."
+      "prompt": "Rear view of the guest in black silk tunic and black turban at the rural gateway, one hand quietly raised as if counting on his fingers while he turns slightly back toward the house; dusk sky fading above the tiled roof."
     },
     {
       "ma": "12-ti-vay-tay",
       "doan": "có một bóng trẻ con lẽo đẽo",
-      "prompt": "The small back silhouette of a boy about seven in oversized adult foam slippers walking away along a peaceful village lane, one hand lifted in farewell; a calm black-robed man's back farther ahead, both centered in blue dusk."
+      "prompt": "The small back silhouette of a boy about seven in oversized foam slippers walks away along a village lane with one hand lifted in farewell; farther ahead the calm black-clad man continues down the blue dusk road."
     },
     {
       "ma": "13-bon-ten",
       "doan": "tôi mở cuốn sổ",
-      "prompt": "Overhead centered view of an open notebook with four softly blurred entries that cannot be read, a young man's hand suspended above the last line, smartphone face down and closed velvet ring box nearby, solitary lamplight."
+      "prompt": "Overhead view of an open notebook with four softly blurred entries, a young man's hand suspended above the last line, smartphone turned down and closed velvet ring box nearby under solitary lamplight."
     },
     {
       "ma": "14-ngan-den",
       "doan": "Một cô gái đứng ngoài",
-      "prompt": "A young woman carrying a gift bag stands outside a centered rural wooden gateway at bright winter noon, hair stirred by the cold wind, head turned away, seen from behind; a young man in dark puffer jacket stands inside, both faces hidden."
+      "prompt": "At bright winter noon, a young woman carrying a gift bag stands outside a rural wooden gateway, head turned away and hair stirred by the cold wind; inside the gate, the young man in a dark puffer jacket waits for her, both kept from back or side."
     },
     {
       "ma": "15-nhan-va-loi-nhan",
       "doan": "Tôi đưa tay vào túi áo",
-      "prompt": "Close centered view of a young man's hands holding an open velvet ring box beside a smartphone, gift bag visible in the young woman's hands beyond the wooden gate, brighter clean winter daylight, no screen writing or visible faces."
+      "prompt": "Close centered view of the young man's hands holding an open velvet ring box beside a smartphone, while beyond the gate the gift bag hangs from the young woman's hands in clean winter daylight."
     },
     {
       "ma": "16-chuoc-loi",
       "doan": "Bà Thoa giải tán dây họ",
-      "prompt": "A woman about 60 in a felt coat sits alone at a wooden table with her blue-covered notebook, several blank folded papers and a few indistinct banknotes, viewed from behind; centered scene, gray afternoon light, empty chairs."
+      "prompt": "A woman about 60 in a red felt coat sits alone at a wooden table with her blue-covered notebook, several blank folded papers, and an empty teacup; seen from behind in gray afternoon light, empty chairs around her."
     },
     {
       "ma": "17-cong-dong",
       "doan": "Không ai tha cho bà",
-      "prompt": "A woman about 60 in a felt coat stands with her back to camera before a firmly closed rural gate, holding a blue-covered notebook against her chest, centered silhouette in quiet winter daylight, empty lane around her."
+      "prompt": "A woman about 60 in a red felt coat stands with her back to the camera before a firmly closed rural gate, blue-covered notebook held tight to her chest, quiet winter daylight on the empty lane."
     },
     {
       "ma": "18-moi-vao-nha",
       "doan": "Tôi không nhớ cô ấy của",
-      "prompt": "A young man in dark puffer jacket opens a rural wooden gate inward for a young woman carrying a gift bag, both seen from behind walking toward the brighter courtyard; centered open threshold, gentle clean midday light, no faces."
+      "prompt": "A young man in a dark puffer jacket opens a rural wooden gate inward for a young woman carrying a gift bag; both are seen from behind as they walk toward the brighter courtyard, open threshold centered."
     }
   ]
 }

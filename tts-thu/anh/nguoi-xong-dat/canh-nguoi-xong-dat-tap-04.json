@@ -1,95 +1,95 @@
 {
-  "phong_cach": "cinematic film still, rural northern Vietnam village during Lunar New Year in the present day, late winter, cold damp air, drizzle or mist, muted desaturated colors, soft film grain, realistic photography, absolutely no text, no letters, no writing, no Chinese characters, no calligraphy, no watermark, no gore, no visible faces",
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
   "canh": [
     {
       "ma": "01-hai-mon-no",
       "doan": "",
-      "prompt": "A young man with short black hair in dark puffer jacket sits alone at a rural tea table, an open notebook with blurred pages and two empty teacups centered, pale winter morning through the doorway, his face turned away."
+      "prompt": "A young man in a dark puffer jacket sits alone at a rural tea table, an open notebook with blurred pages and two empty teacups centered before him, pale winter morning entering through the doorway."
     },
     {
       "ma": "02-bon-nan-nhan",
       "doan": "Bà đưa tay nhấc chén nước",
-      "prompt": "Close centered view of a woman about 60 in a felt coat lifting a ceramic teacup without drinking, blue-covered notebook lying closed beside it, young man's dark puffer sleeve across the table; all faces excluded."
+      "prompt": "Close view of a woman about 60 in a red felt coat lifting a ceramic teacup without drinking, a blue-covered notebook closed beside it; across the table, the young man's dark sleeve enters the frame."
     },
     {
       "ma": "03-nuoc-sanh",
       "doan": "Bà biết họ đi đâu",
-      "prompt": "Close view of spilled tea on a worn wooden table, a woman's felt coat sleeve and hands beside a blue-covered notebook, young man seated opposite out of focus; centered spill, cold daylight, no visible faces."
+      "prompt": "Close view of tea spilling across a worn wooden tabletop beside the blue-covered notebook, the red felt sleeve of the older woman near the spill, cold daylight flattening the scene."
     },
     {
       "ma": "04-anh-ti",
       "doan": "Bà Thoa giật mình khi nghe",
-      "prompt": "A woman about 60 in a felt coat sits at a tea table, hands gripping the chair arms, seen from behind; a blue-covered notebook lies closed nearby, a floral curtain and shadowed altar in the background, centered seated figure."
+      "prompt": "A woman about 60 in a red felt coat sits rigidly at a tea table seen from behind, fingers tight on the chair arms; a floral curtain and the shadowed outline of the small altar sit in the background."
     },
     {
       "ma": "05-khong-nhan-tien",
       "doan": "nhà tôi sẽ trả lại đúng số",
-      "prompt": "A woman about 60 in a felt coat stands rigidly beside a rural doorway, arms close to her sides, young man in dark puffer jacket facing her from behind; both centrally placed, faces hidden."
+      "prompt": "At a rural doorway, the older woman in a red felt coat stands rigid and unmoving while a young man in a dark puffer jacket stands opposite her from behind, both centered in a tense pause."
     },
     {
       "ma": "06-so-no",
       "doan": "Nhà mình nợ chị Thoa gần",
-      "prompt": "A middle-aged woman in a cardigan stands abruptly beside the tea table, thin middle-aged father in old khaki jacket seated nearby, young man in dark puffer jacket facing them; rear views, centered table in tense evening light."
+      "prompt": "Evening inside the house: a middle-aged woman in a cardigan rises beside the tea table while the father in an old khaki jacket stays seated nearby; the young man stands toward them from behind, table centered."
     },
     {
       "ma": "07-so-nau-an",
       "doan": "Mẹ đọc dòng chữ",
-      "prompt": "Close overhead view of an old clothbound recipe notebook opened on a wooden table, a middle-aged woman's fingers slowly tracing a blurred blank-looking line, cardigan sleeves visible; centered notebook, no readable handwriting."
+      "prompt": "Overhead close view of an old clothbound recipe notebook opened on a wooden table, a middle-aged woman's fingers slowly tracing one blurred line, cardigan sleeves and lamplight emphasizing memory and loss."
     },
     {
       "ma": "08-gom-tien",
       "doan": "tôi mở ứng dụng ngân hàng",
-      "prompt": "A young man in dark puffer jacket and backpack stands at a modern cash machine at night, seen from behind; centered machine with screen obscured by his body, cold streetlight, no logos, numbers or visible banknotes."
+      "prompt": "A young man in a dark puffer jacket stands at a modern cash machine at night, seen from behind; the machine is largely blocked by his body, cold streetlight on wet pavement."
     },
     {
       "ma": "09-tay-nai",
       "doan": "Bà đang ngồi trên giường",
-      "prompt": "An 83-year-old woman with small bun and thin bony hands sits on a bed packing a brown cloth bundle with folded purple velvet jacket, mended oatmeal-colored child's sweater and plain red envelope; centered bundle, face turned away."
+      "prompt": "An elderly woman with a small bun sits on a bed packing a brown cloth bundle with her folded purple velvet jacket, a mended oatmeal child's sweater, and a plain red envelope; attention on her hands and the bundle."
     },
     {
       "ma": "10-ghe-may",
       "doan": "Rồi bà chỉ ra phía cửa sổ",
-      "prompt": "An empty wicker chair centered on a rural veranda, viewed through the bedroom window; inside, a thin bony hand from an elderly woman indicates the chair, dim cold daylight, damp courtyard, quiet ordinary surroundings."
+      "prompt": "An empty wicker chair sits centered on a damp rural veranda, seen through the bedroom window; inside the room, an elderly woman's thin hand points toward the chair from near the bed."
     },
     {
       "ma": "11-tui-tien",
       "doan": "Bố đặt cái túi lên mặt",
-      "prompt": "A black plastic bag wrapped around newspaper bundles rests centered atop a rural gate pillar, a thin middle-aged man in old khaki jacket waits beside it with his son in dark puffer jacket, both backs visible at dusk."
+      "prompt": "A black plastic bag rests centered atop a rural gate pillar while a thin middle-aged father in an old khaki jacket waits beside it with his son in a dark puffer jacket, both shown from behind at dusk."
     },
     {
       "ma": "12-loi-nhan",
       "doan": "Tôi nghe đi nghe lại lời nhắn ấy",
-      "prompt": "A young man in dark puffer jacket sits alone on a wooden bed at night, smartphone held close with screen facing inward, small closed velvet ring box and open notebook with blurred pages centered beside him."
+      "prompt": "A young man in a dark puffer jacket sits alone on a wooden bed at night, smartphone held close with the display turned inward; a closed velvet ring box and an open notebook lie centered beside him."
     },
     {
       "ma": "13-ba-tieng-go",
       "doan": "Đêm mùng Sáu",
-      "prompt": "A closed wooden bedroom door centered in a dark rural hallway, a young man with short black hair and dark puffer jacket seated with his back against it, faint warm light leaking through the door seam, cold blue shadows."
+      "prompt": "A closed wooden bedroom door centered in a dark rural hallway, the young man seated with his back against it, faint warm light leaking through the seam under the door, cold blue shadows all around."
     },
     {
       "ma": "14-quat-chay",
       "doan": "Ông ta ngồi ở mép giường",
-      "prompt": "A perfectly calm man in black silk ao the and black khan xep sits beside an 83-year-old woman resting under a quilt, gently fanning her with half a scorched broken bamboo fan; centered fan, both faces hidden."
+      "prompt": "Inside the bedroom, a calm man in black silk tunic and black turban sits beside the elderly woman under her quilt, slowly fanning her with half of a scorched broken bamboo fan; the burned fan is centered."
     },
     {
       "ma": "15-hai-mon-con-lai",
       "doan": "Nhà mình đã trả một món",
-      "prompt": "Side view from behind the young man in a dark puffer jacket confronting a still seated man in black silk ao the and black khan xep, broken scorched bamboo fan centered between them, old woman's covered bed behind."
+      "prompt": "Side view from behind the young man confronting the seated black-clad guest, with the scorched half fan centered between them and the old woman's covered bed behind."
     },
     {
       "ma": "16-cai-gia",
       "doan": "Anh đưa tôi ký ức",
-      "prompt": "A man in black silk ao the and black khan xep sits with a scorched half fan resting on his lap, viewed from behind a young man's shoulder; elderly woman's thin hand on quilt, centered restrained confrontation, shadowed faces."
+      "prompt": "Seen over the young man's shoulder, the man in black silk tunic and black turban sits with the scorched half fan on his lap; the elderly woman's thin hand rests on the quilt, restrained confrontation in shadow."
     },
     {
       "ma": "17-bon-cai-ten",
       "doan": "tôi lấy cuốn sổ ghi chép ra",
-      "prompt": "Centered overhead view of a young man's hand resting beside a notebook with four deliberately blurred areas of ink, a small velvet ring box and a smartphone turned down, dark puffer sleeves, pale morning light, no readable writing."
+      "prompt": "Overhead view of a young man's hand beside an open notebook showing four blurred lines, with a small velvet ring box and a smartphone turned downward nearby in pale morning light."
     },
     {
       "ma": "18-han-chot",
       "doan": "Cái túi nilon đen vẫn nằm",
-      "prompt": "A black plastic money bag centered on a simple household altar table with incense and a framed photograph turned away, a young man in dark puffer jacket stands facing it from behind, winter morning light, no inscriptions."
+      "prompt": "A black plastic money bag centered on a simple household altar table with incense and a photo frame seen from the side; the young man stands from behind before it in winter morning light."
     }
   ]
 }

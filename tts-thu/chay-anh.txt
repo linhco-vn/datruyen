@@ -1,3 +1,3 @@
-tts-thu/anh/nguoi-xong-dat/ve-tap-01-dot-1.json
-tts-thu/out-anh-nxd-tap-01
-# 07/12 19h: Người xông đất tập 1, 15 cảnh đạt kiểm định
+tts-thu/anh/nguoi-xong-dat/ve-thu-v2.json
+tts-thu/out-anh-nxd-thu-v2
+# 07/12 20h: thử 8 cảnh khó theo prompt v2
