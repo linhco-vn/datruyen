@@ -1,0 +1,74 @@
+# Đoạn THỬ GIỌNG Người xông đất – nghe so sánh trước khi dựng cả bộ. Không đăng.
+[vai:ke-b] Một. Giọng kể thanh niên.
+[ke] Tết năm ấy, nhà tôi có một vị khách rất lịch sự. Ông ta đến đúng giao thừa, uống một chén nước, hỏi mẹ tôi năm mới cầu gì. Rồi ông ta hứa nhà tôi sẽ được như ý.
+[ke] Ông ta đã giữ lời. Từng điều một.
+[z:1.2]
+[vai:ke-b] Hai. Giọng kể của kênh.
+[vai:ke-b] Tết năm ấy, nhà tôi có một vị khách rất lịch sự. Ông ta đến đúng giao thừa, uống một chén nước, hỏi mẹ tôi năm mới cầu gì. Rồi ông ta hứa nhà tôi sẽ được như ý.
+[vai:ke-b] Ông ta đã giữ lời. Từng điều một.
+[z:1.5]
+[vai:ke-b] Ba. Người xông đất, và mẹ qua điện thoại.
+[nen:gio-dem-that|0.05]
+[ke] Thấy tôi, ông ta lùi sang một bên, nhường hết lối đi. Rồi ông ta cúi đầu chào.
+[vai:khach] Anh Khải về muộn.
+[z:0.6]
+[vai:khach] Nhà mình đủ người rồi.
+[nen:het]
+[z:0.8]
+[vai:me|dien-thoai] Khải à? Con đến đâu rồi? Mẹ gọi cả tối không được, cứ sợ làm sao.
+[z:1.5]
+[vai:ke-b] Bốn. Mẹ, bà Thoa, bố, nghe liền nhau.
+[vai:me] Bà là ai ạ? Bà vào nhà cháu có việc gì?
+[vai:thoa] Chị nghĩ rồi. Đầu năm, ai lại đi đòi nợ. Coi như lộc đầu năm cho nhà em.
+[vai:thoa] Cháu tưởng tôi không biết mình làm gì à? Tôi nhớ tên từng người. Còn con tôi thì tôi không nhớ nổi mặt.
+[vai:bo] Bố không nhớ. Nhưng không phải bà này.
+[vai:bo] Sao bà biết tên tôi?
+[z:1.5]
+[vai:ke-b] Năm. Bà Lành, cấu hình đã chốt.
+[vai:ba] Hùng ơi. U đây.
+[vai:ba] Khải ơi. Bà có còn ở đây không?
+[vai:ba] Con có đuổi đâu. Con bảo u đứng chờ. U chờ được.
+[z:1.2]
+[vai:ke-b] Sáu. Bà Lành, cấu hình tác giả đề xuất.
+[vai:ba-thu] Hùng ơi. U đây.
+[vai:ba-thu] Con có đuổi đâu. Con bảo u đứng chờ. U chờ được.
+[z:1.5]
+[vai:ke-b] Bảy. Bé Tí, phương án A.
+[sfx:dep-to-ong-gan|0.3]
+[vai:ti-a] Anh Khải ơi.
+[vai:ti-a] Bà nhà anh còn có anh nhớ. Còn em, mẹ em chỉ nhặt được từng mẩu thôi.
+[sfx:dep-to-ong|0.3]
+[z:1.2]
+[vai:ke-b] Tám. Bé Tí, phương án B.
+[vai:ti-b] Anh Khải ơi.
+[vai:ti-b] Bà nhà anh còn có anh nhớ. Còn em, mẹ em chỉ nhặt được từng mẩu thôi.
+[z:1.2]
+[vai:ke-b] Chín. Bé Tí, phương án C.
+[vai:ti-c] Anh Khải ơi.
+[vai:ti-c] Bà nhà anh còn có anh nhớ. Còn em, mẹ em chỉ nhặt được từng mẩu thôi.
+[z:1.5]
+[vai:ke-b] Mười. Tiếng quạt nan.
+[ke] Khoảng ba giờ sáng, tôi nghe trong buồng bà có tiếng quạt nan. Phành phạch. Phành phạch.
+[sfx:quat-nan|0.3]
+[ke] Tôi đẩy cửa.
+[sfx:quat-nan|0.3|0-1.5]
+[z:1.0]
+[ke] Tiếng quạt tắt ngay lập tức.
+[z:1.5]
+[vai:ke-b] Mười một. Ba tiếng gõ, và quạt gãy.
+[ke] Ba giờ sáng.
+[z:0.8]
+[sfx:go-cua-3|0.4]
+[z:0.6]
+[ke] Từ phía trong cánh cửa buồng, ngay sau lưng tôi.
+[ke] Ông ta quạt cho bà, chậm rãi. Xoạt. Xoạt.
+[sfx:quat-gay|0.3]
+[vai:khach] Bà ngủ đi. Chiều nay cháu đưa bà đi. Đường xa lắm.
+[z:1.5]
+[vai:ke-b] Mười hai. Tiếng dép tổ ong xa dần, và cổng kêu.
+[ke] Phía cuối ngõ, có tiếng chân trẻ con xa dần. Lẹp xẹp. Lẹp xẹp.
+[sfx:dep-to-ong|0.3]
+[z:0.8]
+[sfx:mo-cua-keu-that|0.3|0-3]
+[ke] Cổng nhà tôi khẽ kêu.
+[z:2.0]

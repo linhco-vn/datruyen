@@ -22,6 +22,9 @@ FX = {
     "ky-uc": ",lowpass=f=6000,aecho=0.7:0.5:90:0.25,volume=0.9",
     "giac-mo": ",aecho=0.8:0.7:280|560:0.3|0.18,volume=0.85",
     "duoi-nuoc": ",atempo=0.92,lowpass=f=1500,aecho=0.8:0.6:140|300:0.35|0.2,volume=0.55",
+    "tre-con": ",asetrate=51840,aresample=48000,atempo=0.926",      # nâng cao giọng ~8%, giữ tốc độ
+    "tre-con-nhe": ",asetrate=50400,aresample=48000,atempo=0.952",  # nâng ~5%
+    "dien-thoai": ",highpass=f=320,lowpass=f=3400,volume=1.3",       # giọng qua điện thoại
 }
 
 kb_path, pv_path = sys.argv[1], sys.argv[2]

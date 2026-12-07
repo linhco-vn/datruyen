@@ -1,0 +1,14 @@
+{
+ "ghi_chu": "Phân vai THỬ cho Người xông đất – chỉ để nghe so sánh, chưa chốt. ke = thanh niên (đề xuất của tác giả), ke-b = giọng chú của kênh; ba = cấu hình đã chốt ở bà Lài, ba-thu = cấu hình tác giả đề xuất; ti-a/b/c = ba phương án giọng Tí.",
+ "ke": {"mau": "mau-thanh-nien", "tempo": 0.94, "denoise": true, "temperature": 0.55, "gap": 0.38},
+ "ke-b": {"mau": "mau-ke", "tempo": 0.87, "temperature": 0.8},
+ "ba": {"mau": "mau-ba", "tempo": 0.95, "denoise": false, "temperature": 0.5, "gap": 0.5},
+ "ba-thu": {"mau": "mau-ba", "tempo": 0.9, "denoise": true, "temperature": 0.5, "gap": 0.5},
+ "me": {"mau": "mau-me", "tempo": 1.0, "denoise": false, "temperature": 0.5},
+ "bo": {"mau": "mau-bo", "tempo": 0.95, "denoise": false, "temperature": 0.5, "gap": 0.5},
+ "thoa": {"mau": "mau-nu-45", "tempo": 0.9, "denoise": true, "temperature": 0.5, "fx": "tram", "gap": 0.45},
+ "khach": {"vieneu": "Minh Đức", "tempo": 0.9, "temperature": 0.5, "gap": 0.5},
+ "ti-a": {"vieneu": "Trúc Ly", "tempo": 1.0, "temperature": 0.5, "gap": 0.4, "fx": "tre-con+ky-uc"},
+ "ti-b": {"mau": "mau-tre", "tempo": 1.0, "denoise": true, "temperature": 0.5, "gap": 0.4, "fx": "tre-con-nhe+ky-uc"},
+ "ti-c": {"vieneu": "Trúc Ly", "tempo": 1.0, "temperature": 0.5, "gap": 0.4, "fx": "ky-uc"}
+}

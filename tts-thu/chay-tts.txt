@@ -1,3 +1,2 @@
-# 05/12: Ngôi mộ hướng Bắc phần 4, 5
-tts-thu/kich-ban/ngoi-mo-huong-bac-tap-04.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
-tts-thu/kich-ban/ngoi-mo-huong-bac-tap-05.txt tts-thu/kich-ban/phan-vai-ngoi-mo-huong-bac.json
+# 07/12: thử giọng Người xông đất (so sánh người kể, bà Lành, Tí, tiếng quạt, dép)
+tts-thu/kich-ban/thu-giong-nguoi-xong-dat.txt tts-thu/kich-ban/phan-vai-thu-nguoi-xong-dat.json

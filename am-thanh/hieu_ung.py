@@ -219,6 +219,63 @@ def vut(sec=1.4, ma=False):  # tiếng "vút" lướt qua; ma=True: chậm hơn,
     return _norm(out, 0.7)
 
 
+# ---------- quạt nan, dép tổ ong (Người xông đất) ----------
+def _band(n, lo, hi):
+    X = np.fft.rfft(_rng.standard_normal(n)); f = np.fft.rfftfreq(n, 1 / SR)
+    X[(f < lo) | (f > hi)] = 0
+    return np.fft.irfft(X, n)
+
+
+def _phay(dai=0.42, lo=250, hi=2800, phach=26, rat=0.0):
+    """Một nhát quạt: luồng gió phồng lên rồi tắt, nan giấy rung 'phành phạch'; rat>0 thêm tiếng rè của nan gãy."""
+    n = int(dai * SR); t = np.arange(n) / SR
+    env = np.sin(np.pi * t / dai) ** 1.6
+    x = _band(n, lo, hi) * env * (0.72 + 0.28 * np.sign(np.sin(2 * np.pi * phach * t)))
+    if rat:
+        cr = (_rng.random(n) < 0.004 * rat) * _rng.uniform(0.5, 1.0, n)
+        x += _lowpass(cr * np.sign(_rng.standard_normal(n)), 3) * env * 4
+    clk = np.zeros(n); k = int(0.012 * SR)
+    clk[-k - int(0.03 * SR):-int(0.03 * SR)] = _band(k, 1200, 5000) * np.exp(-np.arange(k) / (0.003 * SR)) * 0.8
+    return x / (np.abs(x).max() + 1e-9) + clk
+
+
+def quat_nan(sec=4, chu_ky=1.1):
+    """Quạt nan phẩy đều, chậm, như có người ngồi quạt cho người ốm (Tập 1)."""
+    x = np.zeros(int(sec * SR) + SR); i, k = 0, 0
+    while i < sec * SR:
+        a = _phay() * (1.0 if k % 2 == 0 else 0.7)
+        x[i:i + len(a)] += a; i += int(chu_ky / 2 * SR * _rng.uniform(0.95, 1.05)); k += 1
+    return _norm(_reverb(x[: int(sec * SR)], ((0.03, 0.25), (0.07, 0.12))), 0.55)
+
+
+def quat_gay(sec=3, chu_ky=1.3):
+    """Nửa cái quạt cháy, nan gãy cào vào không khí: 'xoạt... xoạt' khô và rè (Tập 4)."""
+    x = np.zeros(int(sec * SR) + SR); i = 0
+    while i < sec * SR:
+        a = _phay(0.5, 900, 6500, 0, rat=1.0)
+        x[i:i + len(a)] += a; i += int(chu_ky * SR * _rng.uniform(0.9, 1.1))
+    return _norm(x[: int(sec * SR)], 0.5)
+
+
+def dep_to_ong(n=6, gap=0.5, kieu="xa"):
+    """Dép tổ ong quá cỡ của trẻ con: 'lẹp xẹp' – gót đập, đế vỗ vào gót, kéo lê.
+    kieu: 'xa' nhỏ và đục dần (đi xa), 'gan' to dần (đi lại gần), 'dung' đều."""
+    parts = []
+    for i in range(n):
+        g = {"xa": 1 - 0.8 * i / max(1, n - 1), "gan": 0.25 + 0.75 * i / max(1, n - 1)}.get(kieu, 1.0)
+        t1 = _t(0.07); dap = (_lowpass(_rng.standard_normal(len(t1)), 6) + 0.6 * np.sin(2 * np.pi * 140 * t1)) * np.exp(-t1 * 60)
+        t2 = _t(0.05); vo = _band(len(t2), 900, 4500) * np.exp(-t2 * 120) * 1.4
+        t3 = _t(0.14); le = _band(len(t3), 400, 2500) * np.sin(np.pi * t3 / 0.14) * 0.35
+        b = np.zeros(int(0.32 * SR))
+        b[:len(dap)] += dap; j = int(_rng.uniform(0.08, 0.11) * SR); b[j:j + len(vo)] += vo
+        j2 = j + int(0.05 * SR); b[j2:j2 + len(le)] += le
+        b = b / (np.abs(b).max() + 1e-9) * g
+        if kieu == "xa" and i > n // 2:
+            b = _lowpass(b, 2 + 2 * (i - n // 2))
+        parts += [b, np.zeros(int(gap * SR * _rng.uniform(0.85, 1.15)))]
+    return _norm(_reverb(np.concatenate(parts), ((0.05, 0.2), (0.11, 0.1))), 0.5)
+
+
 TAO = {
     "go-cua-3": go_cua,
     "go-cua-xa": go_cua_xa,
@@ -241,6 +298,11 @@ TAO = {
     "cua-ken-ket": cua_ken_ket,
     "vut": vut,
     "vut-ma": lambda: vut(2.4, True),
+    "quat-nan": quat_nan,
+    "quat-gay": quat_gay,
+    "dep-to-ong": dep_to_ong,
+    "dep-to-ong-gan": lambda: dep_to_ong(6, 0.5, "gan"),
+    "dep-to-ong-dung": lambda: dep_to_ong(6, 0.5, "dung"),
 }
 
 if __name__ == "__main__":
