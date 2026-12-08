@@ -449,6 +449,24 @@
    "giay": 12.0,
    "mo_ta": "pháo hoa nổ ở xa (đã lọc cho xa)",
    "nguon": "Pixabay – freesound_community \"fireworks\" (29629) – giấy phép Pixabay Content License"
+  },
+  "dep-le-that": {
+   "file": "hieu-ung-ngoai/dep-le-that.enc",
+   "giay": 6.0,
+   "mo_ta": "dép lê/dép tổ ong lẹp xẹp, đều",
+   "nguon": "Pixabay – freesound_community \"flip flops on wooden floor\" (73648) – giấy phép Pixabay Content License"
+  },
+  "dep-le-xa-that": {
+   "file": "hieu-ung-ngoai/dep-le-xa-that.enc",
+   "giay": 7.0,
+   "mo_ta": "dép lê đi xa dần (nhỏ và đục dần)",
+   "nguon": "Pixabay – freesound_community \"flip flops on wooden floor\" (73648) – giấy phép Pixabay Content License"
+  },
+  "buoc-chan-vong-that": {
+   "file": "hieu-ung-ngoai/buoc-chan-vong-that.enc",
+   "giay": 9.3,
+   "mo_ta": "tiếng bước chân có vọng (gian trống, ma mị)",
+   "nguon": "Pixabay – freesound_community \"cistern steps 1\" (100313) – giấy phép Pixabay Content License"
   }
  }
 }
