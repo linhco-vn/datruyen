@@ -1,340 +1,388 @@
 {
-  "ghi_chu": "Tiếng động tải từ YouTube, tiêu đề video ghi 'no copyright'. Lưu dạng mã hóa (khóa GIONG_KEY) để không phát tán lại trên repo công khai. Tiêu đề 'no copyright' không phải giấy phép: trước khi đăng công khai video đầu tiên có dùng các tiếng này, đăng thử ở chế độ riêng tư để xem YouTube có báo vi phạm bản quyền không.",
-  "danh_sach": {
-    "tim-dap-that": {
-      "file": "hieu-ung-ngoai/tim-dap-that.enc",
-      "giay": 4.9,
-      "nguon": "YouTube – 'Heartbeat Sound Effect' (soundclip)"
-    },
-    "buoc-chan-that": {
-      "file": "hieu-ung-ngoai/buoc-chan-that.enc",
-      "giay": 4.7,
-      "nguon": "YouTube – 'Footsteps Sound Effect'"
-    },
-    "go-cua-that": {
-      "file": "hieu-ung-ngoai/go-cua-that.enc",
-      "giay": 3.9,
-      "nguon": "YouTube – 'Door Knock Sound Effect'"
-    },
-    "de-keu-that": {
-      "file": "hieu-ung-ngoai/de-keu-that.enc",
-      "giay": 16.6,
-      "nguon": "YouTube – 'tiếng dế kêu giải bản…'"
-    },
-    "meo-keu-that": {
-      "file": "hieu-ung-ngoai/meo-keu-that.enc",
-      "giay": 23.9,
-      "nguon": "YouTube – 'Tiếng mèo kêu giải bản / âm thanh gọi mèo…'"
-    },
-    "cho-sua-that": {
-      "file": "hieu-ung-ngoai/cho-sua-that.enc",
-      "giay": 20.4,
-      "nguon": "YouTube – 'tiếng chó sủa, kêu'"
-    },
-    "no-lon": {
-      "file": "hieu-ung-ngoai/no-lon.enc",
-      "giay": 2.6,
-      "nguon": "YouTube – 'Explosion Sound Effect' (gamingsoundfx)"
-    },
-    "xi-hoi": {
-      "file": "hieu-ung-ngoai/xi-hoi.enc",
-      "giay": 11.8,
-      "nguon": "YouTube – 'dramatic fart sound effect'",
-      "ghi_chu": "tiếng hài, không dùng cho truyện ma"
-    },
-    "het-nu-tre-1": {
-      "file": "hieu-ung-ngoai/het-nu-tre-1.enc",
-      "giay": 0.7,
-      "mo_ta": "nữ trẻ hét",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nu-tre-2": {
-      "file": "hieu-ung-ngoai/het-nu-tre-2.enc",
-      "giay": 0.9,
-      "mo_ta": "nữ trẻ hét (2)",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nu-giat-minh-1": {
-      "file": "hieu-ung-ngoai/het-nu-giat-minh-1.enc",
-      "giay": 1.5,
-      "mo_ta": "nữ trẻ hét giật mình",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nu-giat-minh-2": {
-      "file": "hieu-ung-ngoai/het-nu-giat-minh-2.enc",
-      "giay": 1.0,
-      "mo_ta": "nữ trẻ hét giật mình (2)",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nu-tre-vong": {
-      "file": "hieu-ung-ngoai/het-nu-tre-vong.enc",
-      "giay": 4.3,
-      "mo_ta": "nữ trẻ hét có tiếng vọng",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nu-vong": {
-      "file": "hieu-ung-ngoai/het-nu-vong.enc",
-      "giay": 2.6,
-      "mo_ta": "nữ hét và vọng",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nu-dai": {
-      "file": "hieu-ung-ngoai/het-nu-dai.enc",
-      "giay": 3.9,
-      "mo_ta": "nữ hét dài",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nam-30": {
-      "file": "hieu-ung-ngoai/het-nam-30.enc",
-      "giay": 1.0,
-      "mo_ta": "đàn ông ~30 tuổi hét",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nam-25-dau-don": {
-      "file": "hieu-ung-ngoai/het-nam-25-dau-don.enc",
-      "giay": 4.8,
-      "mo_ta": "đàn ông ~25 tuổi hét dài, đau đớn",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-nam-dai": {
-      "file": "hieu-ung-ngoai/het-nam-dai.enc",
-      "giay": 1.8,
-      "mo_ta": "nam hét dài",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-con-trai": {
-      "file": "hieu-ung-ngoai/het-con-trai.enc",
-      "giay": 1.9,
-      "mo_ta": "con trai trẻ hét",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "het-ma-mi": {
-      "file": "hieu-ung-ngoai/het-ma-mi.enc",
-      "giay": 23.0,
-      "mo_ta": "tiếng hét ma mị, kinh dị",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "ma-mi": {
-      "file": "hieu-ung-ngoai/ma-mi.enc",
-      "giay": 23.5,
-      "mo_ta": "không khí ma mị (nền)",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "dao-dau-kinh-di": {
-      "file": "hieu-ung-ngoai/dao-dau-kinh-di.enc",
-      "giay": 22.7,
-      "mo_ta": "nhạc dạo trước đoạn kinh dị",
-      "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
-    },
-    "qua-keu-ron-ron": {
-      "file": "hieu-ung-ngoai/qua-keu-ron-ron.enc",
-      "giay": 3.4,
-      "mo_ta": "quạ kêu rợn",
-      "nguon": "Pixabay – dragon-studio-creepy-crow-caw-322991.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "qua-keu-vong": {
-      "file": "hieu-ung-ngoai/qua-keu-vong.enc",
-      "giay": 2.6,
-      "mo_ta": "quạ kêu có tiếng vọng",
-      "nguon": "Pixabay – dragon-studio-crow-caw-with-echoing-reverb-472375.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "qua-keu": {
-      "file": "hieu-ung-ngoai/qua-keu.enc",
-      "giay": 7.7,
-      "mo_ta": "quạ kêu",
-      "nguon": "Pixabay – u_a4gfvwagf1-crow-sound-effect-hd-336784.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-cuoi-bap-be": {
-      "file": "hieu-ung-ngoai/be-cuoi-bap-be.enc",
-      "giay": 69.8,
-      "mo_ta": "em bé cười, bập bẹ (dài)",
-      "nguon": "Pixabay – freesound_community-baby-laugh-and-babbel-20073.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-cuoi-1": {
-      "file": "hieu-ung-ngoai/be-cuoi-1.enc",
-      "giay": 7.6,
-      "mo_ta": "em bé cười",
-      "nguon": "Pixabay – scottishperson-sound-effect-baby-laughing-01-237186.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-cuoi-2": {
-      "file": "hieu-ung-ngoai/be-cuoi-2.enc",
-      "giay": 10.2,
-      "mo_ta": "em bé cười (2)",
-      "nguon": "Pixabay – freesound_community-baby-laughs-85161.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-ma-khoc-1": {
-      "file": "hieu-ung-ngoai/be-ma-khoc-1.enc",
-      "giay": 5.2,
-      "mo_ta": "tiếng hồn ma em bé khóc",
-      "nguon": "Pixabay – floraphonic-haunted-ghost-baby-crying-2-184017.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-ma-khoc-2": {
-      "file": "hieu-ung-ngoai/be-ma-khoc-2.enc",
-      "giay": 5.5,
-      "mo_ta": "tiếng hồn ma em bé khóc (2)",
-      "nguon": "Pixabay – floraphonic-haunted-ghost-baby-crying-4-184018.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-khoc-ron-ron": {
-      "file": "hieu-ung-ngoai/be-khoc-ron-ron.enc",
-      "giay": 23.3,
-      "mo_ta": "em bé khóc rợn người",
-      "nguon": "Pixabay – 42151419-creepy-crying-baby-sound-effect-369620.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-khoc-1": {
-      "file": "hieu-ung-ngoai/be-khoc-1.enc",
-      "giay": 40.3,
-      "mo_ta": "em bé khóc (dài)",
-      "nguon": "Pixabay – freesound_community-baby-cry-70258.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-khoc-thuong-tam": {
-      "file": "hieu-ung-ngoai/be-khoc-thuong-tam.enc",
-      "giay": 36.4,
-      "mo_ta": "em bé khóc thương tâm",
-      "nguon": "Pixabay – bahyudinnor-heartbreaking-baby-crying-sound-effect-realistic-amp-high-quality-311648.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-khoc-gat": {
-      "file": "hieu-ung-ngoai/be-khoc-gat.enc",
-      "giay": 7.1,
-      "mo_ta": "em bé khóc gắt, giận dữ",
-      "nguon": "Pixabay – freesound_community-angry-baby-cry-36152.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-khoc-2": {
-      "file": "hieu-ung-ngoai/be-khoc-2.enc",
-      "giay": 39.8,
-      "mo_ta": "em bé khóc (2, dài)",
-      "nguon": "Pixabay – freesound_community-baby-crying-64996.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "be-khoc-3": {
-      "file": "hieu-ung-ngoai/be-khoc-3.enc",
-      "giay": 4.5,
-      "mo_ta": "em bé khóc (3)",
-      "nguon": "Pixabay – dragon-studio-baby-crying-463213.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
-    },
-    "nuoc-nho-giot-that": {
-      "file": "hieu-ung-ngoai/nuoc-nho-giot-that.enc",
-      "giay": 8.0,
-      "mo_ta": "nước nhỏ giọt tí tách (thay tiếng tự tạo nuoc-nho-giot)",
-      "nguon": "Anh Đức gửi 30/11/2026 (Nhỏ nước.mp3)"
-    },
-    "vut-bay-that": {
-      "file": "hieu-ung-ngoai/vut-bay-that.enc",
-      "giay": 11.2,
-      "mo_ta": "vật bay vút qua",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "vo-chen-bat-that": {
-      "file": "hieu-ung-ngoai/vo-chen-bat-that.enc",
-      "giay": 16.0,
-      "mo_ta": "chén bát, đĩa vỡ",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "kinh-vo-that": {
-      "file": "hieu-ung-ngoai/kinh-vo-that.enc",
-      "giay": 2.9,
-      "mo_ta": "kính vỡ",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "lua-chay-that": {
-      "file": "hieu-ung-ngoai/lua-chay-that.enc",
-      "giay": 60.0,
-      "mo_ta": "lửa cháy (nền, 60 giây đầu)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "chay-nha-that": {
-      "file": "hieu-ung-ngoai/chay-nha-that.enc",
-      "giay": 46.1,
-      "mo_ta": "cháy nhà",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "lua-vut-that": {
-      "file": "hieu-ung-ngoai/lua-vut-that.enc",
-      "giay": 5.4,
-      "mo_ta": "lửa bùng vút qua",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "vung-dao-that": {
-      "file": "hieu-ung-ngoai/vung-dao-that.enc",
-      "giay": 0.7,
-      "mo_ta": "vung dao, quơ gậy vút",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "mo-cua-tu-tu-that": {
-      "file": "hieu-ung-ngoai/mo-cua-tu-tu-that.enc",
-      "giay": 1.8,
-      "mo_ta": "mở cửa từ từ",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "mo-cua-keu-that": {
-      "file": "hieu-ung-ngoai/mo-cua-keu-that.enc",
-      "giay": 1.1,
-      "mo_ta": "mở cửa kêu (thay cua-ken-ket tự tạo)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "buoc-chan-cham-that": {
-      "file": "hieu-ung-ngoai/buoc-chan-cham-that.enc",
-      "giay": 15.1,
-      "mo_ta": "bước chân đi chậm",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "cua-so-gio-that": {
-      "file": "hieu-ung-ngoai/cua-so-gio-that.enc",
-      "giay": 23.3,
-      "mo_ta": "cửa sổ kêu cót két khi gió thổi",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "cuoc-dat-that": {
-      "file": "hieu-ung-ngoai/cuoc-dat-that.enc",
-      "giay": 23.4,
-      "mo_ta": "cuốc đất, bới đất (thay cuoc-dat tự tạo)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "cu-meo-that": {
-      "file": "hieu-ung-ngoai/cu-meo-that.enc",
-      "giay": 60.0,
-      "mo_ta": "cú mèo (nền, 60 giây đầu; thay cu-meo tự tạo)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "gio-bac-that": {
-      "file": "hieu-ung-ngoai/gio-bac-that.enc",
-      "giay": 2.9,
-      "mo_ta": "gió bấc thổi qua (ngắn 3 giây, dùng làm sfx, không làm nền)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "mua-roi-that": {
-      "file": "hieu-ung-ngoai/mua-roi-that.enc",
-      "giay": 60.0,
-      "mo_ta": "mưa rơi (nền, 60 giây đầu)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "ech-nhai-that": {
-      "file": "hieu-ung-ngoai/ech-nhai-that.enc",
-      "giay": 60.0,
-      "mo_ta": "ếch nhái kêu ban đêm (nền, 60 giây đầu)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "loi-nuoc-that": {
-      "file": "hieu-ung-ngoai/loi-nuoc-that.enc",
-      "giay": 15.5,
-      "mo_ta": "lội nước, đi trong nước",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "gio-thoi-that": {
-      "file": "hieu-ung-ngoai/gio-thoi-that.enc",
-      "giay": 8.8,
-      "mo_ta": "gió thổi (đoạn gốc 8,8 giây)",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "gio-thoi-dai-that": {
-      "file": "hieu-ung-ngoai/gio-thoi-dai-that.enc",
-      "giay": 60.0,
-      "mo_ta": "gió thổi nối liền 60 giây (ghép mềm từ gio-thoi-that) – dùng làm NỀN thay gio-dem tự tạo",
-      "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
-    },
-    "gio-dem-that": {
-      "file": "hieu-ung-ngoai/gio-dem-that.enc",
-      "giay": 70.0,
-      "mo_ta": "gió đêm liền mạch (gốc 27 giây, ghép mềm thành 70 giây) – NỀN GIÓ CHÍNH, thay gio-dem tự tạo",
-      "nguon": "Anh Đức gửi 30/11/2026 (Tiếng gió thổi Audio; đã chuẩn hóa âm lượng -20 LUFS)"
-    }
+ "ghi_chu": "Tiếng động tải từ YouTube, tiêu đề video ghi 'no copyright'. Lưu dạng mã hóa (khóa GIONG_KEY) để không phát tán lại trên repo công khai. Tiêu đề 'no copyright' không phải giấy phép: trước khi đăng công khai video đầu tiên có dùng các tiếng này, đăng thử ở chế độ riêng tư để xem YouTube có báo vi phạm bản quyền không.",
+ "danh_sach": {
+  "tim-dap-that": {
+   "file": "hieu-ung-ngoai/tim-dap-that.enc",
+   "giay": 4.9,
+   "nguon": "YouTube – 'Heartbeat Sound Effect' (soundclip)"
+  },
+  "buoc-chan-that": {
+   "file": "hieu-ung-ngoai/buoc-chan-that.enc",
+   "giay": 4.7,
+   "nguon": "YouTube – 'Footsteps Sound Effect'"
+  },
+  "go-cua-that": {
+   "file": "hieu-ung-ngoai/go-cua-that.enc",
+   "giay": 3.9,
+   "nguon": "YouTube – 'Door Knock Sound Effect'"
+  },
+  "de-keu-that": {
+   "file": "hieu-ung-ngoai/de-keu-that.enc",
+   "giay": 16.6,
+   "nguon": "YouTube – 'tiếng dế kêu giải bản…'"
+  },
+  "meo-keu-that": {
+   "file": "hieu-ung-ngoai/meo-keu-that.enc",
+   "giay": 23.9,
+   "nguon": "YouTube – 'Tiếng mèo kêu giải bản / âm thanh gọi mèo…'"
+  },
+  "cho-sua-that": {
+   "file": "hieu-ung-ngoai/cho-sua-that.enc",
+   "giay": 20.4,
+   "nguon": "YouTube – 'tiếng chó sủa, kêu'"
+  },
+  "no-lon": {
+   "file": "hieu-ung-ngoai/no-lon.enc",
+   "giay": 2.6,
+   "nguon": "YouTube – 'Explosion Sound Effect' (gamingsoundfx)"
+  },
+  "xi-hoi": {
+   "file": "hieu-ung-ngoai/xi-hoi.enc",
+   "giay": 11.8,
+   "nguon": "YouTube – 'dramatic fart sound effect'",
+   "ghi_chu": "tiếng hài, không dùng cho truyện ma"
+  },
+  "het-nu-tre-1": {
+   "file": "hieu-ung-ngoai/het-nu-tre-1.enc",
+   "giay": 0.7,
+   "mo_ta": "nữ trẻ hét",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nu-tre-2": {
+   "file": "hieu-ung-ngoai/het-nu-tre-2.enc",
+   "giay": 0.9,
+   "mo_ta": "nữ trẻ hét (2)",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nu-giat-minh-1": {
+   "file": "hieu-ung-ngoai/het-nu-giat-minh-1.enc",
+   "giay": 1.5,
+   "mo_ta": "nữ trẻ hét giật mình",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nu-giat-minh-2": {
+   "file": "hieu-ung-ngoai/het-nu-giat-minh-2.enc",
+   "giay": 1.0,
+   "mo_ta": "nữ trẻ hét giật mình (2)",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nu-tre-vong": {
+   "file": "hieu-ung-ngoai/het-nu-tre-vong.enc",
+   "giay": 4.3,
+   "mo_ta": "nữ trẻ hét có tiếng vọng",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nu-vong": {
+   "file": "hieu-ung-ngoai/het-nu-vong.enc",
+   "giay": 2.6,
+   "mo_ta": "nữ hét và vọng",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nu-dai": {
+   "file": "hieu-ung-ngoai/het-nu-dai.enc",
+   "giay": 3.9,
+   "mo_ta": "nữ hét dài",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nam-30": {
+   "file": "hieu-ung-ngoai/het-nam-30.enc",
+   "giay": 1.0,
+   "mo_ta": "đàn ông ~30 tuổi hét",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nam-25-dau-don": {
+   "file": "hieu-ung-ngoai/het-nam-25-dau-don.enc",
+   "giay": 4.8,
+   "mo_ta": "đàn ông ~25 tuổi hét dài, đau đớn",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-nam-dai": {
+   "file": "hieu-ung-ngoai/het-nam-dai.enc",
+   "giay": 1.8,
+   "mo_ta": "nam hét dài",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-con-trai": {
+   "file": "hieu-ung-ngoai/het-con-trai.enc",
+   "giay": 1.9,
+   "mo_ta": "con trai trẻ hét",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "het-ma-mi": {
+   "file": "hieu-ung-ngoai/het-ma-mi.enc",
+   "giay": 23.0,
+   "mo_ta": "tiếng hét ma mị, kinh dị",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "ma-mi": {
+   "file": "hieu-ung-ngoai/ma-mi.enc",
+   "giay": 23.5,
+   "mo_ta": "không khí ma mị (nền)",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "dao-dau-kinh-di": {
+   "file": "hieu-ung-ngoai/dao-dau-kinh-di.enc",
+   "giay": 22.7,
+   "mo_ta": "nhạc dạo trước đoạn kinh dị",
+   "nguon": "Pixabay (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc – nên lưu mã hóa)"
+  },
+  "qua-keu-ron-ron": {
+   "file": "hieu-ung-ngoai/qua-keu-ron-ron.enc",
+   "giay": 3.4,
+   "mo_ta": "quạ kêu rợn",
+   "nguon": "Pixabay – dragon-studio-creepy-crow-caw-322991.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "qua-keu-vong": {
+   "file": "hieu-ung-ngoai/qua-keu-vong.enc",
+   "giay": 2.6,
+   "mo_ta": "quạ kêu có tiếng vọng",
+   "nguon": "Pixabay – dragon-studio-crow-caw-with-echoing-reverb-472375.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "qua-keu": {
+   "file": "hieu-ung-ngoai/qua-keu.enc",
+   "giay": 7.7,
+   "mo_ta": "quạ kêu",
+   "nguon": "Pixabay – u_a4gfvwagf1-crow-sound-effect-hd-336784.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-cuoi-bap-be": {
+   "file": "hieu-ung-ngoai/be-cuoi-bap-be.enc",
+   "giay": 69.8,
+   "mo_ta": "em bé cười, bập bẹ (dài)",
+   "nguon": "Pixabay – freesound_community-baby-laugh-and-babbel-20073.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-cuoi-1": {
+   "file": "hieu-ung-ngoai/be-cuoi-1.enc",
+   "giay": 7.6,
+   "mo_ta": "em bé cười",
+   "nguon": "Pixabay – scottishperson-sound-effect-baby-laughing-01-237186.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-cuoi-2": {
+   "file": "hieu-ung-ngoai/be-cuoi-2.enc",
+   "giay": 10.2,
+   "mo_ta": "em bé cười (2)",
+   "nguon": "Pixabay – freesound_community-baby-laughs-85161.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-ma-khoc-1": {
+   "file": "hieu-ung-ngoai/be-ma-khoc-1.enc",
+   "giay": 5.2,
+   "mo_ta": "tiếng hồn ma em bé khóc",
+   "nguon": "Pixabay – floraphonic-haunted-ghost-baby-crying-2-184017.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-ma-khoc-2": {
+   "file": "hieu-ung-ngoai/be-ma-khoc-2.enc",
+   "giay": 5.5,
+   "mo_ta": "tiếng hồn ma em bé khóc (2)",
+   "nguon": "Pixabay – floraphonic-haunted-ghost-baby-crying-4-184018.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-khoc-ron-ron": {
+   "file": "hieu-ung-ngoai/be-khoc-ron-ron.enc",
+   "giay": 23.3,
+   "mo_ta": "em bé khóc rợn người",
+   "nguon": "Pixabay – 42151419-creepy-crying-baby-sound-effect-369620.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-khoc-1": {
+   "file": "hieu-ung-ngoai/be-khoc-1.enc",
+   "giay": 40.3,
+   "mo_ta": "em bé khóc (dài)",
+   "nguon": "Pixabay – freesound_community-baby-cry-70258.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-khoc-thuong-tam": {
+   "file": "hieu-ung-ngoai/be-khoc-thuong-tam.enc",
+   "giay": 36.4,
+   "mo_ta": "em bé khóc thương tâm",
+   "nguon": "Pixabay – bahyudinnor-heartbreaking-baby-crying-sound-effect-realistic-amp-high-quality-311648.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-khoc-gat": {
+   "file": "hieu-ung-ngoai/be-khoc-gat.enc",
+   "giay": 7.1,
+   "mo_ta": "em bé khóc gắt, giận dữ",
+   "nguon": "Pixabay – freesound_community-angry-baby-cry-36152.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-khoc-2": {
+   "file": "hieu-ung-ngoai/be-khoc-2.enc",
+   "giay": 39.8,
+   "mo_ta": "em bé khóc (2, dài)",
+   "nguon": "Pixabay – freesound_community-baby-crying-64996.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "be-khoc-3": {
+   "file": "hieu-ung-ngoai/be-khoc-3.enc",
+   "giay": 4.5,
+   "mo_ta": "em bé khóc (3)",
+   "nguon": "Pixabay – dragon-studio-baby-crying-463213.mp3 (Pixabay Content License: dùng thương mại miễn phí, không cần ghi nguồn; không phát tán lại file gốc)"
+  },
+  "nuoc-nho-giot-that": {
+   "file": "hieu-ung-ngoai/nuoc-nho-giot-that.enc",
+   "giay": 8.0,
+   "mo_ta": "nước nhỏ giọt tí tách (thay tiếng tự tạo nuoc-nho-giot)",
+   "nguon": "Anh Đức gửi 30/11/2026 (Nhỏ nước.mp3)"
+  },
+  "vut-bay-that": {
+   "file": "hieu-ung-ngoai/vut-bay-that.enc",
+   "giay": 11.2,
+   "mo_ta": "vật bay vút qua",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "vo-chen-bat-that": {
+   "file": "hieu-ung-ngoai/vo-chen-bat-that.enc",
+   "giay": 16.0,
+   "mo_ta": "chén bát, đĩa vỡ",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "kinh-vo-that": {
+   "file": "hieu-ung-ngoai/kinh-vo-that.enc",
+   "giay": 2.9,
+   "mo_ta": "kính vỡ",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "lua-chay-that": {
+   "file": "hieu-ung-ngoai/lua-chay-that.enc",
+   "giay": 60.0,
+   "mo_ta": "lửa cháy (nền, 60 giây đầu)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "chay-nha-that": {
+   "file": "hieu-ung-ngoai/chay-nha-that.enc",
+   "giay": 46.1,
+   "mo_ta": "cháy nhà",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "lua-vut-that": {
+   "file": "hieu-ung-ngoai/lua-vut-that.enc",
+   "giay": 5.4,
+   "mo_ta": "lửa bùng vút qua",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "vung-dao-that": {
+   "file": "hieu-ung-ngoai/vung-dao-that.enc",
+   "giay": 0.7,
+   "mo_ta": "vung dao, quơ gậy vút",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "mo-cua-tu-tu-that": {
+   "file": "hieu-ung-ngoai/mo-cua-tu-tu-that.enc",
+   "giay": 1.8,
+   "mo_ta": "mở cửa từ từ",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "mo-cua-keu-that": {
+   "file": "hieu-ung-ngoai/mo-cua-keu-that.enc",
+   "giay": 1.1,
+   "mo_ta": "mở cửa kêu (thay cua-ken-ket tự tạo)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "buoc-chan-cham-that": {
+   "file": "hieu-ung-ngoai/buoc-chan-cham-that.enc",
+   "giay": 15.1,
+   "mo_ta": "bước chân đi chậm",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "cua-so-gio-that": {
+   "file": "hieu-ung-ngoai/cua-so-gio-that.enc",
+   "giay": 23.3,
+   "mo_ta": "cửa sổ kêu cót két khi gió thổi",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "cuoc-dat-that": {
+   "file": "hieu-ung-ngoai/cuoc-dat-that.enc",
+   "giay": 23.4,
+   "mo_ta": "cuốc đất, bới đất (thay cuoc-dat tự tạo)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "cu-meo-that": {
+   "file": "hieu-ung-ngoai/cu-meo-that.enc",
+   "giay": 60.0,
+   "mo_ta": "cú mèo (nền, 60 giây đầu; thay cu-meo tự tạo)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "gio-bac-that": {
+   "file": "hieu-ung-ngoai/gio-bac-that.enc",
+   "giay": 2.9,
+   "mo_ta": "gió bấc thổi qua (ngắn 3 giây, dùng làm sfx, không làm nền)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "mua-roi-that": {
+   "file": "hieu-ung-ngoai/mua-roi-that.enc",
+   "giay": 60.0,
+   "mo_ta": "mưa rơi (nền, 60 giây đầu)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "ech-nhai-that": {
+   "file": "hieu-ung-ngoai/ech-nhai-that.enc",
+   "giay": 60.0,
+   "mo_ta": "ếch nhái kêu ban đêm (nền, 60 giây đầu)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "loi-nuoc-that": {
+   "file": "hieu-ung-ngoai/loi-nuoc-that.enc",
+   "giay": 15.5,
+   "mo_ta": "lội nước, đi trong nước",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "gio-thoi-that": {
+   "file": "hieu-ung-ngoai/gio-thoi-that.enc",
+   "giay": 8.8,
+   "mo_ta": "gió thổi (đoạn gốc 8,8 giây)",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "gio-thoi-dai-that": {
+   "file": "hieu-ung-ngoai/gio-thoi-dai-that.enc",
+   "giay": 60.0,
+   "mo_ta": "gió thổi nối liền 60 giây (ghép mềm từ gio-thoi-that) – dùng làm NỀN thay gio-dem tự tạo",
+   "nguon": "Anh Đức gửi 30/11/2026 (tải từ YouTube; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "gio-dem-that": {
+   "file": "hieu-ung-ngoai/gio-dem-that.enc",
+   "giay": 70.0,
+   "mo_ta": "gió đêm liền mạch (gốc 27 giây, ghép mềm thành 70 giây) – NỀN GIÓ CHÍNH, thay gio-dem tự tạo",
+   "nguon": "Anh Đức gửi 30/11/2026 (Tiếng gió thổi Audio; đã chuẩn hóa âm lượng -20 LUFS)"
+  },
+  "xe-may-that": {
+   "file": "hieu-ung-ngoai/xe-may-that.enc",
+   "giay": 4.9,
+   "mo_ta": "xe máy chạy ngang",
+   "nguon": "Pixabay – freesound_community \"passing motorcycle\" (99323) – giấy phép Pixabay Content License"
+  },
+  "tre-con-xa-that": {
+   "file": "hieu-ung-ngoai/tre-con-xa-that.enc",
+   "giay": 9.0,
+   "mo_ta": "trẻ con reo ở xa (đã lọc cho xa)",
+   "nguon": "Pixabay – paulseling \"kids cheering on playground\" (195045) – giấy phép Pixabay Content License"
+  },
+  "choi-quet-that": {
+   "file": "hieu-ung-ngoai/choi-quet-that.enc",
+   "giay": 9.9,
+   "mo_ta": "chổi quét sân",
+   "nguon": "Pixabay – freesound_community \"sweeping\" (44962) – giấy phép Pixabay Content License"
+  },
+  "tui-nilon-that": {
+   "file": "hieu-ung-ngoai/tui-nilon-that.enc",
+   "giay": 8.5,
+   "mo_ta": "túi nilon sột soạt",
+   "nguon": "Pixabay – goldwind0401 \"plastic bag\" (175994) – giấy phép Pixabay Content License"
+  },
+  "giuong-kep-that": {
+   "file": "hieu-ung-ngoai/giuong-kep-that.enc",
+   "giay": 3.9,
+   "mo_ta": "giường gỗ kẽo kẹt (có người ngồi xuống)",
+   "nguon": "Pixabay – freesound_community \"bed creaking\" (78364) – giấy phép Pixabay Content License"
+  },
+  "san-go-kep-that": {
+   "file": "hieu-ung-ngoai/san-go-kep-that.enc",
+   "giay": 3.9,
+   "mo_ta": "sàn/ván gỗ kẽo kẹt",
+   "nguon": "Pixabay – dragon-studio \"floorboard creak 04\" (499661) – giấy phép Pixabay Content License"
+  },
+  "cua-go-cu-that": {
+   "file": "hieu-ung-ngoai/cua-go-cu-that.enc",
+   "giay": 2.8,
+   "mo_ta": "cửa gỗ cũ mở",
+   "nguon": "Pixabay – universfield \"old wooden door\" (402153) – giấy phép Pixabay Content License"
+  },
+  "dong-ho-that": {
+   "file": "hieu-ung-ngoai/dong-ho-that.enc",
+   "giay": 8.1,
+   "mo_ta": "đồng hồ treo tường tích tắc",
+   "nguon": "Pixabay – \"clock ticking sound effect\" (240503) – giấy phép Pixabay Content License"
   }
+ }
 }
