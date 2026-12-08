@@ -1,4 +1,4 @@
-# Người xông đất – Tập 2 – bản khóa 03. Nguồn: tap-02.txt.
+# Người xông đất – Tập 2 – bản khóa 03, thẻ âm thanh bản Claude 08/12 (chỉ sửa thẻ, không sửa chữ).
 [sfx:dao-dau-kinh-di|0.6|0-6|]
 [ke] Người xông đất. Tập hai: Lộc vào nhà.
 [z:1.2]
@@ -28,6 +28,7 @@
 [ke] Sáng mùng Hai, bà Thoa sang chúc Tết.
 [ke] Bà Thoa mặc áo dạ đỏ, tay xách túi cam, cười nói xởi lởi từ ngoài cổng. Mẹ ra đón, lúng túng như người có lỗi. Mẹ chưa kịp mở lời xin khất nợ thì bà Thoa đã rút trong túi áo ra một tờ giấy gấp tư. Tờ giấy ghi nợ họ của nhà tôi, có chữ ký của mẹ.
 [vai:thoa] Chị nghĩ rồi. Đầu năm, ai lại đi đòi nợ. Coi như lộc đầu năm cho nhà em.
+[sfx:xe-giay-that|0.3]
 [ke] Rồi bà xé đôi tờ giấy. Xé làm tư. Bỏ vào bếp than đang đỏ.
 [ke] Mẹ òa khóc, nắm lấy tay bà Thoa, cảm ơn rối rít. Bố đứng ở hiên, mắt đỏ hoe.
 [ke] Tôi nhìn tờ giấy cháy thành tro. Điều thứ hai mẹ cầu. Nhà sạch nợ.
@@ -37,14 +38,14 @@
 [ke] Bà Thoa nhìn bà tôi, rồi đứng dậy, bảo còn phải đi mấy nhà nữa. Ra đến cổng, bà ta ngoái lại, nhìn tôi chứ không nhìn ai khác.
 [ke] Bà ta không hề ngạc nhiên.
 
-[nen:mua-nho|0.055]
+[nen:mua-roi-that|0.05]
 [ke] Trưa mùng Hai, trời đổ mưa phùn. Tôi đạp xe ra hiệu thuốc đầu xã mua thuốc ho cho bà. Tôi đi chưa đến một tiếng.
 [ke] Lúc tôi về, bà đang đứng ở ngoài cổng.
 [ke] Cái ô đen của bố dựng tựa vào cánh cổng, che được nửa người bà. Mưa phùn bám đầy trên vai chiếc áo nhung tím. Cổng đã cài then từ bên trong. Một tay bà chống gậy, một tay vẫn nắm cái phong bao đỏ bố lì xì hôm qua.
 [ke] Tôi vứt xe, chạy đến. Tay bà lạnh như đá.
 [ke] Bà ơi, sao bà đứng đây?
 [vai:ba] Bố cháu bảo bà đứng đây chờ. Bố cháu vào gọi điện lên xã, để người ta đến đón bà về nhà.
-[sfx:go-cua-3|0.28]
+[sfx:go-cua-manh-that|0.3]
 [ke] Tôi đập cổng. Bố ra mở, tay còn cầm điện thoại, mặt đầy lo lắng.
 [vai:bo] Con về đúng lúc. Bà cụ này vào nhà mình từ sáng, cứ đòi vào buồng trong nằm. Hỏi nhà ở đâu thì bà ấy không nói. Chắc nhà nào có người già lẫn, đi lạc. Bố đưa bà ra cổng cho người ta dễ nhận, rồi vào gọi lên xã. Người ta bảo Tết nhất chỉ có một người trực, hẹn hôm khác mới xuống được.
 [ke] Bố! Đây là bà nội! Là u của bố!
@@ -61,6 +62,7 @@
 [ke] Tôi nhặt cái ô, gấp lại, rồi dắt bà vào buồng trong. Bố đi theo, giọng vẫn lo:
 [vai:bo] Cho bà ấy ngồi tạm cho khỏi mưa cũng được. Nhưng phải tìm nhà cho bà ấy, con ạ. Nhà người ta mất mẹ thì người ta cũng cuống lắm.
 [ke] Tôi đóng cửa buồng, cài then.
+[sfx:then-cong-that|0.3]
 [ke] Bà ngồi xuống mép giường, gỡ cái khăn ướt trên đầu, gấp lại cẩn thận.
 [vai:ba] Lúc bố cháu bảo bà đứng chờ, bà không cãi. Cháu biết vì sao không?
 [ke] Tôi lắc đầu.
@@ -77,6 +79,7 @@
 [ke] Rồi ông ta quay đầu, nhìn thẳng vào ống kính, khẽ gật đầu chào tôi.
 [ke] Tôi lưu đoạn video vào ba chỗ khác nhau. Rồi tôi úp điện thoại xuống, không dám bật lên nữa.
 
+[sfx:dien-thoai-ban-that|0.25|0-3]
 [ke] Chiều mùng Ba, điện thoại nhà reo. Mẹ nghe máy, vừa nghe vừa ồ lên. Đại lý điện máy ngoài thị trấn gọi về, báo phiếu bốc thăm của bố trúng giải đặc biệt chương trình quay số khai xuân. Một chiếc xe máy mới. Cái phiếu ấy bố được tặng hôm hai bảy Tết, khi mua cái nồi cơm điện.
 [ke] Điều thứ ba mẹ cầu. Năm mới làm ăn gặp may.
 [ke] Tôi giật lấy ống nghe.
@@ -98,21 +101,25 @@
 [ke] Mẹ nhìn theo tay tôi. Mẹ nhìn đúng vào chỗ bà ngồi. Rồi mắt mẹ trôi qua, như trôi qua một cái ghế.
 [vai:me] Ừ. Con ăn đi, nguội hết bây giờ.
 [ke] Ăn xong, bố đứng dậy đóng cửa chống rét. Bà đang đứng ở ngưỡng cửa. Cánh cửa gỗ nặng đập vào vai bà, bà loạng choạng. Bố không hề dừng tay. Bố cài then, quay vào xem ti vi.
+[sfx:dong-cua-that|0.3]
 [ke] Tôi đỡ bà. Bà nắm chặt lấy cổ tay tôi.
 [vai:ba] Khải ơi. Bà có còn ở đây không?
 [ke] Tôi ôm bà. Tôi bảo có. Cháu vẫn thấy bà.
 
 [ke] Đêm mùng Ba, tôi trải chiếu nằm dưới đất, ngay cạnh giường bà. Tôi để sẵn cái đèn pin bên gối.
-[nen:gio-dem|0.035]
+[nen:gio-dem-that|0.035]
 [ke] Khoảng ba giờ sáng, tôi nghe tiếng chân.
-[sfx:buoc-chan-that|0.23|0-3]
+[sfx:buoc-chan-cham-that|0.25|0-3]
 [ke] Tiếng giày vải đi trên nền gạch, chậm rãi, đều đặn, quanh giường bà. Mỗi lần đi qua chỗ tôi nằm, tiếng chân lại dừng một nhịp, như có ai cúi xuống xem tôi đã ngủ chưa.
 [ke] Tiếng chân dừng ở đầu giường. Tôi nghe tiếng chiếu cói sột soạt, giường khẽ kêu. Có ai đó vừa ngồi lên mép giường bà.
+[sfx:giuong-kep-that|0.25|0-2]
 [ke] Tôi bật đèn pin, ngồi bật dậy, chộp về phía ấy.
 [ke] Tay tôi vồ vào khoảng không. Mép giường trống trơn. Chỉ có một chỗ lõm trên chiếu, ngay cạnh vai bà, vẫn còn hơi lạnh.
 [ke] Và cái quạt nan, cái quạt vẫn treo trên vách, giờ nằm trên ngực bà. Hai bàn tay bà đang nắm lấy cán quạt, như người ta đặt đồ vào tay người đã khuất.
 [ke] Tôi gỡ cái quạt ra khỏi tay bà. Bà vẫn ngủ say. Tôi đem nó ra sân, bẻ đôi, nhét vào bếp than đang ủ.
+[sfx:lua-chay-that|0.2|0-3]
 
+[sfx:dep-le-that|0.2|0-2]
 [ke] Gần sáng, từ ngoài cổng, có tiếng trẻ con gọi tôi. Tiếng gọi rất khẽ, rất rõ, như đứa bé đang đứng ngay sau cánh cổng gỗ.
 [nen:het]
 [z:0.7]
@@ -121,6 +128,7 @@
 [vai:ti] Ngày xưa mẹ em cũng mở cửa cho ông ấy. Em ngủ quên. Sáng ra không ai gọi em dậy nữa.
 [ke] Tôi chạy ra sân, mở cổng. Ngõ vắng tanh. Sương sớm phủ trắng mặt đường.
 [ke] Phía cuối ngõ, có tiếng chân trẻ con xa dần. Lẹp xẹp. Lẹp xẹp. Như một đứa bé đi đôi dép quá rộng.
+[sfx:dep-le-xa-that|0.3]
 [ke] Rồi tiếng ấy vọng lại lần cuối:
 [vai:ti] Bà nhà anh còn có anh nhớ. Còn em, mẹ em chỉ nhặt được từng mẩu thôi.
 [nen:het]

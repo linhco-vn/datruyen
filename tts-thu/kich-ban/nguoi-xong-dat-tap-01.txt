@@ -1,4 +1,4 @@
-# Người xông đất – Tập 1 – bản khóa 03. Nguồn: tap-01.txt.
+# Người xông đất – Tập 1 – bản khóa 03, thẻ âm thanh bản Claude 08/12 (chỉ sửa thẻ, không sửa chữ).
 [sfx:dao-dau-kinh-di|0.6|0-6|]
 [ke] Người xông đất. Tập một: Người về muộn.
 [z:1.2]
@@ -12,18 +12,23 @@
 [ke] Tôi đã không về kịp.
 
 [ke] Xe chạy được nửa đường thì bắt đầu khục khặc. Gần mười một rưỡi đêm, nó ho lên mấy tiếng rồi tắt hẳn bên lề quốc lộ, cách làng tôi chừng mười lăm cây số. Bác tài gọi điện một hồi, rồi bảo cả xe chịu khó chờ, nhà xe sẽ cho chiếc khác đến đón.
-[nen:gio-dem|0.055]
+[sfx:xe-khach-that|0.3|0-3]
+[nen:gio-dem-that|0.055]
 [ke] Gió đồng thổi buốt. Tôi gọi về nhà để báo. Máy không vào. Gọi lại, vẫn không vào. Chỗ ấy sóng yếu, vạch sóng cứ chập chờn.
 [ke] Mười hai giờ đêm, pháo hoa thị trấn nở trên nền trời phía xa. Cả xe đứng bên lề đường, có người vỗ tay, có người chúc nhau năm mới. Lần đầu tiên trong đời tôi đón giao thừa ở ngoài đường.
+[sfx:phao-hoa-xa-that|0.35|0-4]
 [ke] Hơn hai mươi phút sau, chiếc xe thứ hai mới tới, đèn pha chói lóa. Người ta chen nhau lên. Tôi vừa đặt chân lên bậc thì điện thoại rung. Mẹ gọi.
+[sfx:xe-khach-chay-that|0.3|0-3]
+[sfx:dien-thoai-rung-that|0.3|0-2]
 [ke] Tôi lùi xuống để nghe cho rõ.
-[vai:me] Khải à? Con đến đâu rồi? Mẹ gọi cả tối không được, cứ sợ làm sao.
+[vai:me|dien-thoai] Khải à? Con đến đâu rồi? Mẹ gọi cả tối không được, cứ sợ làm sao.
 [ke] Tôi bảo xe hỏng, con đang lên xe khác. Mẹ cứ hỏi đi hỏi lại, giọng mừng quýnh. Phụ xe gào lên giục. Sau lưng tôi, một chị bế đứa con nhỏ đang ho trong chăn, chân luống cuống. Tôi vẫy tay bảo chị cứ lên trước.
 [ke] Chị ấy lên. Cửa xe đóng lại. Ghế cuối cùng đã có người.
 [ke] Phụ xe thò đầu ra, bảo xe chật rồi, ai còn lại thì chờ chuyến sau.
 [ke] Tôi đứng nhìn đèn hậu đỏ lịm dần trên con đường đê. Trong điện thoại, mẹ vẫn đang nói.
-[vai:me] Mẹ vừa khấn xong đấy. Mẹ khấn cho con về bình an.
+[vai:me|dien-thoai] Mẹ vừa khấn xong đấy. Mẹ khấn cho con về bình an.
 [ke] Cuối cùng tôi gọi một ông xe ôm, đi đường làng mà về.
+[sfx:xe-may-that|0.25|0-3]
 
 [nen:het]
 [ke] Gần một giờ rưỡi sáng, xe ôm thả tôi ở đầu ngõ. Ngõ nhà tôi tối om. Mùi hương trầm, mùi pháo, mùi lá dong đun bánh còn vương trong không khí.
@@ -48,6 +53,7 @@
 [ke] Rồi mẹ nhíu mày.
 [vai:me] Mà con gặp ông ấy ở cổng à? Ông ấy chào về từ lúc chưa đến mười hai rưỡi cơ mà.
 [ke] Bố nhìn đồng hồ treo tường. Gần một giờ rưỡi. Không ai nói gì nữa.
+[sfx:dong-ho-that|0.25|0-3]
 
 [sfx:go-cua-3|0.32]
 [ke] Mẹ kể, đúng giao thừa có ba tiếng gõ cổng. Ông ta đứng ngoài, chờ mẹ ra mời đến lần thứ hai mới chịu bước vào, bước chân phải trước. Ông ta ngồi rất thẳng, hỏi han bố mẹ tôi, uống cạn chén nước, rồi úp chén xuống đĩa. Trước khi về, ông ta hỏi nhà mình mấy người. Mẹ bảo trong nhà có ba người, con trai thì còn đi đường chưa về. Ông ta gật đầu, đếm khẽ bằng mấy ngón tay.
@@ -75,16 +81,20 @@
 [ke] Tôi kéo chăn đắp cho bà, rồi đi ra.
 
 [ke] Đêm ấy tôi nằm ở gian ngoài, không sao ngủ được.
-[nen:gio-dem|0.035]
+[nen:gio-dem-that|0.035]
 [ke] Khoảng ba giờ sáng, tôi nghe trong buồng bà có tiếng quạt nan. Phành phạch. Phành phạch. Đều đều, rất chậm, như có ai ngồi bên giường quạt cho người ốm.
+[sfx:quat-nan|0.3]
 [ke] Đêm đầu năm, trời rét cắt da. Bà tôi không bao giờ quạt.
 [ke] Tôi trở dậy, đi chân trần trên nền gạch lạnh, đến trước cửa buồng. Tiếng quạt vẫn đều đều ở bên trong. Tôi đẩy cửa.
+[sfx:quat-nan|0.3|0-1.5]
+[z:1.0]
 [ke] Tiếng quạt tắt ngay lập tức.
 [ke] Bà nằm nghiêng, ngủ say, hơi thở nhẹ. Trong buồng không có ai khác. Chiếc quạt nan cũ vẫn treo trên cái đinh ở vách, chỗ nó vẫn treo từ hồi tôi còn bé.
 [ke] Nó đang đung đưa.
 [ke] Tôi đứng nhìn cho đến khi nó dừng hẳn. Rồi tôi khép cửa lại, ngồi ở gian ngoài đến sáng.
 
 [nen:het]
+[sfx:ga-gay-that|0.25]
 [ke] Sáng mùng Một, Ngân gọi cho tôi từ rất sớm. Giọng cô ấy run run. Cô ấy hỏi tôi đi xe nào về, rồi gửi cho tôi một bài báo.
 [ke] Đêm giao thừa, một xe khách lật xuống ruộng ở khúc cua đê, khoảng mười hai giờ bốn mươi. Nhiều người bị thương, được đưa lên bệnh viện tỉnh. Tôi nhìn tên nhà xe trong bài báo. Cùng nhà xe đã đón khách của chuyến tôi đi.
 [ke] Tôi ngồi phịch xuống mép phản. Tôi nghĩ đến chị bế con đã lên cái ghế cuối cùng.

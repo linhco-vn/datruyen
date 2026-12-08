@@ -1,4 +1,4 @@
-# Người xông đất – Tập 5 – bản khóa 03. Nguồn: tap-05.txt.
+# Người xông đất – Tập 5 – bản khóa 03, thẻ âm thanh bản Claude 08/12 (chỉ sửa thẻ, không sửa chữ).
 [sfx:dao-dau-kinh-di|0.6|0-6|]
 [ke] Người xông đất. Tập năm: Hạ nêu.
 [z:1.2]
@@ -7,22 +7,26 @@
 
 [ke] Sáng mùng Bảy, trời hửng sớm. Tôi ngồi ở bậc thềm, ôm cái túi nilon đen, chưa biết phải mang nó đi đâu nữa.
 [ke] Ngoài cổng, có tiếng dép lẹp xẹp. Tôi không đứng dậy. Tôi biết là ai.
+[sfx:dep-le-that|0.25|0-2]
 [vai:ti] Anh Khải ơi.
 [ke] Em nói với mẹ em đi. Mẹ em không nghe anh.
 [ke] Im lặng một lúc lâu. Rồi tiếng ấy nói, nhỏ như sợ ai nghe thấy:
 [vai:ti] Mẹ em còn đi với ông ấy thì không nghe được em đâu. Anh bảo mẹ em hộ em. Chiều nay mà mẹ em nhớ được em, là nhớ bằng bà nhà anh. Em không muốn mẹ nhớ em như thế.
 [ke] Tiếng dép xa dần.
+[sfx:dep-le-xa-that|0.25]
 [ke] Tôi ngồi đó, nghĩ mãi về câu ấy. Tí chỉ đến được với người không vướng giao kèo nào với người đàn ông áo the. Bố mẹ tôi ngủ ngay gian ngoài mà chưa bao giờ nghe thấy nó. Còn bà Thoa, từ khi Tí bị đưa đi, lại tự ràng buộc mình với ông ta bằng việc dẫn đường. Hai mươi năm, bà đi nhặt lại từng mẩu nhớ về con. Đứa con ấy lại không muốn được nhớ bằng cái giá ấy.
 
 [ke] Chín giờ sáng, tôi sang nhà bà Thoa lần cuối. Bà không mở cổng. Tôi đứng ngoài, nói to qua khe cổng, đủ để người trong nhà nghe thấy.
 [ke] Tôi nói lại từng chữ của Tí.
 [ke] Trong nhà không có tiếng trả lời. Chỉ có tiếng một cái chén rơi xuống nền gạch.
+[sfx:vo-chen-bat-that|0.25|0-2]
 [ke] Tôi đứng thêm một lúc rồi về. Tôi không biết mình vừa làm điều tử tế hay điều độc ác nhất trong đời.
 
 [ke] Chiều, bố mẹ ngồi ở hiên, không ai nói với ai câu nào. Họ đã tin tôi. Nhưng trong mắt họ, người đang ngồi trong buồng kia vẫn là một bà cụ lạ, một bà cụ mà vì bà, con trai họ đem cả tiền cưới vợ ra.
 [ke] Bà mặc chiếc áo nhung tím. Tay nải lại nằm trên giường, buộc gọn. Lần này tôi không tháo nữa.
+[nen:gio-thoi-that|0.04]
 [ke] Gần năm giờ, nắng ngả vàng trên mái ngói.
-[sfx:cua-ken-ket|0.22]
+[sfx:mo-cua-keu-that|0.25|0-3]
 [ke] Cổng nhà tôi khẽ kêu. Người đàn ông áo the đứng giữa sân, hai tay chắp trước bụng, như người đến đón khách đúng giờ hẹn.
 [ke] Bà chống gậy bước ra hiên. Bà đi ngang qua bố, qua mẹ. Bố mẹ nép sang một bên nhường lối, lễ phép, như nhường lối cho người lạ.
 [ke] Ông ta cúi chào bà.
@@ -49,6 +53,7 @@
 [ke] Bà quay sang bố tôi.
 [vai:thoa] Anh Hùng. Đưa tiền đây cho tôi.
 [ke] Bố đưa cái túi nilon đen. Bà Thoa cầm lấy. Tay bà run đến mức tôi nghe rõ tiếng giấy báo sột soạt. Bà ôm cái túi vào lòng, nhắm mắt lại một lúc, rồi mở ra, nói rõ từng chữ, như đọc trước một hội đồng:
+[sfx:tui-nilon-that|0.2|0-2]
 [vai:thoa] Tôi nhận. Nhà anh Hùng hết nợ tôi.
 [ke] Người đàn ông áo the cúi đầu với bà.
 [vai:khach] Phần của bà, tôi xin lại.
@@ -72,6 +77,7 @@
 [ke] Ông ta nhìn tôi từ đầu đến chân, rồi dừng mắt ở bàn tay tôi. Rồi ông ta gật đầu.
 [vai:khach] Vâng.
 [z:1.0]
+[nen:het]
 [ke] Thế thôi. Không có gió lạnh, không có tiếng động gì. Tôi đứng đó, đợi cảm giác mất mát ập đến.
 [ke] Không có gì cả. Tôi không thấy thiếu ai. Tôi nhìn bà, tôi biết bà. Tôi nhìn bố, nhìn mẹ, tôi biết họ.
 [ke] Đó mới là điều làm tôi lạnh người. Tôi đã mất một người, mà tôi không thấy chỗ trống nào.
@@ -91,14 +97,19 @@
 [vai:thoa] Nợ năm xưa, nhà tôi trả bằng thằng Tí rồi. Còn việc dẫn đường, tôi xin dừng ở đây. Từ Tết sau, tôi không dẫn ông đến nhà nào nữa.
 [vai:khach] Vâng. Bà thôi thì tôi không giữ. Từ giờ, bà không còn vướng giao kèo nào với tôi.
 [ke] Ông ta cúi chào cả nhà tôi, rồi bước ra cổng, chân trái trước, đi chậm rãi như một vị khách vừa xong bữa. Đến ngưỡng cổng, ông ta dừng lại, nhìn vào nhà, đếm khẽ bằng mấy ngón tay. Rồi ông ta cúi đầu thêm một lần nữa.
+[sfx:buoc-chan-cham-that|0.2|0-2]
 [z:0.65]
 [vai:khach] Năm mới nhà mình được như ý.
 [ke] Rồi ông ta đi. Không ai biết ông ta đi về phía nào. Tết sau ông ta sẽ gõ cửa nhà ai, tôi không biết.
 [ke] Sau lưng ông ta, có một bóng trẻ con lẽo đẽo, đi đôi dép tổ ong to quá cỡ. Đến cổng, đứa bé quay lại, vẫy tay. Không phải vẫy tôi. Vẫy bà Thoa.
+[sfx:dep-le-that|0.2|0-2]
 [ke] Bà Thoa nhìn theo đứa bé. Sau này bà kể, suốt hai mươi năm, đó là lần đầu bà nhìn thấy nó kể từ hôm nó đi. Bà nhìn đôi dép tổ ong, rồi nhìn lên khuôn mặt đứa bé, ngơ ngác như nhìn con nhà ai lạc vào ngõ. Bà không nhận ra con mình. Rồi bà vẫn giơ tay lên, vẫy lại.
 [ke] Đứa bé chạy theo người đàn ông. Tiếng dép xa dần, rồi tắt.
+[sfx:dep-le-xa-that|0.25]
 [ke] Tối hôm ấy, tôi vào buồng bà. Nửa cái quạt cháy trên đầu giường đã không còn ở đó. Tôi tìm khắp buồng, không thấy.
 [ke] Tối ấy, tôi mở cuốn sổ, tìm trang có bốn cái tên. Đọc đến bà, bố, mẹ, tôi nhớ được từng khuôn mặt, từng giọng nói. Đến cái tên cuối cùng, Ngân, tôi chẳng nhớ được gì. Tôi đọc lại những dòng mình đã ghi. Thì ra đó là người tôi định cưới.
+[z:1.0]
+[sfx:dien-thoai-rung-that|0.25|0-1.5]
 [ke] Điện thoại báo có tin nhắn mới. Người gửi là Ngân: em lên tàu rồi, mai gặp anh nhé. Tôi lướt lên. Hàng trăm tin nhắn. Hàng trăm tấm ảnh. Cô gái trong ảnh cười rất tươi, đứng cạnh tôi ở bờ hồ, ở bến xe, ở một quán chè nào đó tôi không nhớ đã từng đến. Tôi xem đến khuya, mấy lần định nhắn lại rồi thôi. Tôi không biết phải nói gì với cô ấy.
 
 [z:0.8]
@@ -115,6 +126,7 @@
 [ke] Bà tôi chống gậy đi ra hiên. Bà nhìn cô gái, nhìn tôi, rồi bảo tôi, giọng rất nhẹ:
 [vai:ba] Ngoài ấy lạnh. Cháu mời người ta vào nhà đi.
 [ke] Tôi mở cổng.
+[sfx:mo-cua-keu-that|0.2|0-2]
 
 [ke] Chuyện sau ngày hôm ấy, tôi kể nốt cho xong.
 [ke] Bà Thoa giải tán dây họ. Bà mời các nhà đến, giở sổ ra, tính lại từng khoản tiền lãi đã thu quá mức. Tiền mặt không đủ, bà bán sào ruộng ngoài bãi, trả trước cho những nhà nghèo nhất. Phần còn lại bà viết giấy, ký tên, hẹn trả dần. Đến hết năm ấy vẫn chưa trả xong.

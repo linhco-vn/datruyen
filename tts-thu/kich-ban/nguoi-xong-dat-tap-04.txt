@@ -1,4 +1,4 @@
-# Người xông đất – Tập 4 – bản khóa 03. Nguồn: tap-04.txt.
+# Người xông đất – Tập 4 – bản khóa 03, thẻ âm thanh bản Claude 08/12 (chỉ sửa thẻ, không sửa chữ).
 [sfx:dao-dau-kinh-di|0.6|0-6|]
 [ke] Người xông đất. Tập bốn: Người dẫn đường.
 [z:1.2]
@@ -7,6 +7,7 @@
 [ke] Một món trả được bằng tiền, nếu có người chịu nhận. Một món chỉ trả được bằng người.
 
 [ke] Sáng mùng Năm, tôi sang nhà bà Thoa, lần này đi cổng trước, giữa ban ngày.
+[sfx:choi-quet-that|0.25|0-3]
 [ke] Bà Thoa đang quét sân. Thấy tôi, bà dựng cái chổi vào gốc cau, mời tôi vào nhà, rót nước, như mời một đứa cháu sang chúc Tết. Mắt bà sưng húp.
 [ke] Tôi đặt điện thoại lên bàn, mở tấm ảnh chụp trang cuối cuốn sổ.
 [ke] Bà nhìn tấm ảnh, rồi nhìn tôi. Bà không chối.
@@ -56,6 +57,7 @@
 [ke] Sáng mùng Sáu, cả nhà đi gom nốt. Tôi rút thêm một lượt. Bố đem xe máy ra hiệu cầm đồ, hiệu mở cửa từ mùng Năm. Mẹ sang nhà dì tôi, vay số tiền dì để dành nhập hàng sau Tết.
 [ke] Gần trưa thì đủ.
 [ke] Trưa, tôi về nhà, đẩy cửa buồng.
+[sfx:cua-go-cu-that|0.25]
 [ke] Bà đang ngồi trên giường, trước mặt là một cái tay nải vải nâu. Bà xếp vào đó chiếc áo nhung tím, cái áo len trẻ con màu cháo lòng, cái phong bao đỏ. Bà buộc nút rất chặt, như người sắp đi xa.
 [ke] Bà làm gì thế?
 [ke] Bà không ngẩng lên.
@@ -72,12 +74,15 @@
 [ke] Bà cầm lấy tay tôi. Tay bà ấm hơn mọi hôm.
 
 [ke] Chiều mùng Sáu, bố và tôi mang tiền sang nhà bà Thoa. Một túi nilon đen, gói ba lớp giấy báo.
+[sfx:tui-nilon-that|0.2|0-2]
 [ke] Bà Thoa ra mở cổng, nhìn cái túi trên tay bố, rồi đóng cổng lại.
+[sfx:dong-cua-that|0.3]
 [ke] Bố đứng đó. Bố gọi. Bố đặt cái túi lên mặt trụ cổng, đứng chờ. Trời nhá nhem, rồi tối hẳn.
 [ke] Gần bảy giờ, cửa nhà bà Thoa mở. Bà đi ra, cầm cái túi lên. Bà ôm nó trước ngực rất lâu, lâu đến mức tôi tưởng bà sẽ mang nó vào nhà.
 [ke] Rồi bà đặt nó vào tay bố.
 [vai:thoa] Tôi không nhận.
 [ke] Bà vào nhà, cài then. Cầm cái túi trong tay một lúc, không có nghĩa là nhận.
+[sfx:then-cong-that|0.3]
 
 [ke] Tối hôm ấy, Ngân gửi cho tôi một lời nhắn thoại.
 [ke] Cô ấy kể đã mua vé tàu, ra mùng Tám sẽ xuống nhà tôi, chào bố mẹ, chào bà. Cô ấy hỏi bà thích ăn gì để mua. Cô ấy cười, bảo lần đầu ra mắt nên sợ lắm, đêm qua mơ thấy bị bà chê gầy. Cuối lời nhắn, cô ấy ngân nga mấy câu hát ru, bảo là để tập, sau này hát cho con.
@@ -87,15 +92,20 @@
 [ke] Rồi tôi nghĩ đến bà. Nếu người ông ta chọn là bà thì sao? Tôi giữ được bà ở lại, rồi sáng ra, tôi nhìn bà như nhìn một bà cụ lạ.
 
 [ke] Đêm mùng Sáu, tôi không nằm dưới đất nữa. Tôi ngồi trên ghế, ngay ngoài cửa buồng bà, lưng dựa vào cánh cửa.
-[nen:gio-dem|0.035]
+[nen:gio-dem-that|0.035]
 [ke] Ông ta không cần gõ cổng nhà tôi nữa. Mẹ đã mời ông ta từ đêm giao thừa. Lời mời ấy còn hiệu lực đến lúc tắt nắng chiều mùng Bảy.
+[nen:het]
 [ke] Ba giờ sáng.
+[z:0.8]
 [sfx:go-cua-3|0.4]
 [ke] Cốc. Cốc. Cốc.
+[z:0.6]
 [ke] Ba tiếng gõ. Không phải ở cổng. Không phải ở cửa chính.
 [ke] Từ phía trong cánh cửa buồng, ngay sau lưng tôi.
 [ke] Tôi đứng bật dậy, đẩy cửa.
+[sfx:cua-go-cu-that|0.3]
 [ke] Ông ta ngồi ở mép giường, lưng thẳng, áo the phẳng phiu. Trên tay ông ta là nửa cái quạt nan, nửa cái tôi đã bẻ gãy, nhét vào bếp than hôm mùng Ba. Mép quạt cháy đen, nan gãy lởm chởm. Ông ta quạt cho bà, chậm rãi. Xoạt. Xoạt. Tiếng nan gãy cào vào không khí.
+[sfx:quat-gay|0.25|0-2.5]
 [ke] Bà nằm đó. Bà không ngủ. Bà nhìn lên trần nhà, hai tay đặt trên ngực, bình thản như người đang chờ xe.
 [ke] Người đàn ông nói với bà, rất khẽ:
 [nen:het]
@@ -106,6 +116,7 @@
 [ke] Ông ra khỏi đây.
 [vai:khach] Tôi ra được, anh ạ. Khi nào nhà mình hết nợ.
 [ke] Ông ta vẫn quạt. Xoạt. Xoạt.
+[sfx:quat-gay|0.25|0-1.5]
 [vai:khach] Nhà mình đã trả một món. Món bằng tiền còn lại, người trao không chịu nhận, tôi cũng không ép được bà ấy. Còn món đầu tiên.
 [ke] Ông ta nhìn tôi, rất lâu, như người cho vay nhìn một món đồ cầm cố.
 [vai:khach] Đêm giao thừa, nhà mình cầu cho anh về bình an. Máy anh mất sóng cả tối. Tôi để mẹ anh gọi được đúng lúc ấy. Chỉ cần anh nghe máy lâu hơn một chút.
@@ -119,10 +130,12 @@
 [ke] Người đàn ông đứng dậy. Ông ta đặt nửa cái quạt cháy lên đầu giường, ngay cạnh gối bà, rồi đi ra. Ông ta lách qua tôi ở cửa buồng, áo the chạm vào tay tôi, lạnh như vải phơi sương.
 [ke] Tôi đứng đó đến sáng.
 
+[sfx:ga-gay-that|0.2]
 [ke] Sáng mùng Bảy, tôi lấy cuốn sổ ghi chép ra, mở một trang trắng. Tôi viết tên những người tôi thương. Bà. Bố. Mẹ. Ngân.
 [ke] Tôi đặt bút xuống. Tôi có thể giữ được một cái tên trên giấy, nhưng không giữ được những năm tháng đã sống với người mang tên ấy.
 [ke] Tôi mở điện thoại, bấm ghi âm, nói một lời nhắn cho Ngân. Tôi bảo anh thương em. Tôi bảo nếu có ngày anh nhìn em như người lạ, thì em đừng giận anh.
 [ke] Tôi không gửi.
+[sfx:tre-con-xa-that|0.25|0-4]
 [ke] Ngoài ngõ, người ta đang hạ cây nêu, tiếng trẻ con reo hò. Hôm nay là ngày Tết khép lại.
 [ke] Kể cả tôi trả món nợ bằng người, vẫn còn món tiền bà Thoa không chịu nhận. Cái túi nilon đen vẫn nằm trên bàn thờ nhà tôi. Trả ký ức trước mà bà Thoa vẫn không nhận tiền, thì tôi mất một người, và bà vẫn đi.
 [ke] Món tiền phải xong trước.

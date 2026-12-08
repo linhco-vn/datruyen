@@ -1,2 +1,6 @@
-# 07/12 20h45: Người xông đất tập 1 – bản âm thanh đề xuất của Claude (giọng chú, tiếng thật, quạt nan, điện thoại)
-tts-thu/kich-ban/nguoi-xong-dat-tap-01-claude.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+# 08/12: Người xông đất – đọc cả 5 tập (giọng chú, thẻ âm thanh bản Claude)
+tts-thu/kich-ban/nguoi-xong-dat-tap-01.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+tts-thu/kich-ban/nguoi-xong-dat-tap-02.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+tts-thu/kich-ban/nguoi-xong-dat-tap-03.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+tts-thu/kich-ban/nguoi-xong-dat-tap-04.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+tts-thu/kich-ban/nguoi-xong-dat-tap-05.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
