@@ -1,3 +1,3 @@
 tts-thu/anh/nguoi-xong-dat/ve-tap-02.json
 tts-thu/out-anh-nxd-tap-02
-# 08/12: tập 2, 16 cảnh
+# 08/12 20h20: tập 2, 16 cảnh (chạy lại sau 429)
