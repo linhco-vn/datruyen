@@ -383,6 +383,72 @@
    "giay": 8.1,
    "mo_ta": "đồng hồ treo tường tích tắc",
    "nguon": "Pixabay – \"clock ticking sound effect\" (240503) – giấy phép Pixabay Content License"
+  },
+  "ga-gay-that": {
+   "file": "hieu-ung-ngoai/ga-gay-that.enc",
+   "giay": 2.9,
+   "mo_ta": "gà gáy sáng (hơi xa)",
+   "nguon": "Pixabay – ribhavagrawal \"rooster crowing type 01\" (293308) – giấy phép Pixabay Content License"
+  },
+  "xe-giay-that": {
+   "file": "hieu-ung-ngoai/xe-giay-that.enc",
+   "giay": 2.4,
+   "mo_ta": "xé giấy",
+   "nguon": "Pixabay – tanweraman \"paper tearing\" (252620) – giấy phép Pixabay Content License"
+  },
+  "then-cong-that": {
+   "file": "hieu-ung-ngoai/then-cong-that.enc",
+   "giay": 1.6,
+   "mo_ta": "then cài cửa gỗ cũ (ngắn)",
+   "nguon": "Pixabay – nematoki \"old wooden door lock\" (450792) – giấy phép Pixabay Content License"
+  },
+  "cua-then-mo-dong-that": {
+   "file": "hieu-ung-ngoai/cua-then-mo-dong-that.enc",
+   "giay": 6.4,
+   "mo_ta": "cửa gỗ có then: mở rồi đóng",
+   "nguon": "Pixabay – strachszydlo \"old wooden door with a latch\" (544539) – giấy phép Pixabay Content License"
+  },
+  "dong-cua-that": {
+   "file": "hieu-ung-ngoai/dong-cua-that.enc",
+   "giay": 1.1,
+   "mo_ta": "đóng cửa",
+   "nguon": "Pixabay – soundreality \"closed door\" (411628) – giấy phép Pixabay Content License"
+  },
+  "go-cua-manh-that": {
+   "file": "hieu-ung-ngoai/go-cua-manh-that.enc",
+   "giay": 1.7,
+   "mo_ta": "đập cửa/cổng dồn dập (người sống – KHÔNG dùng cho người xông đất)",
+   "nguon": "Pixabay – universfield \"intense door knocking\" (637240) – giấy phép Pixabay Content License"
+  },
+  "dien-thoai-ban-that": {
+   "file": "hieu-ung-ngoai/dien-thoai-ban-that.enc",
+   "giay": 9.2,
+   "mo_ta": "điện thoại bàn đổ chuông",
+   "nguon": "Pixabay – \"old telephone ringing\" (362034) – giấy phép Pixabay Content License"
+  },
+  "dien-thoai-rung-that": {
+   "file": "hieu-ung-ngoai/dien-thoai-rung-that.enc",
+   "giay": 6.0,
+   "mo_ta": "điện thoại di động rung",
+   "nguon": "Pixabay – universfield \"cell phone vibration\" (352298) – giấy phép Pixabay Content License"
+  },
+  "xe-khach-that": {
+   "file": "hieu-ung-ngoai/xe-khach-that.enc",
+   "giay": 10.0,
+   "mo_ta": "xe khách nổ máy, chạy không tải (dùng làm nền được)",
+   "nguon": "Pixabay – freesound_community \"bus engine idling\" (26992) – giấy phép Pixabay Content License"
+  },
+  "xe-khach-chay-that": {
+   "file": "hieu-ung-ngoai/xe-khach-chay-that.enc",
+   "giay": 9.6,
+   "mo_ta": "động cơ xe khách",
+   "nguon": "Pixabay – freesound_community \"bus engine\" (47297) – giấy phép Pixabay Content License"
+  },
+  "phao-hoa-xa-that": {
+   "file": "hieu-ung-ngoai/phao-hoa-xa-that.enc",
+   "giay": 12.0,
+   "mo_ta": "pháo hoa nổ ở xa (đã lọc cho xa)",
+   "nguon": "Pixabay – freesound_community \"fireworks\" (29629) – giấy phép Pixabay Content License"
   }
  }
 }
