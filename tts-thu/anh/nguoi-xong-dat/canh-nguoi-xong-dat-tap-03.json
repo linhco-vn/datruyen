@@ -4,7 +4,7 @@
     {
       "ma": "01-bang-chung",
       "doan": "",
-      "prompt": "Seen from directly behind, a thin middle-aged father in an old khaki jacket and his son study a smartphone at a courtyard tea table, the display showing a distant seated dark silhouette at the end of a dinner table against a bright doorway."
+      "prompt": "Seen from directly behind, a thin middle-aged man in an old khaki jacket and a young man in a dark puffer jacket sit side by side at a courtyard tea table looking down at a smartphone, bare whitewashed wall, pale morning light."
     },
     {
       "ma": "02-ghe-cuoi-mam",
@@ -14,7 +14,7 @@
     {
       "ma": "03-bo-quyet-dinh",
       "doan": "Bà đang ngồi trong buồng kia",
-      "prompt": "A thin middle-aged father in an old khaki jacket sits facing the closed inner bedroom door, an open notebook and teacup on the table; his son in a dark puffer jacket stands beside him, both shown from behind."
+      "prompt": "Close view of a thin middle-aged man's hand in an old khaki sleeve lifting a faded green pith helmet from a nail on a bare whitewashed wall, pale morning light."
     },
     {
       "ma": "04-tu-choi-giai",
@@ -59,7 +59,7 @@
     {
       "ma": "12-ve-luc-toi",
       "doan": "Tôi về nhà an toàn",
-      "prompt": "Rear view of a young man in a dark puffer jacket walking alone toward a village gate at dusk, centered figure, cold mist gathering on the brick lane and the last faint light in the sky."
+      "prompt": "Seen from directly behind, a young man in a dark puffer jacket walks alone down a narrow concrete village lane between low brick houses at dusk, bare trees and electric poles, cold blue light."
     },
     {
       "ma": "13-ban-tho-ti",
@@ -69,12 +69,12 @@
     {
       "ma": "14-so-bia-xanh",
       "doan": "Cạnh bát hương là một",
-      "prompt": "Close centered view of a blue-covered notebook opened beside an incense bowl and floral curtain, the young man's hand lifting a page; all pages shown from an angle so writing is not readable."
+      "prompt": "Close view of a hand opening an old blue-covered notebook beside a brass incense bowl, the pages soft and out of focus, dim light through a floral curtain at night."
     },
     {
       "ma": "15-sau-rem",
       "doan": "Tôi giơ điện thoại chụp vội",
-      "prompt": "A young man in a dark puffer jacket hides behind a faded floral curtain, clutching a smartphone turned inward; through the narrow gap, the blue-covered notebook and altar edge sit centered in dim interior light."
+      "prompt": "Seen from directly behind, a young man in a dark puffer jacket hides behind a faded floral curtain, only his shoulder and the faint glow of a phone held low, a fluorescent-lit room visible through the curtain gap."
     },
     {
       "ma": "16-xin-lai",
@@ -89,7 +89,7 @@
     {
       "ma": "18-no-cuoi",
       "doan": "Về đến nhà",
-      "prompt": "Night scene in the bedroom: a young man in a dark puffer jacket sits alone with a smartphone beside an open notebook on the table, while in the background the elderly woman has not slept and sits waiting on the edge of the bed, turned partly away."
+      "prompt": "A dim bedroom at night lit by a small lamp: an elderly woman in a purple velvet jacket sits at the edge of a bed seen from directly behind, a smartphone glowing face-down on a wooden table in the foreground."
     }
   ]
 }

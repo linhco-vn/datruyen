@@ -1,0 +1,35 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "01-bang-chung",
+      "doan": "",
+      "prompt": "Seen from directly behind, a thin middle-aged man in an old khaki jacket and a young man in a dark puffer jacket sit side by side at a courtyard tea table looking down at a smartphone, bare whitewashed wall, pale morning light."
+    },
+    {
+      "ma": "03-bo-quyet-dinh",
+      "doan": "Bà đang ngồi trong buồng kia",
+      "prompt": "Close view of a thin middle-aged man's hand in an old khaki sleeve lifting a faded green pith helmet from a nail on a bare whitewashed wall, pale morning light."
+    },
+    {
+      "ma": "12-ve-luc-toi",
+      "doan": "Tôi về nhà an toàn",
+      "prompt": "Seen from directly behind, a young man in a dark puffer jacket walks alone down a narrow concrete village lane between low brick houses at dusk, bare trees and electric poles, cold blue light."
+    },
+    {
+      "ma": "14-so-bia-xanh",
+      "doan": "Cạnh bát hương là một",
+      "prompt": "Close view of a hand opening an old blue-covered notebook beside a brass incense bowl, the pages soft and out of focus, dim light through a floral curtain at night."
+    },
+    {
+      "ma": "15-sau-rem",
+      "doan": "Tôi giơ điện thoại chụp vội",
+      "prompt": "Seen from directly behind, a young man in a dark puffer jacket hides behind a faded floral curtain, only his shoulder and the faint glow of a phone held low, a fluorescent-lit room visible through the curtain gap."
+    },
+    {
+      "ma": "18-no-cuoi",
+      "doan": "Về đến nhà",
+      "prompt": "A dim bedroom at night lit by a small lamp: an elderly woman in a purple velvet jacket sits at the edge of a bed seen from directly behind, a smartphone glowing face-down on a wooden table in the foreground."
+    }
+  ]
+}
