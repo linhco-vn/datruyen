@@ -1,0 +1,85 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "01-album",
+      "doan": "",
+      "prompt": "A faded family wedding album spread across a wooden tea table, old photographs blurred by angle and distance; an elderly woman's thin hand rests beside the album, pale winter noon filtering into the room."
+    },
+    {
+      "ma": "02-album-gap-lai",
+      "doan": "Hình như ngày ấy bà sang",
+      "prompt": "Overhead close view of a middle-aged woman's hands in cardigan sleeves closing a faded wedding album, the elderly woman's purple velvet sleeve resting motionless beside it, centered album cover on a wooden tea table in pale winter noon light."
+    },
+    {
+      "ma": "03-ao-len",
+      "doan": "bà lục rương gỗ trong buồng",
+      "prompt": "An elderly woman in a purple velvet jacket bends over an open wooden chest, lifting a small heavily mended oatmeal-colored child's sweater; composition cropped above the shoulders, attention on hands and sweater."
+    },
+    {
+      "ma": "04-nhat-ky",
+      "doan": "tôi lấy một cuốn sổ",
+      "prompt": "Overhead view of a young man's hands at a wooden table with an open notebook, pencil, and a smartphone turned downward; blank-looking pages and a single warm lamp suggest late-night note taking."
+    },
+    {
+      "ma": "05-thoa-den",
+      "doan": "bà Thoa sang chúc Tết",
+      "prompt": "A woman about 60 in a red felt coat carrying a bag of oranges enters a rural courtyard and is greeted by a middle-aged woman in a cardigan; both figures shown from behind, simple gate and bare wall surfaces."
+    },
+    {
+      "ma": "06-xoa-no",
+      "doan": "Tôi nhìn tờ giấy cháy thành tro",
+      "prompt": "Close view of torn blank-backed paper curling into glowing charcoal in a small brazier, with the lower sleeves of a red felt coat and a cardigan nearby, subdued daylight from the courtyard."
+    },
+    {
+      "ma": "08-bo-mo-cong",
+      "doan": "Tôi đập cổng",
+      "prompt": "A thin middle-aged father in an old khaki jacket opens the wooden gate from inside while holding a phone; beyond the threshold the elderly woman in purple velvet stands in drizzle under the black umbrella, composition from behind."
+    },
+    {
+      "ma": "09-khong-nhan-ra",
+      "doan": "Bà tôi đứng im",
+      "prompt": "Close view of the elderly woman's thin hand gripping her walking stick and plain red envelope, purple velvet sleeve beaded with drizzle; beyond the open gate the father in khaki is turned away, uneasy distance between them."
+    },
+    {
+      "ma": "10-khan-uot",
+      "doan": "Bà ngồi xuống mép giường",
+      "prompt": "In the bedroom, the elderly woman sits on the edge of the bed and folds a wet headscarf carefully in her lap; her grandson in a dark puffer jacket sits beside her, both framed from behind shoulders downward."
+    },
+    {
+      "ma": "11-quay-mam-com",
+      "doan": "Tôi đặt điện thoại dựa vào lọ tăm",
+      "prompt": "A smartphone propped against a toothpick holder on a low dinner table records three adults eating while a vacant chair sits centered at the far end; the diners are shown from behind, warm ordinary household light."
+    },
+    {
+      "ma": "12-khach-trong-video",
+      "doan": "Đến phút thứ bảy",
+      "prompt": "Close view of a smartphone displaying a wide shot of the dinner table, three diners seen from behind and a distant dark silhouette in black silk tunic (ao the) and black turban (khan xep) seated upright against a bright doorway."
+    },
+    {
+      "ma": "13-trung-giai",
+      "doan": "điện thoại nhà reo",
+      "prompt": "Close view of a household telephone handset in a middle-aged woman's cardigan-sleeved hand, a young man's dark puffer sleeve reaching toward the handset, centered hands and telephone cord on a wooden table in pale afternoon light."
+    },
+    {
+      "ma": "14-ngan-loc",
+      "doan": "Lộc vào nhà mà con đẩy ra",
+      "prompt": "A household telephone centered on a wooden table, a middle-aged woman's hand in a cardigan sleeve resting firmly on the handset, the young man in a dark puffer jacket walking toward the inner room directly away from the camera."
+    },
+    {
+      "ma": "16-ba-con-o-day",
+      "doan": "Bà nắm chặt lấy cổ tay tôi",
+      "prompt": "Close centered composition of a young man in a dark puffer jacket supporting the thin shoulders of an elderly woman beside a heavy wooden door; her bony hand grips his wrist, both heads outside the frame."
+    },
+    {
+      "ma": "17-quat-tren-nguc",
+      "doan": "giờ nằm trên ngực bà",
+      "prompt": "Overhead close view of a round flat fan woven from thin bamboo strips, with a short bamboo handle, no folds, resting on a thick quilt over an elderly woman's chest, thin bony hands holding the handle, flashlight illuminating the centered fan."
+    },
+    {
+      "ma": "18-tieng-dep",
+      "doan": "Phía cuối ngõ",
+      "prompt": "A distant small boy seen from directly behind walks away down a quiet village lane wearing cheap molded plastic sandals with honeycomb holes, adult size, worn, pale predawn mist over damp paving and tiled roofs."
+    }
+  ]
+}

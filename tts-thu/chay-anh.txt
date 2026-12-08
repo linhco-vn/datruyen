@@ -1,3 +1,3 @@
-tts-thu/anh/nguoi-xong-dat/ve-tap-01-dot-3.json
-tts-thu/out-anh-nxd-tap-01-v3
-# 07/12 20h: tập 1 đợt 3, 8 cảnh còn lại (prompt v3)
+tts-thu/anh/nguoi-xong-dat/ve-tap-02.json
+tts-thu/out-anh-nxd-tap-02
+# 08/12: tập 2, 16 cảnh

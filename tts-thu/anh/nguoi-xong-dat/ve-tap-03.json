@@ -1,0 +1,95 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "01-bang-chung",
+      "doan": "",
+      "prompt": "Seen from directly behind, a thin middle-aged father in an old khaki jacket and his son study a smartphone at a courtyard tea table, the display showing a distant seated dark silhouette at the end of a dinner table against a bright doorway."
+    },
+    {
+      "ma": "02-ghe-cuoi-mam",
+      "doan": "Rồi đến phút thứ bảy",
+      "prompt": "Close view of a smartphone replaying a wide dinner scene, three diners seen from behind, a distant dark silhouette in black silk tunic (ao the) and black turban (khan xep) seated upright at the far chair against a bright doorway."
+    },
+    {
+      "ma": "03-bo-quyet-dinh",
+      "doan": "Bà đang ngồi trong buồng kia",
+      "prompt": "A thin middle-aged father in an old khaki jacket sits facing the closed inner bedroom door, an open notebook and teacup on the table; his son in a dark puffer jacket stands beside him, both shown from behind."
+    },
+    {
+      "ma": "04-tu-choi-giai",
+      "doan": "Ở đại lý điện máy",
+      "prompt": "Close view of a hand holding a pen at a plain desk, a sheet of paper seen edge-on beneath the hand, an unmarked motorbike and rice cookers softly blurred in the background of a modern appliance showroom."
+    },
+    {
+      "ma": "05-me-cam-choi",
+      "doan": "mẹ đang đứng giữa sân",
+      "prompt": "A middle-aged woman in a cardigan stands in the middle of the courtyard clutching an upright straw broom, her back to the camera, half-open bedroom door in front of her, cold morning daylight."
+    },
+    {
+      "ma": "06-cong-an-xa",
+      "doan": "anh Toàn công an xã dắt xe máy",
+      "prompt": "A young commune policeman, shown strictly from behind, guides an unmarked motorbike into the courtyard toward a thin middle-aged man and a woman standing near the half-open bedroom door."
+    },
+    {
+      "ma": "07-loi-toan",
+      "doan": "Anh Toàn kéo tôi ra đầu ngõ",
+      "prompt": "Two adult men stand at the mouth of a quiet village lane, both seen from behind; one wears a dark puffer jacket, the other holds a cigarette low at his side, pale winter afternoon around them."
+    },
+    {
+      "ma": "08-hoi-tham",
+      "doan": "Trên đường sang nhà ông Tư",
+      "prompt": "On a village road, a young man in a dark puffer jacket pauses alone with a smartphone at his ear, seen from directly behind against bare fields and distant tiled roofs."
+    },
+    {
+      "ma": "09-nha-ong-tu",
+      "doan": "Bà Tư ra mở cổng",
+      "prompt": "A slender older woman with white hair opens the gate of a modest two-storey village house, seen from behind; the young man in a dark puffer jacket waits outside in gray afternoon light."
+    },
+    {
+      "ma": "10-loi-ong-tu",
+      "doan": "Năm ấy u ông nằm liệt giường",
+      "prompt": "Recollected winter sickroom, a man in black silk tunic (ao the) and black turban (khan xep) seated beside an elderly woman resting under a thick quilt, seen from directly behind, centered bed and guest in soft indoor light."
+    },
+    {
+      "ma": "11-ky-uc-vo",
+      "doan": "Ông chấp nhận",
+      "prompt": "Still life of two cups of tea on a wooden table as an older husband receives one cup from his wife's hands with formal distance; bodies cropped below the shoulders, quiet domestic light."
+    },
+    {
+      "ma": "12-ve-luc-toi",
+      "doan": "Tôi về nhà an toàn",
+      "prompt": "Rear view of a young man in a dark puffer jacket walking alone toward a village gate at dusk, centered figure, cold mist gathering on the brick lane and the last faint light in the sky."
+    },
+    {
+      "ma": "13-ban-tho-ti",
+      "doan": "Trong buồng bà Thoa có",
+      "prompt": "Only the lower part of a small wooden altar, an incense bowl with burnt-out incense sticks, and below it a pair of cheap molded plastic sandals with honeycomb holes, adult size, worn; the top of the altar is cut off by the frame."
+    },
+    {
+      "ma": "14-so-bia-xanh",
+      "doan": "Cạnh bát hương là một",
+      "prompt": "Close centered view of a blue-covered notebook opened beside an incense bowl and floral curtain, the young man's hand lifting a page; all pages shown from an angle so writing is not readable."
+    },
+    {
+      "ma": "15-sau-rem",
+      "doan": "Tôi giơ điện thoại chụp vội",
+      "prompt": "A young man in a dark puffer jacket hides behind a faded floral curtain, clutching a smartphone turned inward; through the narrow gap, the blue-covered notebook and altar edge sit centered in dim interior light."
+    },
+    {
+      "ma": "16-xin-lai",
+      "doan": "Phần của bà",
+      "prompt": "Close view of pale hands clasped at waist level beneath black silk tunic (ao the) sleeves, a red felt coat sleeve entering the opposite edge of the frame, centered hands under cold fluorescent light against a bare whitewashed wall."
+    },
+    {
+      "ma": "17-bi-phat-hien",
+      "doan": "Người đàn ông áo the vẫn đứng",
+      "prompt": "A narrow gap in a faded floral curtain frames a distant dark silhouette against a bright doorway, wearing a black silk tunic (ao the) and black turban (khan xep), standing perfectly still beneath the fluorescent light at night."
+    },
+    {
+      "ma": "18-no-cuoi",
+      "doan": "Về đến nhà",
+      "prompt": "Night scene in the bedroom: a young man in a dark puffer jacket sits alone with a smartphone beside an open notebook on the table, while in the background the elderly woman has not slept and sits waiting on the edge of the bed, turned partly away."
+    }
+  ]
+}
