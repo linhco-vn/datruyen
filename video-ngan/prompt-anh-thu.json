@@ -1,0 +1,105 @@
+{
+ "phong_cach": "vertical composition, Vietnamese apartment at night, realistic amateur phone photo, dim warm tungsten light mixed with deep shadows, slight grain, muted colors, absolutely no text, no letters, no writing, no Chinese characters, no watermark, no gore",
+ "canh": [
+  {
+   "ma": "N09-1",
+   "doan": "Dây buộc tóc lăn vào gầm",
+   "prompt": "low angle at floor level beside a wooden bed in a dark Vietnamese bedroom, a small black hair tie rolling on the tiled floor toward the pitch black gap under the bed, no people"
+  },
+  {
+   "ma": "N09-2",
+   "doan": "Đèn điện thoại rọi gầm giường",
+   "prompt": "point of view lying flat on the floor looking into the dark space under a bed, a phone flashlight beam cutting into the darkness, dust particles floating in the beam, the far end still black, no people"
+  },
+  {
+   "ma": "N09-3-v1",
+   "doan": "Ảnh cuối",
+   "prompt": "under a bed lit by a phone flashlight, thick grey dust on the tiled floor, in the middle of the dust a clean bare area shaped exactly like a human body lying on its side, beside it a small flat pillow, a plastic comb and a pile of many identical black hair ties, as if someone has lived under the bed for a long time, still and unsettling, no people"
+  },
+  {
+   "ma": "N09-3-v2",
+   "doan": "Ảnh cuối",
+   "prompt": "under a bed lit by a phone flashlight, thick grey dust on the tiled floor, in the middle of the dust a clean bare area shaped exactly like a human body lying on its side, beside it a small flat pillow, a plastic comb and a pile of many identical black hair ties, as if someone has lived under the bed for a long time, still and unsettling, no people"
+  },
+  {
+   "ma": "N09-3-v3",
+   "doan": "Ảnh cuối",
+   "prompt": "under a bed lit by a phone flashlight, thick grey dust on the tiled floor, in the middle of the dust a clean bare area shaped exactly like a human body lying on its side, beside it a small flat pillow, a plastic comb and a pile of many identical black hair ties, as if someone has lived under the bed for a long time, still and unsettling, no people"
+  },
+  {
+   "ma": "N09-3-v4",
+   "doan": "Ảnh cuối",
+   "prompt": "under a bed lit by a phone flashlight, thick grey dust on the tiled floor, in the middle of the dust a clean bare area shaped exactly like a human body lying on its side, beside it a small flat pillow, a plastic comb and a pile of many identical black hair ties, as if someone has lived under the bed for a long time, still and unsettling, no people"
+  },
+  {
+   "ma": "N09-3-v5",
+   "doan": "Ảnh cuối",
+   "prompt": "under a bed lit by a phone flashlight, thick grey dust on the tiled floor, in the middle of the dust a clean bare area shaped exactly like a human body lying on its side, beside it a small flat pillow, a plastic comb and a pile of many identical black hair ties, as if someone has lived under the bed for a long time, still and unsettling, no people"
+  },
+  {
+   "ma": "N10-1",
+   "doan": "Cô gái nằm quay mặt vào tường",
+   "prompt": "dark bedroom, a young woman lying on her side in bed facing a plain white wall, seen from behind, long black hair on the pillow, a narrow gap one hand wide between the mattress and the wall in deep shadow"
+  },
+  {
+   "ma": "N10-2-v1",
+   "doan": "Ảnh cuối",
+   "prompt": "extreme close-up of the narrow dark gap between a mattress and a white wall, edge of a white pillow in the foreground, deep inside the gap a single pale human ear pressed sideways against the wall right next to the pillow, as if someone lies squeezed flat inside the gap, no face, no head visible, only the ear"
+  },
+  {
+   "ma": "N10-2-v2",
+   "doan": "Ảnh cuối",
+   "prompt": "extreme close-up of the narrow dark gap between a mattress and a white wall, edge of a white pillow in the foreground, deep inside the gap a single pale human ear pressed sideways against the wall right next to the pillow, as if someone lies squeezed flat inside the gap, no face, no head visible, only the ear"
+  },
+  {
+   "ma": "N10-2-v3",
+   "doan": "Ảnh cuối",
+   "prompt": "extreme close-up of the narrow dark gap between a mattress and a white wall, edge of a white pillow in the foreground, deep inside the gap a single pale human ear pressed sideways against the wall right next to the pillow, as if someone lies squeezed flat inside the gap, no face, no head visible, only the ear"
+  },
+  {
+   "ma": "N10-2-v4",
+   "doan": "Ảnh cuối",
+   "prompt": "extreme close-up of the narrow dark gap between a mattress and a white wall, edge of a white pillow in the foreground, deep inside the gap a single pale human ear pressed sideways against the wall right next to the pillow, as if someone lies squeezed flat inside the gap, no face, no head visible, only the ear"
+  },
+  {
+   "ma": "N10-2-v5",
+   "doan": "Ảnh cuối",
+   "prompt": "extreme close-up of the narrow dark gap between a mattress and a white wall, edge of a white pillow in the foreground, deep inside the gap a single pale human ear pressed sideways against the wall right next to the pillow, as if someone lies squeezed flat inside the gap, no face, no head visible, only the ear"
+  },
+  {
+   "ma": "N06-1",
+   "doan": "Nhà vệ sinh vừa bật đèn",
+   "prompt": "small Vietnamese bathroom at night, door half open, light just switched on, single bare bulb, white tiles, a squat electric water heater mounted high on the wall near the ceiling, no people"
+  },
+  {
+   "ma": "N06-2",
+   "doan": "Bồn cầu bình thường",
+   "prompt": "ordinary small Vietnamese bathroom at night, white toilet, tiled floor slightly wet, plastic water scoop and bucket, everything normal and quiet, no people"
+  },
+  {
+   "ma": "N06-3-v1",
+   "doan": "Ảnh cuối",
+   "prompt": "looking straight up at a bathroom ceiling corner, a white electric water heater mounted very close to the ceiling, in the thin dark gap between the top of the heater and the ceiling a pair of human eyes rotated 90 degrees lying sideways, wide open, staring down at the camera, as if a whole body is pressed flat against the ceiling behind the heater, only the eyes visible"
+  },
+  {
+   "ma": "N06-3-v2",
+   "doan": "Ảnh cuối",
+   "prompt": "looking straight up at a bathroom ceiling corner, a white electric water heater mounted very close to the ceiling, in the thin dark gap between the top of the heater and the ceiling a pair of human eyes rotated 90 degrees lying sideways, wide open, staring down at the camera, as if a whole body is pressed flat against the ceiling behind the heater, only the eyes visible"
+  },
+  {
+   "ma": "N06-3-v3",
+   "doan": "Ảnh cuối",
+   "prompt": "looking straight up at a bathroom ceiling corner, a white electric water heater mounted very close to the ceiling, in the thin dark gap between the top of the heater and the ceiling a pair of human eyes rotated 90 degrees lying sideways, wide open, staring down at the camera, as if a whole body is pressed flat against the ceiling behind the heater, only the eyes visible"
+  },
+  {
+   "ma": "N06-3-v4",
+   "doan": "Ảnh cuối",
+   "prompt": "looking straight up at a bathroom ceiling corner, a white electric water heater mounted very close to the ceiling, in the thin dark gap between the top of the heater and the ceiling a pair of human eyes rotated 90 degrees lying sideways, wide open, staring down at the camera, as if a whole body is pressed flat against the ceiling behind the heater, only the eyes visible"
+  },
+  {
+   "ma": "N06-3-v5",
+   "doan": "Ảnh cuối",
+   "prompt": "looking straight up at a bathroom ceiling corner, a white electric water heater mounted very close to the ceiling, in the thin dark gap between the top of the heater and the ceiling a pair of human eyes rotated 90 degrees lying sideways, wide open, staring down at the camera, as if a whole body is pressed flat against the ceiling behind the heater, only the eyes visible"
+  }
+ ]
+}
