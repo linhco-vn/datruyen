@@ -21,6 +21,19 @@
   "1:11-loi-ba": "out-anh-nxd-tap-01-v3/11-loi-ba",
   "1:12-quat-dem": "out-anh-nxd-tap-01-v3/12-quat-dem",
   "1:17-chen-nuoc": "out-anh-nxd-tap-01-v3/17-chen-nuoc",
-  "1:18-li-xi": "out-anh-nxd-tap-01-v3/18-li-xi"
+  "1:18-li-xi": "out-anh-nxd-tap-01-v3/18-li-xi",
+  "2:01-album": "out-anh-nxd-tap-02/01-album",
+  "2:02-album-gap-lai": "out-anh-nxd-tap-02/02-album-gap-lai",
+  "2:03-ao-len": "out-anh-nxd-tap-02/03-ao-len",
+  "2:04-nhat-ky": "out-anh-nxd-tap-02/04-nhat-ky",
+  "2:05-thoa-den": "out-anh-nxd-tap-02/05-thoa-den",
+  "2:06-xoa-no": "out-anh-nxd-tap-02/06-xoa-no",
+  "2:08-bo-mo-cong": "out-anh-nxd-tap-02/08-bo-mo-cong",
+  "2:09-khong-nhan-ra": "out-anh-nxd-tap-02/09-khong-nhan-ra",
+  "2:12-khach-trong-video": "out-anh-nxd-tap-02/12-khach-trong-video",
+  "2:13-trung-giai": "out-anh-nxd-tap-02/13-trung-giai",
+  "2:14-ngan-loc": "out-anh-nxd-tap-02/14-ngan-loc",
+  "2:17-quat-tren-nguc": "out-anh-nxd-tap-02/17-quat-tren-nguc",
+  "2:18-tieng-dep": "out-anh-nxd-tap-02/18-tieng-dep"
  }
 }

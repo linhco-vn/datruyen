@@ -1,0 +1,20 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "10-khan-uot",
+      "doan": "Bà ngồi xuống mép giường",
+      "prompt": "Close view of thin bony elderly hands in purple velvet sleeves slowly folding a wet dark headscarf on a quilted bed, a young man's dark puffer sleeve resting beside them, dim grey rainy light from a blurred window."
+    },
+    {
+      "ma": "11-quay-mam-com",
+      "doan": "Tôi đặt điện thoại dựa vào lọ tăm",
+      "prompt": "A smartphone propped on a small stand at the near end of a dinner table, seen from behind the phone; across the table three rice bowls, arms and sleeves of diners only, and an empty wooden chair at the far end against a bright doorway, warm lamplight."
+    },
+    {
+      "ma": "16-ba-con-o-day",
+      "doan": "Bà nắm chặt lấy cổ tay tôi",
+      "prompt": "Close view of an elderly woman's thin bony hand tightly gripping a young man's wrist, purple velvet sleeve against a dark puffer sleeve, beside a closed wooden door at night, cold dim light."
+    }
+  ]
+}
