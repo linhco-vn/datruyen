@@ -1,0 +1,125 @@
+[
+ {
+  "ma": "01-hai-mon-no",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "02-bon-nan-nhan",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "03-nuoc-sanh",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "04-anh-ti",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "05-khong-nhan-tien",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "06-so-no",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "07-so-nau-an",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "08-gom-tien",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "09-tay-nai",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "10-ghe-may",
+  "loi": "HTTP 400: {\"errors\":[{\"message\":\"AiError: AiError: Input prompt contains NSFW content. (849bc50e-a3d4-4a1a-a049-c63b349c2aaf)\",\"code\":8007}],\"success\":false,\"result\":{},\"messages\":[]}"
+ },
+ {
+  "ma": "11-tui-tien",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "12-loi-nhan",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "13-ba-tieng-go",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "14-quat-chay",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "15-hai-mon-con-lai",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "16-cai-gia",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "17-bon-cai-ten",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "18-han-chot",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ }
+]
