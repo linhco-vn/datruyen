@@ -1,0 +1,95 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "01-hai-mon-no",
+      "doan": "",
+      "prompt": "A young man in a dark puffer jacket sits alone at a rural tea table, an open notebook with blurred pages and two empty teacups centered before him, pale winter morning entering through the doorway."
+    },
+    {
+      "ma": "02-bon-nan-nhan",
+      "doan": "Bà đưa tay nhấc chén nước",
+      "prompt": "Close view of a woman about 60 in a red felt coat lifting a ceramic teacup without drinking, a blue-covered notebook closed beside it; across the table, the young man's dark sleeve enters the frame."
+    },
+    {
+      "ma": "03-nuoc-sanh",
+      "doan": "Bà biết họ đi đâu",
+      "prompt": "Close view of tea spilling across a worn wooden tabletop beside the blue-covered notebook, the red felt sleeve of the older woman near the spill, cold daylight flattening the scene."
+    },
+    {
+      "ma": "04-anh-ti",
+      "doan": "Bà Thoa giật mình khi nghe",
+      "prompt": "A woman about 60 in a red felt coat sits rigidly at a tea table seen from behind, fingers tight on the chair arms; a floral curtain and the shadowed outline of the small altar sit in the background."
+    },
+    {
+      "ma": "05-khong-nhan-tien",
+      "doan": "nhà tôi sẽ trả lại đúng số",
+      "prompt": "Close view of a woman's tense hand emerging from a red felt coat sleeve and gripping a plain wooden doorframe, centered hand and sleeve against a bare whitewashed wall in cold winter daylight."
+    },
+    {
+      "ma": "06-so-no",
+      "doan": "Nhà mình nợ chị Thoa gần",
+      "prompt": "Close view of a middle-aged woman's hands in cardigan sleeves pressing firmly against a wooden tea table as she rises, a father's old khaki sleeve beside a ceramic cup, warm evening lamplight on the plain tabletop."
+    },
+    {
+      "ma": "07-so-nau-an",
+      "doan": "Mẹ đọc dòng chữ",
+      "prompt": "Overhead close view of an old clothbound recipe notebook opened on a wooden table, a middle-aged woman's fingers slowly tracing one blurred line, cardigan sleeves and lamplight emphasizing memory and loss."
+    },
+    {
+      "ma": "08-gom-tien",
+      "doan": "tôi mở ứng dụng ngân hàng",
+      "prompt": "A young man in a dark puffer jacket stands at a modern cash machine at night, seen from behind; the machine is largely blocked by his body, cold streetlight on wet pavement."
+    },
+    {
+      "ma": "09-tay-nai",
+      "doan": "Bà đang ngồi trên giường",
+      "prompt": "An elderly woman with a small bun sits on a bed packing a brown cloth bundle with her folded purple velvet jacket, a mended oatmeal child's sweater, and a plain red envelope; attention on her hands and the bundle."
+    },
+    {
+      "ma": "10-ghe-may",
+      "doan": "Rồi bà chỉ ra phía cửa sổ",
+      "prompt": "An empty wicker chair sits centered on a damp rural veranda, seen through the bedroom window; inside the room, an elderly woman's thin hand points toward the chair from near the bed."
+    },
+    {
+      "ma": "11-tui-tien",
+      "doan": "Bố đặt cái túi lên mặt",
+      "prompt": "A black plastic bag rests centered atop a rural gate pillar while a thin middle-aged father in an old khaki jacket waits beside it with his son in a dark puffer jacket, both shown from behind at dusk."
+    },
+    {
+      "ma": "12-loi-nhan",
+      "doan": "Tôi nghe đi nghe lại lời nhắn ấy",
+      "prompt": "A young man in a dark puffer jacket sits alone on a wooden bed at night, smartphone held close with the display turned inward; a closed velvet ring box and an open notebook lie centered beside him."
+    },
+    {
+      "ma": "13-ba-tieng-go",
+      "doan": "Đêm mùng Sáu",
+      "prompt": "A closed wooden bedroom door centered in a dark rural hallway, the young man seated with his back against it, faint warm light leaking through the seam under the door, cold blue shadows all around."
+    },
+    {
+      "ma": "14-quat-chay",
+      "doan": "Ông ta ngồi ở mép giường",
+      "prompt": "Close-up of black silk sleeves and pale hands slowly fanning with half of a round woven bamboo fan, edges burnt black, over a thick quilt, an old woman's grey hair on the pillow at the edge of the frame, dim blue bedroom light."
+    },
+    {
+      "ma": "15-hai-mon-con-lai",
+      "doan": "Nhà mình đã trả một món",
+      "prompt": "Close view of a seated guest's pale hands in black silk sleeves holding half of a round woven bamboo fan, edges burnt black, beside a quilted bed, a young man's dark puffer sleeve at the doorway edge, cold nighttime light."
+    },
+    {
+      "ma": "16-cai-gia",
+      "doan": "Anh đưa tôi ký ức",
+      "prompt": "Close view of black silk sleeves and pale hands resting half of a round woven bamboo fan, edges burnt black, on the guest's lap, an elderly woman's thin hand on the nearby quilt, centered fan in soft cold bedside light."
+    },
+    {
+      "ma": "17-bon-cai-ten",
+      "doan": "tôi lấy cuốn sổ ghi chép ra",
+      "prompt": "Overhead view of a young man's hand beside an open notebook showing four blurred lines, with a small velvet ring box and a smartphone turned downward nearby in pale morning light."
+    },
+    {
+      "ma": "18-han-chot",
+      "doan": "Cái túi nilon đen vẫn nằm",
+      "prompt": "A black plastic money bag centered on a simple household altar table with incense and a photo frame seen from the side; the young man stands from behind before it in winter morning light."
+    }
+  ]
+}
