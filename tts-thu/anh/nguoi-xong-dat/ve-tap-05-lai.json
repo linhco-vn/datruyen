@@ -1,0 +1,40 @@
+{
+  "phong_cach": "cinematic film still, Vietnamese countryside in the Red River Delta, northern Vietnam, Tet holiday, present day, late winter, muted desaturated colors, soft film grain, realistic photography, plain unmarked surfaces",
+  "canh": [
+    {
+      "ma": "01-ha-neu",
+      "doan": "",
+      "prompt": "Seen from directly behind, a young man in a dark puffer jacket sits on a stone doorstep holding a black plastic bag; far away in a misty village lane a plain bamboo pole with no decorations is being lowered, grey morning light."
+    },
+    {
+      "ma": "05-thoa-toi",
+      "doan": "Có tiếng chân ngoài cổng",
+      "prompt": "Seen from directly behind, a woman about 60 in a red felt coat with messy grey hair stands at an open rural gate holding a blue-covered notebook against her chest, a quiet courtyard beyond in late golden afternoon light."
+    },
+    {
+      "ma": "07-tra-tien",
+      "doan": "Bà quay sang bố tôi",
+      "prompt": "Close view of an older woman's hands in red felt coat sleeves receiving a plain black plastic bag from a thin man's hands in old khaki sleeves, a blue-covered notebook tucked under her arm, golden late afternoon light."
+    },
+    {
+      "ma": "08-me-nhan-mat",
+      "doan": "có tiếng mẹ hít vào một hơi",
+      "prompt": "Over the shoulder of a middle-aged woman in a cardigan, a very old woman in a purple velvet jacket with a small hair bun stands as a dark silhouette against bright sunset light in a doorway, leaning on a wooden walking stick."
+    },
+    {
+      "ma": "10-u-cho-duoc",
+      "doan": "mẹ khuỵu xuống bậc thềm",
+      "prompt": "Close view on a brick porch step: a middle-aged woman's arms in cardigan sleeves wrapped around an elderly woman's legs and a brown cloth bundle, a thin bony hand in a purple velvet sleeve resting gently on a man's greying head, last golden light."
+    },
+    {
+      "ma": "13-bon-ten",
+      "doan": "tôi mở cuốn sổ",
+      "prompt": "Close view of a hand resting on an open notebook on a wooden table at night, the handwriting on the page completely out of focus, a closed red velvet ring box beside it and a smartphone glowing face-down, warm lamplight."
+    },
+    {
+      "ma": "14-ngan-den",
+      "doan": "Một cô gái đứng ngoài",
+      "prompt": "Seen from directly behind, a young woman in a dark winter coat holding a paper gift bag stands outside a closed plain wooden gate in an old brick wall, wind lifting her hair, bright winter noon light."
+    }
+  ]
+}
