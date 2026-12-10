@@ -1,0 +1,51 @@
+[
+ {
+  "ma": "01-ha-neu",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "05-thoa-toi",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "07-tra-tien",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "08-me-nhan-mat",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "10-u-cho-duoc",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "13-bon-ten",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ },
+ {
+  "ma": "14-ngan-den",
+  "kich_thuoc_goc": [
+   1024,
+   1024
+  ]
+ }
+]
