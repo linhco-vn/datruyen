@@ -171,6 +171,15 @@
     "phụ nữ trẻ/trung niên"
    ],
    "nguon": "Anh Đức gửi 04/12/2026, giọng của dự án Mẹ & Bé, dùng cho Dạ Truyện theo đồng ý của chủ dự án"
+  },
+  "nu-moi": {
+   "file": "mau-nu-moi.enc",
+   "mo_ta": "Nữ trẻ/trung niên – mẫu thử 11/12 (người nhà, chủ dự án cung cấp)",
+   "do_dai_mau_giay": 8.0,
+   "hop_vai": [
+    "thử nghiệm"
+   ],
+   "ghi_chu": "chưa chốt dùng"
   }
  },
  "vieneu": {

@@ -1,0 +1,30 @@
+{
+ "ke": {
+  "mau": "mau-ke",
+  "tempo": 0.87,
+  "temperature": 0.8
+ },
+ "nu": {
+  "mau": "mau-nu-moi",
+  "tempo": 0.95,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.5
+ },
+ "nu-ma": {
+  "mau": "mau-nu-moi",
+  "tempo": 0.9,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "fx": "thi-tham"
+ },
+ "nu-ma-vong": {
+  "mau": "mau-nu-moi",
+  "tempo": 0.9,
+  "denoise": true,
+  "temperature": 0.5,
+  "gap": 0.5,
+  "fx": "ky-uc"
+ }
+}

@@ -1,0 +1,14 @@
+# Thử giọng nữ mới – 1 câu truyện ma, 3 kiểu. Không đăng.
+[vai:ke] Một. Giọng thường.
+[vai:nu] Anh ơi, mở cửa cho em. Ngoài này lạnh lắm.
+[z:1.2]
+[vai:ke] Hai. Giọng hồn ma, thì thầm.
+[nen:gio-dem-that|0.05]
+[vai:nu-ma] Anh ơi, mở cửa cho em. Ngoài này lạnh lắm.
+[nen:het]
+[z:1.2]
+[vai:ke] Ba. Giọng hồn ma, có vọng.
+[nen:gio-dem-that|0.05]
+[vai:nu-ma-vong] Anh ơi, mở cửa cho em. Ngoài này lạnh lắm.
+[nen:het]
+[z:1.5]

@@ -1,6 +1,2 @@
-# 08/12: Người xông đất – đọc cả 5 tập (giọng chú, thẻ âm thanh bản Claude)
-tts-thu/kich-ban/nguoi-xong-dat-tap-01.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
-tts-thu/kich-ban/nguoi-xong-dat-tap-02.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
-tts-thu/kich-ban/nguoi-xong-dat-tap-03.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
-tts-thu/kich-ban/nguoi-xong-dat-tap-04.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
-tts-thu/kich-ban/nguoi-xong-dat-tap-05.txt tts-thu/kich-ban/phan-vai-nguoi-xong-dat.json
+# 11/12: thử giọng nữ mới
+tts-thu/kich-ban/thu-giong-nu-moi.txt tts-thu/kich-ban/phan-vai-thu-nu-moi.json
