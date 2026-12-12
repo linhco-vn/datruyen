@@ -1,0 +1,8 @@
+{
+ "_xuat_wav": true,
+ "ghi_chu": "Áo phơi qua đêm – cảnh 02 (thử). ba = mau-ba theo yêu cầu; vy = Mỹ Duyên (VieNeu, nữ Nam Bộ). ba-b, vy-b = phương án so sánh.",
+ "ba":   {"mau": "mau-ba", "tempo": 0.95, "denoise": false, "temperature": 0.5, "gap": 0.45},
+ "vy":   {"vieneu": "Mỹ Duyên", "tempo": 0.92, "temperature": 0.5, "gap": 0.35},
+ "ba-b": {"vieneu": "Kim Thanh", "tempo": 0.9, "temperature": 0.5, "gap": 0.45, "fx": "tram"},
+ "vy-b": {"vieneu": "Thục Đoan", "tempo": 0.92, "temperature": 0.5, "gap": 0.35}
+}

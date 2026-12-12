@@ -164,6 +164,12 @@ with open(f"{OUT}/{ten}.srt", "w", encoding="utf-8") as f:
         f.write(f"{i}\n{ts(a)} --> {ts(b)}\n{s}\n\n")
 for x in os.listdir(OUT):
     if x.endswith(".wav"): os.remove(os.path.join(OUT, x))
+if PV.get("_xuat_wav"):   # tùy chọn: xuất thêm WAV 48 kHz (cùng chuẩn âm lượng) để bàn giao cho Studio
+    _m = voice + bed
+    sf.write(f"{OUT}/_mix.wav", _m, SR)
+    subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-i", f"{OUT}/_mix.wav", "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-ar", "48000", "-ac", "1", "-c:a", "pcm_s16le", f"{OUT}/{ten}.wav"], check=True)
+    os.remove(f"{OUT}/_mix.wav")
 json.dump({"thoi_luong_giay": round(n / SR, 1), "thoi_luong_phut": round(n / SR / 60, 2),
            "so_cau": len(phude), "thoi_gian_dung_phut": round((time.time() - t0) / 60, 1)},
           open(f"{OUT}/{ten}.json", "w"), ensure_ascii=False, indent=1)
