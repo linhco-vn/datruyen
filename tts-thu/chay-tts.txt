@@ -1,5 +1,1 @@
-# 12/12: Áo phơi qua đêm cảnh 02 (chạy lại, WAV vào out/wav)
-tts-thu/kich-ban/ao-phoi-qua-dem/02-T1.txt tts-thu/kich-ban/ao-phoi-qua-dem/phan-vai-02.json
-tts-thu/kich-ban/ao-phoi-qua-dem/02-T2.txt tts-thu/kich-ban/ao-phoi-qua-dem/phan-vai-02.json
-tts-thu/kich-ban/ao-phoi-qua-dem/02-T1-b.txt tts-thu/kich-ban/ao-phoi-qua-dem/phan-vai-02.json
-tts-thu/kich-ban/ao-phoi-qua-dem/02-T2-b.txt tts-thu/kich-ban/ao-phoi-qua-dem/phan-vai-02.json
+tts-thu/kich-ban/ao-phoi-qua-dem/07A-T3.txt tts-thu/kich-ban/ao-phoi-qua-dem/phan-vai-02.json
